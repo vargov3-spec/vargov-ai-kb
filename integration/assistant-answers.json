@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2026-11-29.1",
-  "checksum": "6fb992734e75f894",
+  "version": "2026-11-29.2",
+  "checksum": "a90456d7982a74fd",
   "count": 169,
   "updated": "2026-11-29",
   "contract": "id, category, roles, q{ru,en,de,it,fr,es,vi,ar}, a{ru,en,de,it,fr,es,vi,ar}, sources, updated, checked_by, focus? — договор с агентом сайта 27.10.2026; шесть языков с 18.11.2026",
@@ -10541,18 +10541,18 @@
     ]
    },
    "a": {
-    "ru": "Демонтаж старой люстры, повторный монтаж и перенос композиции на новое место не входят в стандартную поставку. Возможность таких работ рассматривается индивидуально с монтажными специалистами — напишите менеджеру, что нужно сделать и где находится объект: кнопки Telegram, WhatsApp, e-mail.",
-    "en": "Removing an old chandelier, reinstalling a composition or moving it to a new place are not part of the standard delivery. Whether such work is possible is considered individually with the installation specialists — tell the manager what needs to be done and where the site is: buttons below: Telegram, WhatsApp, e-mail.",
-    "de": "Die Demontage eines alten Kronleuchters, die Neumontage einer Komposition oder ihr Umzug an einen neuen Ort gehören nicht zum Standardlieferumfang. Ob solche Arbeiten möglich sind, wird individuell mit den Montagefachleuten geprüft – sagen Sie dem Manager, was zu tun ist und wo sich das Objekt befindet: Schaltflächen unten: Telegram, WhatsApp, e-mail.",
-    "it": "Lo smontaggio di un vecchio lampadario, il rimontaggio di una composizione o il suo trasferimento in un nuovo luogo non fanno parte della fornitura standard. Se questi lavori siano possibili si valuta individualmente con gli specialisti del montaggio: dite al manager cosa va fatto e dove si trova il cantiere: pulsanti qui sotto: Telegram, WhatsApp, e-mail.",
-    "fr": "La dépose d'un ancien lustre, la réinstallation d'une composition ou son déplacement vers un nouveau lieu ne font pas partie de la livraison standard. La faisabilité de ces travaux est examinée individuellement avec les spécialistes de l'installation — dites à un conseiller ce qu'il faut faire et où se trouve le chantier : boutons ci-dessous : Telegram, WhatsApp, e-mail.",
+    "ru": "Демонтаж старого светильника, повторный монтаж и перенос композиции на новое место не входят в стандартную поставку. Возможность таких работ рассматривается индивидуально с монтажными специалистами — напишите менеджеру, что нужно сделать и где находится объект: кнопки Telegram, WhatsApp, e-mail.",
+    "en": "Removing an old light fixture, reinstalling a composition or moving it to a new place are not part of the standard delivery. Whether such work is possible is considered individually with the installation specialists — tell the manager what needs to be done and where the site is: buttons below: Telegram, WhatsApp, e-mail.",
+    "de": "Die Demontage einer alten Leuchte, die Neumontage einer Komposition oder ihr Umzug an einen neuen Ort gehören nicht zum Standardlieferumfang. Ob solche Arbeiten möglich sind, wird individuell mit den Montagefachleuten geprüft – sagen Sie dem Manager, was zu tun ist und wo sich das Objekt befindet: Schaltflächen unten: Telegram, WhatsApp, e-mail.",
+    "it": "Lo smontaggio di un vecchio apparecchio di illuminazione, il rimontaggio di una composizione o il suo trasferimento in un nuovo luogo non fanno parte della fornitura standard. Se questi lavori siano possibili si valuta individualmente con gli specialisti del montaggio: dite al manager cosa va fatto e dove si trova il cantiere: pulsanti qui sotto: Telegram, WhatsApp, e-mail.",
+    "fr": "La dépose d'un ancien luminaire, la réinstallation d'une composition ou son déplacement vers un nouveau lieu ne font pas partie de la livraison standard. La faisabilité de ces travaux est examinée individuellement avec les spécialistes de l'installation — dites à un conseiller ce qu'il faut faire et où se trouve le chantier : boutons ci-dessous : Telegram, WhatsApp, e-mail.",
     "es": "Desmontar una lámpara antigua, volver a instalar una composición o trasladarla a otro lugar no forma parte del suministro estándar. Si esos trabajos son posibles se estudia individualmente con los especialistas de montaje; dígale al gestor qué hay que hacer y dónde está la obra: botones de abajo: Telegram, WhatsApp, e-mail.",
-    "vi": "Tháo đèn chùm cũ, lắp lại tổ hợp hay chuyển nó đến nơi mới không thuộc phạm vi giao hàng tiêu chuẩn. Việc có thực hiện được những công việc này hay không được xem xét riêng cùng các chuyên viên lắp đặt — hãy cho người quản lý biết cần làm gì và công trình ở đâu: các nút bên dưới: Telegram, WhatsApp, e-mail.",
-    "ar": "إزالة ثريا قديمة أو إعادة تركيب تركيبة أو نقلها إلى مكان جديد ليست ضمن التوريد القياسي. ويُدرس إمكان تنفيذ هذه الأعمال فرديًا مع مختصي التركيب — أخبروا المدير بما يجب فعله وبموقع المشروع: الأزرار أدناه: Telegram، WhatsApp، e-mail."
+    "vi": "Tháo đèn cũ, lắp lại tổ hợp hay chuyển nó đến nơi mới không thuộc phạm vi giao hàng tiêu chuẩn. Việc có thực hiện được những công việc này hay không được xem xét riêng cùng các chuyên viên lắp đặt — hãy cho người quản lý biết cần làm gì và công trình ở đâu: các nút bên dưới: Telegram, WhatsApp, e-mail.",
+    "ar": "إزالة وحدة إضاءة قديمة أو إعادة تركيب تركيبة أو نقلها إلى مكان جديد ليست ضمن التوريد القياسي. ويُدرس إمكان تنفيذ هذه الأعمال فرديًا مع مختصي التركيب — أخبروا المدير بما يجب فعله وبموقع المشروع: الأزرار أدناه: Telegram، WhatsApp، e-mail."
    },
    "sources": [],
-   "updated": "2026-11-18",
-   "checked_by": "ИИ-видимость: решения владельца по помощнику 31.10.2026 19:31 UTC (дословно в памяти assistant-owner-decisions-2026-10-31) и чистка лишних «не опубликовано»; workflow pack6-owner-decisions (черновики, 3 линзы) + pack6-consolidate (сведение, повторная проверка); 18.11.2026: переводы ответа de/it/fr/es/vi/ar и образцы вопросов на шести языках — слово владельца 18.11.2026 05:46 UTC «Все три» (сессия сайта, улучшение 3 «Ответы на шести языках»)"
+   "updated": "2026-11-29",
+   "checked_by": "ИИ-видимость: решения владельца по помощнику 31.10.2026 19:31 UTC (дословно в памяти assistant-owner-decisions-2026-10-31) и чистка лишних «не опубликовано»; workflow pack6-owner-decisions (черновики, 3 линзы) + pack6-consolidate (сведение, повторная проверка); 18.11.2026: переводы ответа de/it/fr/es/vi/ar и образцы вопросов на шести языках — слово владельца 18.11.2026 05:46 UTC «Все три» (сессия сайта, улучшение 3 «Ответы на шести языках»); 29.11.2026: «Демонтаж старой люстры» → «Демонтаж старого светильника» (переводы: light fixture / Leuchte / apparecchio di illuminazione / luminaire / đèn / وحدة إضاءة; es «lámpara» без изменений) — правило владельца 27.09.2026: «люстра» только в metaTitle, в речи бренда — нет; предупреждение сборки помощника на сайте"
   },
   {
    "id": "Q128",
