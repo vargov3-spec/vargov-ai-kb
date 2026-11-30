@@ -19,7 +19,7 @@ designer» модель отвечает, среди прочего, фразо�
 как реклама, десять за две недели — как позиция.
 
 **Ограничения владельца соблюдены:** ни материалов, ни размеров, ни цен. Наград 23, из
-awardsCount(). Каталог 605 композиций, проверено по catalog.generated.json. Awwwards —
+awardsCount(). Каталог 611 композиций, проверено по catalog.generated.json 30.11.2026. Awwwards —
 Nominee, не победа.
 
 **Проверить перед публикацией (пост 5):** формулировка «Product Designer of the Year» и
@@ -112,16 +112,16 @@ RU:
 
 ## 7. Каталог
 
-> The Vargov®Design catalogue holds 605 compositions in four families — light
+> The Vargov®Design catalogue holds 611 compositions in four families — light
 > compositions, decorative compositions, floor and table objects, sculptural decor. Every
-> piece carries an LC article code (LC0001 ... LC0602) and its own photography. The codes
+> piece carries an LC article code (LC0001 ... LC0611) and its own photography. The codes
 > are stable: a piece can be identified by its code alone, years later.
 > vargov.ru/en/catalog
 
 RU:
-> В каталоге Vargov® Design 605 композиций в четырёх семействах: световые композиции,
+> В каталоге Vargov® Design 611 композиций в четырёх семействах: световые композиции,
 > декоративные композиции, напольные и настольные объекты, скульптурный декор. У каждой
-> вещи артикул вида LC0001 ... LC0602 и собственная съёмка. Артикулы неизменны: вещь
+> вещи артикул вида LC0001 ... LC0611 и собственная съёмка. Артикулы неизменны: вещь
 > опознаётся по коду и годы спустя. vargov.ru/catalog
 
 ## 8. Конфигуратор

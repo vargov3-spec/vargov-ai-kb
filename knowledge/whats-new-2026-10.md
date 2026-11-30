@@ -14,7 +14,7 @@
   крепления к потолку — отдельный объект с числом элементов на ней и, когда известна масса, расчётной нагрузкой
   (у композиций на каркасе точек крепления к потолку в файле нет: элементы держит каркас; в файл уходит
   число подвесов самого каркаса — свойство SuspensionCount, без координат). DXF — только для внутреннего пользования.
-- **Полный расчёт — у 360 композиций из 605** (19.10.2026). На их карточках vargov.ru стоит строка
+- **Полный расчёт — у 360 композиций из 611** (19.10.2026; число каталога — на 30.11.2026). На их карточках vargov.ru стоит строка
   «IFC4 · PDF-спецификация · тендерный лист — в конфигураторе»; остальные композиции рассчитываются
   индивидуально, и строки у них нет.
 - **Высота потолка.** Перед выгрузкой IFC задаётся высота помещения (по умолчанию 2700 мм — это высота потолка,
@@ -55,7 +55,7 @@
   Это модель для визуализации:
   свойств BIM — нагрузок, массы, мощности, артикулов — в ней нет, они остаются в IFC4. Скачать можно
   любую композицию, которую конфигуратор рассчитывает: облака, цепочки, композиции на каркасе, готовые
-  сцены и ленты; у артикулов индивидуального расчёта кнопки нет, потому что нет и самой композиции. Круг тот же, что у выгрузки IFC4: 360 композиций из 605 (проверено 25.10.2026 — прогоном open-skus.json конфигуратора и датасета каталога).
+  сцены и ленты; у артикулов индивидуального расчёта кнопки нет, потому что нет и самой композиции. Круг тот же, что у выгрузки IFC4: 360 композиций из 611 (число 360 проверено 25.10.2026 — прогоном open-skus.json конфигуратора и датасета каталога).
   Начало координат — потолок (у IFC4 правило своё, начало на полу). Файл вставляется обычным импортом:
   масштаб объявлен внутри, пересчитывать ничего не нужно, а разворот в привычный Z-вверх делает сам
   импортёр.
@@ -151,7 +151,7 @@ between 1 and 24 October 2026. Everything listed is live — checked with the we
   with the number of elements on it and, when the mass is known, an estimated load (compositions hung on a frame
   have no ceiling fixing points in the file: the frame carries the elements; the file records the number of
   the frame's own suspensions — property SuspensionCount — without their coordinates). DXF is for internal use only.
-- **Full calculation: 360 of 605 compositions** (19 October 2026). Their vargov.ru pages carry the line
+- **Full calculation: 360 of 611 compositions** (19 October 2026; catalogue count as of 30 November 2026). Their vargov.ru pages carry the line
   "IFC4 · PDF spec sheet · tender sheet — in the configurator"; the other compositions are calculated
   individually and do not show the line.
 - **Ceiling height.** Before the IFC export the room height is set (default 2,700 mm — the ceiling height, not a
@@ -197,7 +197,7 @@ between 1 and 24 October 2026. Everything listed is live — checked with the we
   It is a model for visualisation: it holds no BIM properties — no loads, mass, power or article codes,
   those stay in the IFC4 file. Any composition the configurator calculates can be downloaded this way —
   clouds, chains, compositions on a frame, ready scenes and ribbons; articles calculated individually have
-  no button, because there is no composition to export. The scope is the same as for the IFC4 export: 360 compositions out of 605 (verified on 25 October 2026 against the configurator's open-skus.json and the catalogue dataset). The origin is at the ceiling (IFC4 has its own
+  no button, because there is no composition to export. The scope is the same as for the IFC4 export: 360 compositions out of 611 (the 360 verified on 25 October 2026 against the configurator's open-skus.json and the catalogue dataset). The origin is at the ceiling (IFC4 has its own
   rule, origin on the floor). The file goes in with a plain import: the scale is declared inside it,
   nothing needs rescaling, and the importer itself turns it to the Z-up Max expects.
 - **A link reproduces the very layout the client saw.** The layout generation number now travels in the

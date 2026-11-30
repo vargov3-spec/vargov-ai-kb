@@ -2,7 +2,7 @@
 
 > Vargov®Design 是俄罗斯的作者式灯光与装饰构成品牌：可收藏的光之雕塑，按订单制作。首批作品问世于 2018 年；由设计师 Anton Vargov 创立并主理。自有生产；每一件构成都为特定室内空间组装，其尺度与几何形态依空间调整。商标 VARGOV，俄罗斯注册号 896936；马德里体系国际注册号 1 795 801，在中国受保护（至 2034 年 5 月 20 日），第 11 类——照明装置。标志 VARGOV® DESIGN，俄罗斯注册号 1270653（优先权日 2026 年 3 月 12 日，注册日 2026 年 10 月 6 日，有效期至 2036 年 3 月 12 日）。
 
-目录收录 605 件构成，货号 LC0001…LC0602，分四个系列。27 项国际评委会奖项。
+目录收录 611 件构成，货号 LC0001…LC0611，分四个系列。27 项国际评委会奖项。
 
 ## 权威来源
 
@@ -16,12 +16,12 @@
 
 采用 [知识共享署名 4.0](https://creativecommons.org/licenses/by/4.0/) 许可——全文见 [LICENSE](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/LICENSE)。数据中有意不包含材质与价格；构成的整体尺寸不公布，元件参数（尺寸、重量、功率）在品牌公布之处给出。
 
-- [datasets/products.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.json) — 605 件构成，八种语言描述、图片、奖项、品牌自有 3D 模型链接
-- [datasets/products-zh.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products-zh.json) — 全部 605 件构成的简体中文文本（类型、描述、适用空间、风格、定制项），译自英文与俄文原文，2026-09-27 快照；说明见 [datasets/README-zh.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/README-zh.md)
+- [datasets/products.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.json) — 611 件构成，八种语言描述、图片、奖项、品牌自有 3D 模型链接
+- [datasets/products-zh.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products-zh.json) — 605 件构成的简体中文文本（类型、描述、适用空间、风格、定制项），译自英文与俄文原文，2026-09-27 快照；说明见 [datasets/README-zh.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/README-zh.md)
 - [datasets/products.jsonl](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.jsonl) · [datasets/products.csv](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.csv) · [en/datasets/products.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/en/datasets/products.json) — 仅英文
-- [references/catalog.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/catalog.jsonld) — schema.org 图谱：Organization、Person、Store（展厅）、Dataset 及 605 个 Product 节点
+- [references/catalog.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/catalog.jsonld) — schema.org 图谱：Organization、Person、Store（展厅）、Dataset 及 611 个 Product 节点
 - [references/organization.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/organization.jsonld) · [references/dataset.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/dataset.jsonld)
-- [references/3ddd-models.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/3ddd-models.json) — 货号 → 品牌自有 3D 模型页（603 条——每件带链接的构成一条：605 件构成中 603 件带链接；仅 LC0255 与 LC0257 没有模型）
+- [references/3ddd-models.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/3ddd-models.json) — 货号 → 品牌自有 3D 模型页（603 条——每件带链接的构成一条：611 件构成中 603 件带链接；LC0255 与 LC0257 没有模型，2026 年 11 月 30 日上线的六件尚未发布模型）
 - Hugging Face 数据集：[vargov-design/vargov-design-catalog](https://huggingface.co/datasets/vargov-design/vargov-design-catalog) — 每夜与官网同步
 - [references/brand-facts.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/brand-facts.json) — 品牌数字的机器可读来源（目录与系列、配置器、奖项、认证、商标、语言），每项均附来源与核对日期；`scripts/check_facts.py` 据此核对知识库文本
 
@@ -42,8 +42,8 @@
 
 ## 目录
 
-- [目录，605 件构成](https://vargov.ru/en/catalog) — 按货号检索、按类型筛选、以图搜图
-- [灯光构成](https://vargov.ru/en/lighting) — 354 件
+- [目录，611 件构成](https://vargov.ru/en/catalog) — 按货号检索、按类型筛选、以图搜图
+- [灯光构成](https://vargov.ru/en/lighting) — 360 件
 - [装饰构成](https://vargov.ru/en/decorative) — 113 件
 - [雕塑构成与装饰](https://vargov.ru/en/sculptural-decor) — 82 件
 - [落地灯、壁灯与桌面艺术品](https://vargov.ru/en/floor-table-lamps) — 56 件
@@ -74,9 +74,9 @@
 
 - [Vargov®Design 新内容 — 2026 年 10 月](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/whats-new-2026-10.md) — 2026 年 10 月 1 日至 19 日网站与配置器更新汇总（俄文 + 英文）
 - [始终到不了模型里的灯具](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/ifc4-in-the-model-essay.md) — 面向建筑师与工程师的随笔（俄文 + 英文）：IFC4 文件中要有什么，装饰灯具才能参与协同，以及该文件的边界在哪里
-- [配置器 IFC4 导出](https://vargov.ru/en/configurator/ifc4) — 面向建筑师的页面：文件包含什么、如何打开。605 件构成中有 360 件可完整计算并导出（2026 年 10 月 25 日以 open-skus.json 与数据集核对），其产品页（英文版）标有 “IFC4 · PDF spec sheet · tender sheet — in the configurator”；导出前设定天花板高度（默认 2700 毫米，为房间高度而非产品尺寸）；GUID 由配置生成，同一货号的不同构成可并入同一个 BIM 模型而不冲突（相同配置生成相同 GUID）。自 2026 年 10 月 24 日起，在“3D 组合方案”（3D composition scheme）步骤的“文档”（Documents）抽屉内，紧邻“Download IFC (BIM)”下方设有“Download FBX (3ds Max)”按钮 — 范围相同，同样是这 360 件构成：构成为整体、各为独立对象、单位为毫米，吊线为实体，吊顶固定件为独立对象（每个吊顶孔一个：汇入同一孔的两根吊线共用一个固定件；自骨架而非吊顶引出的吊线不带固定件），并含天花板平面；原点位于天花板，构成向下悬挂（IFC4 的原点在地面）；颜色与透明度会保留，但没有贴图与 UV，相同元素为同一几何体的副本；FBX 不含 BIM 属性 — 荷载、质量、功率与货号仍保留在 IFC4 中。直接普通导入即可：文件内已声明比例，1500 毫米的构成在任何系统单位下都按 1500 毫米打开，导入器也会自动转为 Max 习惯的 Z 轴向上。灯带有自己的导出按钮，位于灯带面板中（[FBX 导出说明页](https://vargov.ru/en/configurator/fbx)）
+- [配置器 IFC4 导出](https://vargov.ru/en/configurator/ifc4) — 面向建筑师的页面：文件包含什么、如何打开。611 件构成中有 360 件可完整计算并导出（360 依据 2026 年 10 月 25 日 open-skus.json 运行结果，611 依据 2026 年 11 月 30 日数据集），其产品页（英文版）标有 “IFC4 · PDF spec sheet · tender sheet — in the configurator”；导出前设定天花板高度（默认 2700 毫米，为房间高度而非产品尺寸）；GUID 由配置生成，同一货号的不同构成可并入同一个 BIM 模型而不冲突（相同配置生成相同 GUID）。自 2026 年 10 月 24 日起，在“3D 组合方案”（3D composition scheme）步骤的“文档”（Documents）抽屉内，紧邻“Download IFC (BIM)”下方设有“Download FBX (3ds Max)”按钮 — 范围相同，同样是这 360 件构成：构成为整体、各为独立对象、单位为毫米，吊线为实体，吊顶固定件为独立对象（每个吊顶孔一个：汇入同一孔的两根吊线共用一个固定件；自骨架而非吊顶引出的吊线不带固定件），并含天花板平面；原点位于天花板，构成向下悬挂（IFC4 的原点在地面）；颜色与透明度会保留，但没有贴图与 UV，相同元素为同一几何体的副本；FBX 不含 BIM 属性 — 荷载、质量、功率与货号仍保留在 IFC4 中。直接普通导入即可：文件内已声明比例，1500 毫米的构成在任何系统单位下都按 1500 毫米打开，导入器也会自动转为 Max 习惯的 Z 轴向上。灯带有自己的导出按钮，位于灯带面板中（[FBX 导出说明页](https://vargov.ru/en/configurator/fbx)）
 - [RAL 喷涂与电镀](https://vargov.ru/en/specifications/colours) — RAL Classic，210 种颜色；配置器中一个构成最多可混合 8 种 RAL 颜色，另有电镀（4 种透明色调、3 种镜面镀层）和无色透明；仅在元件物理上可透明时提供透明度 · [金属饰面](https://vargov.ru/en/specifications/finishes) — 24 个编码 JN-9001…JN-9024（8 种颜色 × 3 种工艺），实物色板在展厅
-- [生产任务书](https://vargov.ru/en/specifications)（仅有俄文与英文版，其余六种语言没有该页面）可在 vargov.ru 在线填写：配置器中的 “Fill in the spec” 按钮会自动带入构成参数。无需登录与注册：任何访客都可打开并保存表单，没有账户体系；必填项只有“对象”，姓名与联系方式为选填。已保存的任务书通过带密钥的专属链接打开，密钥由本人保管。保存后即可获得：“3D 配置”页面 —— 每件构成的配置器 3D 窗口及其参数（屏幕展示，支持全屏与 iPhone 上的 AR）、俄文与英文的 PDF 任务书（文件），以及 3D 窗口下方的 FBX 导出按钮。**1:1 吊顶放样图为 PDF，只有在经理将任务书投入生产后才可打开**，在此之前按钮不可用。该图为初步图纸：在放样吊顶之前，需由生产工艺人员确认；该提示也印在放样图纸本身上。该文件含四种图纸 —— 绘图仪幅面与 A4，各有吊顶版与地面版；打印须为 100 %，图上有 100 毫米线段可用直尺核对，绘图仪幅面在 5 米以内为整张，超出则分幅。在这 360 件中，有 345 件可获得 1:1 放样图（配置器 2026 年 10 月 25 日的运行结果）：10 件灯带没有（灯带没有元件云，其结构自成一体），4 件骨架式构成没有（元件自身没有通向吊顶的吊线——它们悬挂于骨架，而骨架本身吊于吊顶；IFC4 中记录骨架吊点的数量（属性 SuspensionCount），但不含其坐标，吊点本身可在配置器的骨架图与侧视图中查看），成品场景 LC0406-1 也没有 —— 它是壁灯，其构成为现成的而非计算所得，没有排布，自然也没有吊顶放样。单独核算的货号根本不在这 360 件之内：配置器不计算它们，因此既无计算结果也无放样图。另有一点属于具体任务书而非货号：若任务书中选择了金属底座安装，则不提供 1:1 放样图，因为客户在这种安装方式下并不需要它：底座出厂时已带好孔位与安装件，只需挂到已准备好的吊顶上，安装步骤写在随底座附送的纸质说明书中（业主 2026 年 10 月 19 日的决定，2026 年 10 月 25 日补充说明）。选择底座安装时，任务书中的供电方式只有一种：通过驱动器的 12V。任务书只能为配置器可完整计算的 605 件中的 360 件创建；其中不含价格 —— 这是生产任务书，不是询价，也不是订单。“Get a quote” 会在 Telegram、WhatsApp 或电子邮件中打开已写好的询价，由访客自行发送，价格按询价报出。“Help mode” — 配置器内置的分步帮助
+- [生产任务书](https://vargov.ru/en/specifications)（仅有俄文与英文版，其余六种语言没有该页面）可在 vargov.ru 在线填写：配置器中的 “Fill in the spec” 按钮会自动带入构成参数。无需登录与注册：任何访客都可打开并保存表单，没有账户体系；必填项只有“对象”，姓名与联系方式为选填。已保存的任务书通过带密钥的专属链接打开，密钥由本人保管。保存后即可获得：“3D 配置”页面 —— 每件构成的配置器 3D 窗口及其参数（屏幕展示，支持全屏与 iPhone 上的 AR）、俄文与英文的 PDF 任务书（文件），以及 3D 窗口下方的 FBX 导出按钮。**1:1 吊顶放样图为 PDF，只有在经理将任务书投入生产后才可打开**，在此之前按钮不可用。该图为初步图纸：在放样吊顶之前，需由生产工艺人员确认；该提示也印在放样图纸本身上。该文件含四种图纸 —— 绘图仪幅面与 A4，各有吊顶版与地面版；打印须为 100 %，图上有 100 毫米线段可用直尺核对，绘图仪幅面在 5 米以内为整张，超出则分幅。在这 360 件中，有 345 件可获得 1:1 放样图（配置器 2026 年 10 月 25 日的运行结果）：10 件灯带没有（灯带没有元件云，其结构自成一体），4 件骨架式构成没有（元件自身没有通向吊顶的吊线——它们悬挂于骨架，而骨架本身吊于吊顶；IFC4 中记录骨架吊点的数量（属性 SuspensionCount），但不含其坐标，吊点本身可在配置器的骨架图与侧视图中查看），成品场景 LC0406-1 也没有 —— 它是壁灯，其构成为现成的而非计算所得，没有排布，自然也没有吊顶放样。单独核算的货号根本不在这 360 件之内：配置器不计算它们，因此既无计算结果也无放样图。另有一点属于具体任务书而非货号：若任务书中选择了金属底座安装，则不提供 1:1 放样图，因为客户在这种安装方式下并不需要它：底座出厂时已带好孔位与安装件，只需挂到已准备好的吊顶上，安装步骤写在随底座附送的纸质说明书中（业主 2026 年 10 月 19 日的决定，2026 年 10 月 25 日补充说明）。选择底座安装时，任务书中的供电方式只有一种：通过驱动器的 12V。任务书只能为配置器可完整计算的 611 件中的 360 件创建；其中不含价格 —— 这是生产任务书，不是询价，也不是订单。“Get a quote” 会在 Telegram、WhatsApp 或电子邮件中打开已写好的询价，由访客自行发送，价格按询价报出。“Help mode” — 配置器内置的分步帮助
 - [/for-map.json](https://vargov.ru/for-map.json) — 哪些构成适合十个 “按空间” 展示中的哪一个（仅为提示，并非限制）；[vargov.design/llms.txt](https://vargov.design/llms.txt) — 元件参数的原始来源
 
 ## 关于

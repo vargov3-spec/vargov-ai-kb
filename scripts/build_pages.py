@@ -6,7 +6,7 @@
 сайт — это единственная дверь внутрь.
 
 Чего здесь сознательно НЕТ: отдельных страниц изделий. Первичен сайт vargov.ru,
-и 605 копий карточек на github.io конкурировали бы с ним в выдаче. Указатель
+и сотни копий карточек на github.io конкурировали бы с ним в выдаче. Указатель
 ведёт на канонические адреса сайта, а рядом даёт машиночитаемые файлы базы.
 
 Заодно собирается llms-full.txt в корне: дословно llms.txt (RU) + en/llms.txt (EN)
@@ -129,6 +129,11 @@ def head(title, desc, canonical, extra=""):
 
 def build():
     products = json.load(io.open(os.path.join(ROOT, "datasets", "products.json"), encoding="utf-8"))
+    # Число композиций и диапазон артикулов — из данных, а не литералом: «605» простояло
+    # до 30.11.2026, когда в каталоге стало 611.
+    n_prod = len(products)
+    codes = sorted(p["code"] for p in products)
+    code_range = codes[0] + "…" + codes[-1]
     # Число наград — из organization.jsonld (его пишет ночная сверка из awardsCount() сайта),
     # а не литералом: литерал «23» простоял с 08.09 при 25 на бою.
     org = json.load(io.open(os.path.join(ROOT, "references", "organization.jsonld"), encoding="utf-8"))
@@ -166,7 +171,7 @@ def build():
     dataset = {
         "@context": "https://schema.org", "@type": "Dataset",
         "name": BRAND + " — open catalogue dataset",
-        "description": ("605 lighting and decorative compositions: codes, categories, "
+        "description": (str(n_prod) + " lighting and decorative compositions: codes, categories, "
                         "descriptions in eight languages, awards, links to 3D models."),
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {"@id": ORG_ID},
@@ -189,7 +194,7 @@ def build():
     n_cert = sum(1 for p in products if p.get("cert"))
 
     o = [head(BRAND + " — открытая база знаний",
-              "Открытые данные бренда " + BRAND + ": 605 композиций, граф schema.org, "
+              "Открытые данные бренда " + BRAND + ": " + str(n_prod) + " композиций, граф schema.org, "
               "проверенные факты и награды.", BASE, jsonld)]
     o.append("<h1>" + esc(BRAND) + " — открытая база знаний</h1>")
     o.append('<p class="lede">Российский бренд авторских световых и декоративных композиций. '
@@ -200,7 +205,7 @@ def build():
              '<a href="https://vargov.ru/en">vargov.ru</a>.</p>')
 
     o.append('<h2>Цифры</h2><div class="grid">')
-    for t, v in (("Композиций в каталоге", "605, артикулы LC0001…LC0602"),
+    for t, v in (("Композиций в каталоге", str(n_prod) + ", артикулы " + code_range),
                  ("Международных наград", n_awards),
                  ("Композиций-лауреатов", str(n_award)),
                  ("С сертификатом ЕАЭС", str(n_cert)),
@@ -210,11 +215,11 @@ def build():
     o.append("</div>")
 
     o.append("<h2>Открытые данные</h2><ul>")
-    for path, note in (("datasets/products.json", "605 композиций, описания на восьми языках"),
+    for path, note in (("datasets/products.json", str(n_prod) + " композиций, описания на восьми языках"),
                        ("datasets/products.jsonl", "то же, построчно"),
                        ("datasets/products.csv", "то же, таблицей"),
                        ("en/datasets/products.json", "только английский"),
-                       ("references/catalog.jsonld", "граф schema.org: Organization, Person, Store, Dataset и 605 Product"),
+                       ("references/catalog.jsonld", "граф schema.org: Organization, Person, Store, Dataset и " + str(n_prod) + " Product"),
                        ("references/organization.jsonld", "карточка организации"),
                        ("references/dataset.jsonld", "описание датасета"),
                        ("references/3ddd-models.json", "артикул → карточка 3D-модели"),
@@ -237,7 +242,7 @@ def build():
     o.append("</ul>")
 
     o.append("<h2>Указатель каталога</h2><ul>")
-    o.append('<li><a href="catalog.html">Все 605 композиций</a> — '
+    o.append('<li><a href="catalog.html">Все ' + str(n_prod) + ' композиций</a> — '
              '<span class="muted">артикул, тип, ссылки на карточки сайта</span></li>')
     for c in order:
         if c in cats:
@@ -255,11 +260,11 @@ def build():
     io.open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8", newline="\n").write("\n".join(o))
 
     c = [head("Указатель каталога — " + BRAND,
-              "Все 605 композиций " + BRAND + ": артикул, тип, раздел, ссылки на карточки.",
+              "Все " + str(n_prod) + " композиций " + BRAND + ": артикул, тип, раздел, ссылки на карточки.",
               BASE + "catalog.html")]
     c.append('<p class="muted"><a href="./">← база знаний</a></p>')
     c.append("<h1>Указатель каталога</h1>")
-    c.append('<p class="lede">605 композиций. Карточки живут на сайте бренда — здесь только '
+    c.append('<p class="lede">' + str(n_prod) + ' композиций. Карточки живут на сайте бренда — здесь только '
              "указатель и машиночитаемые файлы. ★ отмечены лауреаты премий.</p>")
     c.append('<div class="scroll"><table><thead><tr><th>Артикул</th><th>Тип</th><th>Type</th>'
              "<th>Раздел</th><th>Карточка</th><th>Данные</th></tr></thead><tbody>")

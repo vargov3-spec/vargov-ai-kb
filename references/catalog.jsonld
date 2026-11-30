@@ -266,7 +266,7 @@
       "@type": "Dataset",
       "@id": "https://github.com/vargov3-spec/vargov-ai-kb#dataset",
       "name": "Vargov®Design — catalogue of lighting and decorative compositions",
-      "description": "Open dataset of 605 author-designed lighting and decorative compositions by Vargov®Design: article codes, categories, descriptions in eight languages (plus a Simplified Chinese text snapshot of 27 September 2026 in datasets/products-zh.json), images, awards and links to the brand's own 3D models. Materials and prices are intentionally not included; composition dimensions are not published — element parameters (size, weight, power) are given where the brand publishes them.",
+      "description": "Open dataset of 611 author-designed lighting and decorative compositions by Vargov®Design: article codes, categories, descriptions in eight languages (plus a Simplified Chinese text snapshot of 27 September 2026 in datasets/products-zh.json), images, awards and links to the brand's own 3D models. Materials and prices are intentionally not included; composition dimensions are not published — element parameters (size, weight, power) are given where the brand publishes them.",
       "url": "https://github.com/vargov3-spec/vargov-ai-kb",
       "isBasedOn": "https://vargov.ru",
       "creator": {
@@ -298,7 +298,7 @@
         "Russian design",
         "made to order"
       ],
-      "dateModified": "2026-11-25",
+      "dateModified": "2026-11-30",
       "distribution": [
         {
           "@type": "DataDownload",
@@ -336,6 +336,324 @@
           "encodingFormat": "application/x-ndjson"
         }
       ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0611#product",
+      "name": "Lighting composition LC0611",
+      "sku": "LC0611",
+      "url": "https://vargov.ru/en/catalog/lc0611",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0611",
+        "https://vargov.ru/de/catalog/lc0611",
+        "https://vargov.ru/it/catalog/lc0611",
+        "https://vargov.ru/fr/catalog/lc0611",
+        "https://vargov.ru/es/catalog/lc0611",
+        "https://vargov.ru/vi/catalog/lc0611",
+        "https://vargov.ru/ar/catalog/lc0611"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/1d0bdf5c47ea0369.jpg",
+        "https://vargov.ru/img/catalog/a16d06e4a280ed13.jpg",
+        "https://vargov.ru/img/catalog/f8421ddd78da1c8b.jpg",
+        "https://vargov.ru/img/catalog/e9f36d59a239e31c.jpg",
+        "https://vargov.ru/img/catalog/a3fc96d30b141a58.jpg",
+        "https://vargov.ru/img/catalog/390fc49a0bdbb76e.jpg",
+        "https://vargov.ru/img/catalog/d5dafc12ec8f5e1c.jpg",
+        "https://vargov.ru/img/catalog/8f4f9ce7e823f63f.jpg",
+        "https://vargov.ru/img/catalog/1cf4afde24e94160.jpg",
+        "https://vargov.ru/img/catalog/37aed5ba252e9972.jpg",
+        "https://vargov.ru/img/catalog/304e70e5fe48003d.jpg",
+        "https://vargov.ru/img/catalog/8eb4fe46351f44b2.jpg",
+        "https://vargov.ru/img/catalog/554661db9ef1855f.jpg",
+        "https://vargov.ru/img/catalog/41b1d590282a4c12.jpg",
+        "https://vargov.ru/img/catalog/2ecf379cdb21b91f.jpg",
+        "https://vargov.ru/img/catalog/c72620fbba3f97d6.jpg",
+        "https://vargov.ru/img/catalog/a43ede59e3168e23.jpg",
+        "https://vargov.ru/img/catalog/12ba90408bcd8d9b.jpg",
+        "https://vargov.ru/img/catalog/b09cb9b99c837b5e.jpg",
+        "https://vargov.ru/img/catalog/ed7528116487407d.jpg"
+      ],
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "description": "A composition about finished leather. Every plate is a piece of crocodile skin: the scales run in rows, as on a real hide, and the piece itself is curved as if in…"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0610#product",
+      "name": "Lighting composition LC0610",
+      "sku": "LC0610",
+      "url": "https://vargov.ru/en/catalog/lc0610",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0610",
+        "https://vargov.ru/de/catalog/lc0610",
+        "https://vargov.ru/it/catalog/lc0610",
+        "https://vargov.ru/fr/catalog/lc0610",
+        "https://vargov.ru/es/catalog/lc0610",
+        "https://vargov.ru/vi/catalog/lc0610",
+        "https://vargov.ru/ar/catalog/lc0610"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/cb2191908053bbb0.jpg",
+        "https://vargov.ru/img/catalog/7b07517f3197476b.jpg",
+        "https://vargov.ru/img/catalog/3534555d99dcfba5.jpg",
+        "https://vargov.ru/img/catalog/4715d743c538cc62.jpg",
+        "https://vargov.ru/img/catalog/909b9f59e667b86c.jpg",
+        "https://vargov.ru/img/catalog/60101be24b6b9091.jpg",
+        "https://vargov.ru/img/catalog/99443a0d001f38f3.jpg",
+        "https://vargov.ru/img/catalog/dff1464a30e333af.jpg",
+        "https://vargov.ru/img/catalog/a3fb5f4dead69b77.jpg",
+        "https://vargov.ru/img/catalog/4103c8da3b3a64c6.jpg",
+        "https://vargov.ru/img/catalog/44e9331b6e552a1d.jpg",
+        "https://vargov.ru/img/catalog/f28ddf5c42905f71.jpg",
+        "https://vargov.ru/img/catalog/7cd84661df99d2f6.jpg",
+        "https://vargov.ru/img/catalog/12f3e61bd9e5e166.jpg",
+        "https://vargov.ru/img/catalog/995d578a14177871.jpg",
+        "https://vargov.ru/img/catalog/630c82193b15a2ff.jpg",
+        "https://vargov.ru/img/catalog/3a9610a77cfad5b4.jpg",
+        "https://vargov.ru/img/catalog/d6cff14bbf1950e5.jpg",
+        "https://vargov.ru/img/catalog/26bf5fb34f88e421.jpg",
+        "https://vargov.ru/img/catalog/dfc32ce17b4ed614.jpg"
+      ],
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "description": "A composition about the very first leaves. Each leaf has only just come out of the bud and is still folded in two along its midrib — this is how young leaves…"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0607#product",
+      "name": "Lighting composition LC0607",
+      "sku": "LC0607",
+      "url": "https://vargov.ru/en/catalog/lc0607",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0607",
+        "https://vargov.ru/de/catalog/lc0607",
+        "https://vargov.ru/it/catalog/lc0607",
+        "https://vargov.ru/fr/catalog/lc0607",
+        "https://vargov.ru/es/catalog/lc0607",
+        "https://vargov.ru/vi/catalog/lc0607",
+        "https://vargov.ru/ar/catalog/lc0607"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/7170302447b58d8f.jpg",
+        "https://vargov.ru/img/catalog/8a3af901e6800860.jpg",
+        "https://vargov.ru/img/catalog/b944856b5daa13ff.jpg",
+        "https://vargov.ru/img/catalog/3012ed52fe8654fd.jpg",
+        "https://vargov.ru/img/catalog/63e7917e9b606988.jpg",
+        "https://vargov.ru/img/catalog/0f381e4a24e899e8.jpg",
+        "https://vargov.ru/img/catalog/4d071c11f16f783b.jpg",
+        "https://vargov.ru/img/catalog/0d65ff91940254ed.jpg",
+        "https://vargov.ru/img/catalog/c24fff8ca115a566.jpg",
+        "https://vargov.ru/img/catalog/75bcedb4cacc7960.jpg",
+        "https://vargov.ru/img/catalog/8d2bebab8787b38f.jpg",
+        "https://vargov.ru/img/catalog/8b49ea14d3a8259b.jpg",
+        "https://vargov.ru/img/catalog/62898aa0b3ef72ce.jpg",
+        "https://vargov.ru/img/catalog/5a19dc5555670dad.jpg",
+        "https://vargov.ru/img/catalog/1016fd979ce9f573.jpg",
+        "https://vargov.ru/img/catalog/5c43ee4a4cfb452b.jpg"
+      ],
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "description": "A composition about a lotus pond seen from under the water. Overhead lie the leaves — wavy, with an uneven edge, their veins radiating from the centre, where on a…"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0605#product",
+      "name": "Lighting composition LC0605",
+      "sku": "LC0605",
+      "url": "https://vargov.ru/en/catalog/lc0605",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0605",
+        "https://vargov.ru/de/catalog/lc0605",
+        "https://vargov.ru/it/catalog/lc0605",
+        "https://vargov.ru/fr/catalog/lc0605",
+        "https://vargov.ru/es/catalog/lc0605",
+        "https://vargov.ru/vi/catalog/lc0605",
+        "https://vargov.ru/ar/catalog/lc0605"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/97cbd73b547e9038.jpg",
+        "https://vargov.ru/img/catalog/b84e0f45ed48f8cd.jpg",
+        "https://vargov.ru/img/catalog/9a4bc2f28b9c36b5.jpg",
+        "https://vargov.ru/img/catalog/21716be7551ce9ea.jpg",
+        "https://vargov.ru/img/catalog/3db62512ab5c4791.jpg",
+        "https://vargov.ru/img/catalog/36590b6127a29ca4.jpg",
+        "https://vargov.ru/img/catalog/484ef3efbf122e86.jpg",
+        "https://vargov.ru/img/catalog/386df75c4ac122cb.jpg",
+        "https://vargov.ru/img/catalog/13e01e894f0f6e56.jpg",
+        "https://vargov.ru/img/catalog/656dddf4cb7d2ba6.jpg",
+        "https://vargov.ru/img/catalog/818a61eb83244c5e.jpg",
+        "https://vargov.ru/img/catalog/a2c6013d5858986f.jpg",
+        "https://vargov.ru/img/catalog/80dea6167083b854.jpg",
+        "https://vargov.ru/img/catalog/693b3be76878b8c4.jpg",
+        "https://vargov.ru/img/catalog/85026d81e3542ef4.jpg",
+        "https://vargov.ru/img/catalog/31f63abb6035f7d4.jpg"
+      ],
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "description": "A composition about yarn. Threads come down from the ceiling, and from each hangs a spindle wound with yarn: the fibre has settled into a spiral and stopped…"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0604#product",
+      "name": "Lighting composition LC0604",
+      "sku": "LC0604",
+      "url": "https://vargov.ru/en/catalog/lc0604",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0604",
+        "https://vargov.ru/de/catalog/lc0604",
+        "https://vargov.ru/it/catalog/lc0604",
+        "https://vargov.ru/fr/catalog/lc0604",
+        "https://vargov.ru/es/catalog/lc0604",
+        "https://vargov.ru/vi/catalog/lc0604",
+        "https://vargov.ru/ar/catalog/lc0604"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/18d21f73b6d5e42b.jpg",
+        "https://vargov.ru/img/catalog/ade389a2b5ec615d.jpg",
+        "https://vargov.ru/img/catalog/0bf12ad821a79fc2.jpg",
+        "https://vargov.ru/img/catalog/7228c792b164ecf0.jpg",
+        "https://vargov.ru/img/catalog/8bd79b033550e877.jpg",
+        "https://vargov.ru/img/catalog/c7eff528cb2e2760.jpg",
+        "https://vargov.ru/img/catalog/944f19f297757ff0.jpg",
+        "https://vargov.ru/img/catalog/e8545f89cdb8ce9c.jpg",
+        "https://vargov.ru/img/catalog/16e0384fffc68b3c.jpg",
+        "https://vargov.ru/img/catalog/c1c501b09a7600dc.jpg",
+        "https://vargov.ru/img/catalog/6bb9f977c6f03273.jpg",
+        "https://vargov.ru/img/catalog/b8fa7526165366e7.jpg",
+        "https://vargov.ru/img/catalog/6450c21bbea04ff7.jpg",
+        "https://vargov.ru/img/catalog/83cd19b36066a7df.jpg",
+        "https://vargov.ru/img/catalog/c394c05301377450.jpg",
+        "https://vargov.ru/img/catalog/7e50cc6d43c74168.jpg",
+        "https://vargov.ru/img/catalog/554bc09c41e2a8ea.jpg",
+        "https://vargov.ru/img/catalog/91bd80290595bc60.jpg"
+      ],
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "description": "A composition about pearl oysters. Each shell stands slightly open: two wavy valves with an uneven edge, as if built up in layers, meet at the top and bottom, and…"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0603#product",
+      "name": "Lighting composition LC0603",
+      "sku": "LC0603",
+      "url": "https://vargov.ru/en/catalog/lc0603",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0603",
+        "https://vargov.ru/de/catalog/lc0603",
+        "https://vargov.ru/it/catalog/lc0603",
+        "https://vargov.ru/fr/catalog/lc0603",
+        "https://vargov.ru/es/catalog/lc0603",
+        "https://vargov.ru/vi/catalog/lc0603",
+        "https://vargov.ru/ar/catalog/lc0603"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/1d848aaae2002b0d.jpg",
+        "https://vargov.ru/img/catalog/3b6cf90ab07d0499.jpg",
+        "https://vargov.ru/img/catalog/5550fea45c78544c.jpg",
+        "https://vargov.ru/img/catalog/fe8c68cf44f424d1.jpg",
+        "https://vargov.ru/img/catalog/21eff8bc321be0ed.jpg",
+        "https://vargov.ru/img/catalog/d892b7d74cd00c3c.jpg",
+        "https://vargov.ru/img/catalog/405b7cdf8d27a8c4.jpg",
+        "https://vargov.ru/img/catalog/47745dc65991420e.jpg",
+        "https://vargov.ru/img/catalog/70997b1961532cc6.jpg",
+        "https://vargov.ru/img/catalog/ed893bbdf848e9b7.jpg",
+        "https://vargov.ru/img/catalog/8a2ad53080978068.jpg",
+        "https://vargov.ru/img/catalog/f02fdb2a94f636c1.jpg",
+        "https://vargov.ru/img/catalog/a96e2239920d0521.jpg",
+        "https://vargov.ru/img/catalog/f94d2fdfb51a9140.jpg",
+        "https://vargov.ru/img/catalog/8644c4008d67c63c.jpg",
+        "https://vargov.ru/img/catalog/7c67b0d927723f3a.jpg",
+        "https://vargov.ru/img/catalog/b808e89c20aa500c.jpg",
+        "https://vargov.ru/img/catalog/8986c4fb1a8678af.jpg",
+        "https://vargov.ru/img/catalog/837a491c61991ba6.jpg",
+        "https://vargov.ru/img/catalog/904082ad2706cb5b.jpg",
+        "https://vargov.ru/img/catalog/7c358072dc677d89.jpg",
+        "https://vargov.ru/img/catalog/b9dba7a9e6b5b588.jpg",
+        "https://vargov.ru/img/catalog/97444e397ec35432.jpg",
+        "https://vargov.ru/img/catalog/f3d5eef9bc0cc16e.jpg",
+        "https://vargov.ru/img/catalog/f7b7b58eafe9a852.jpg",
+        "https://vargov.ru/img/catalog/b4a811add11571a0.jpg",
+        "https://vargov.ru/img/catalog/9b5788e39b5cdcb9.jpg",
+        "https://vargov.ru/img/catalog/533a872c4afe4bf6.jpg",
+        "https://vargov.ru/img/catalog/2c539a3e411f64f3.jpg",
+        "https://vargov.ru/img/catalog/a580fdfdaaa2add0.jpg",
+        "https://vargov.ru/img/catalog/e9c8ae6428541ad2.jpg",
+        "https://vargov.ru/img/catalog/cb6fd8ae3063413f.jpg",
+        "https://vargov.ru/img/catalog/07e805191a0023dc.jpg",
+        "https://vargov.ru/img/catalog/ac830385e0896618.jpg",
+        "https://vargov.ru/img/catalog/2332ba96feaaeba0.jpg",
+        "https://vargov.ru/img/catalog/139cd2140e562e86.jpg",
+        "https://vargov.ru/img/catalog/f1362a94dc79feed.jpg",
+        "https://vargov.ru/img/catalog/dd72bb4e5658a51f.jpg",
+        "https://vargov.ru/img/catalog/06267ebddef53288.jpg",
+        "https://vargov.ru/img/catalog/60d0d724495547c4.jpg",
+        "https://vargov.ru/img/catalog/8d025fce5f24e97e.jpg",
+        "https://vargov.ru/img/catalog/edd2917c71153c42.jpg",
+        "https://vargov.ru/img/catalog/77c74733fcfd3bd4.jpg",
+        "https://vargov.ru/img/catalog/e93f6ffd1825fa37.jpg",
+        "https://vargov.ru/img/catalog/15138471da9a1a69.jpg",
+        "https://vargov.ru/img/catalog/65fb0e805693ac02.jpg",
+        "https://vargov.ru/img/catalog/ac3247b00f6573ce.jpg",
+        "https://vargov.ru/img/catalog/63a6c8d865ea3c00.jpg",
+        "https://vargov.ru/img/catalog/b23e1c6b20c54ec3.jpg",
+        "https://vargov.ru/img/catalog/284c77c96feccff5.jpg",
+        "https://vargov.ru/img/catalog/1541f0519a0d9526.jpg",
+        "https://vargov.ru/img/catalog/2183c00c08c7de05.jpg",
+        "https://vargov.ru/img/catalog/67bb8f755d7683eb.jpg",
+        "https://vargov.ru/img/catalog/e15a069f783c99ee.jpg",
+        "https://vargov.ru/img/catalog/6280392c5fcfcabb.jpg",
+        "https://vargov.ru/img/catalog/050abf58ba89f2d0.jpg",
+        "https://vargov.ru/img/catalog/69160921ac58665f.jpg",
+        "https://vargov.ru/img/catalog/ada24f636d575437.jpg",
+        "https://vargov.ru/img/catalog/78ae8ebf4b41d996.jpg",
+        "https://vargov.ru/img/catalog/5029aedc9b792d2e.jpg",
+        "https://vargov.ru/img/catalog/f706a570bb97cdda.jpg",
+        "https://vargov.ru/img/catalog/2f2116a81f2df907.jpg",
+        "https://vargov.ru/img/catalog/ffc0fc5935bd624c.jpg",
+        "https://vargov.ru/img/catalog/6075010666efa1e6.jpg",
+        "https://vargov.ru/img/catalog/678601a151ae696e.jpg",
+        "https://vargov.ru/img/catalog/26ba5636e917bb70.jpg"
+      ],
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "description": "A composition about a book the wind has taken apart leaf by leaf. Every element is curved like a page at the moment it is turned, and every leaf has a metal edge —…"
     },
     {
       "@type": "Product",
