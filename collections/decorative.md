@@ -2,7 +2,7 @@
 
 Раздел на сайте: https://vargov.ru/decorative
 
-Позиций: 113
+Позиций: 114
 
 ## Состав
 
@@ -119,3 +119,4 @@
 - [LC0530](../products/decorative/LC0530.md) — Декоративная композиция — https://vargov.ru/catalog/lc0530
 - [LC0552](../products/decorative/LC0552.md) — Декоративная композиция — https://vargov.ru/catalog/lc0552
 - [LC0592](../products/decorative/LC0592.md) — Декоративная композиция — https://vargov.ru/catalog/lc0592
+- [LC0611](../products/decorative/LC0611.md) — Декоративная композиция — https://vargov.ru/catalog/lc0611

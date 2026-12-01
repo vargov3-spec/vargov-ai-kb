@@ -340,7 +340,7 @@
     {
       "@type": "Product",
       "@id": "https://vargov.ru/catalog/lc0611#product",
-      "name": "Lighting composition LC0611",
+      "name": "Decorative composition LC0611",
       "sku": "LC0611",
       "url": "https://vargov.ru/en/catalog/lc0611",
       "sameAs": [
@@ -350,7 +350,9 @@
         "https://vargov.ru/fr/catalog/lc0611",
         "https://vargov.ru/es/catalog/lc0611",
         "https://vargov.ru/vi/catalog/lc0611",
-        "https://vargov.ru/ar/catalog/lc0611"
+        "https://vargov.ru/ar/catalog/lc0611",
+        "https://configurator.vargov.ru/sku/lc0611/",
+        "https://vargov.design/en/sku/lc0611/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/1d0bdf5c47ea0369.jpg",
@@ -374,7 +376,7 @@
         "https://vargov.ru/img/catalog/b09cb9b99c837b5e.jpg",
         "https://vargov.ru/img/catalog/ed7528116487407d.jpg"
       ],
-      "category": "Lighting compositions",
+      "category": "Decorative compositions",
       "brand": {
         "@id": "https://vargov.ru#organization"
       },
@@ -397,7 +399,9 @@
         "https://vargov.ru/fr/catalog/lc0610",
         "https://vargov.ru/es/catalog/lc0610",
         "https://vargov.ru/vi/catalog/lc0610",
-        "https://vargov.ru/ar/catalog/lc0610"
+        "https://vargov.ru/ar/catalog/lc0610",
+        "https://configurator.vargov.ru/sku/lc0610/",
+        "https://vargov.design/en/sku/lc0610/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/cb2191908053bbb0.jpg",
@@ -444,7 +448,9 @@
         "https://vargov.ru/fr/catalog/lc0607",
         "https://vargov.ru/es/catalog/lc0607",
         "https://vargov.ru/vi/catalog/lc0607",
-        "https://vargov.ru/ar/catalog/lc0607"
+        "https://vargov.ru/ar/catalog/lc0607",
+        "https://configurator.vargov.ru/sku/lc0607/",
+        "https://vargov.design/en/sku/lc0607/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/7170302447b58d8f.jpg",
@@ -487,7 +493,9 @@
         "https://vargov.ru/fr/catalog/lc0605",
         "https://vargov.ru/es/catalog/lc0605",
         "https://vargov.ru/vi/catalog/lc0605",
-        "https://vargov.ru/ar/catalog/lc0605"
+        "https://vargov.ru/ar/catalog/lc0605",
+        "https://configurator.vargov.ru/sku/lc0605/",
+        "https://vargov.design/en/sku/lc0605/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/97cbd73b547e9038.jpg",
@@ -530,7 +538,9 @@
         "https://vargov.ru/fr/catalog/lc0604",
         "https://vargov.ru/es/catalog/lc0604",
         "https://vargov.ru/vi/catalog/lc0604",
-        "https://vargov.ru/ar/catalog/lc0604"
+        "https://vargov.ru/ar/catalog/lc0604",
+        "https://configurator.vargov.ru/sku/lc0604/",
+        "https://vargov.design/en/sku/lc0604/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/18d21f73b6d5e42b.jpg",
@@ -575,7 +585,9 @@
         "https://vargov.ru/fr/catalog/lc0603",
         "https://vargov.ru/es/catalog/lc0603",
         "https://vargov.ru/vi/catalog/lc0603",
-        "https://vargov.ru/ar/catalog/lc0603"
+        "https://vargov.ru/ar/catalog/lc0603",
+        "https://configurator.vargov.ru/sku/lc0603/",
+        "https://vargov.design/en/sku/lc0603/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/1d848aaae2002b0d.jpg",
@@ -59289,6 +59301,41 @@
           "identifier": "3f3985671fb24eaa99d19a266e131d42"
         }
       ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0606#product",
+      "name": "Floor lamp LC0606",
+      "sku": "LC0606",
+      "url": "https://vargov.ru/en/catalog/lc0606",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0606",
+        "https://vargov.ru/de/catalog/lc0606",
+        "https://vargov.ru/it/catalog/lc0606",
+        "https://vargov.ru/fr/catalog/lc0606",
+        "https://vargov.ru/es/catalog/lc0606",
+        "https://vargov.ru/vi/catalog/lc0606",
+        "https://vargov.ru/ar/catalog/lc0606"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/43642f7f4a0b7be3.jpg",
+        "https://vargov.ru/img/catalog/8fc42d07616a6c4c.jpg",
+        "https://vargov.ru/img/catalog/0223627b7d081809.jpg",
+        "https://vargov.ru/img/catalog/39535971e5f973d1.jpg",
+        "https://vargov.ru/img/catalog/dca805e76bb44f67.jpg",
+        "https://vargov.ru/img/catalog/fc960a10850dd1ee.jpg",
+        "https://vargov.ru/img/catalog/fc411ddddcb287bc.jpg",
+        "https://vargov.ru/img/catalog/1aa38a6370083c39.jpg"
+      ],
+      "description": "In the woods the caps catch the eye first. Only when you part the grass do you see how close the stems grow.",
+      "category": "Floor lamps, sconces, table art objects",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
     }
   ]
 }

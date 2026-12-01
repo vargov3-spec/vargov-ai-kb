@@ -2,7 +2,7 @@
 
 Section: https://vargov.ru/en/decorative
 
-Items: 113
+Items: 114
 
 ## Contents
 
@@ -119,3 +119,4 @@ Items: 113
 - [LC0530](../products/decorative/LC0530.md) — Decorative composition — https://vargov.ru/en/catalog/lc0530
 - [LC0552](../products/decorative/LC0552.md) — Decorative composition — https://vargov.ru/en/catalog/lc0552
 - [LC0592](../products/decorative/LC0592.md) — Decorative composition — https://vargov.ru/en/catalog/lc0592
+- [LC0611](../products/decorative/LC0611.md) — Decorative composition — https://vargov.ru/en/catalog/lc0611

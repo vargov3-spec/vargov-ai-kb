@@ -2,20 +2,20 @@
   {
     "code": "LC0611",
     "slug": "lc0611",
-    "category": "lighting",
+    "category": "decorative",
     "category_label": {
-      "ru": "Световые композиции",
-      "en": "Lighting compositions"
+      "ru": "Декоративные композиции",
+      "en": "Decorative compositions"
     },
     "type": {
-      "ru": "Световая композиция",
-      "en": "Lighting composition",
-      "de": "Lichtkomposition",
-      "it": "Composizione luminosa",
-      "fr": "Composition lumineuse",
-      "es": "Composición luminosa",
-      "vi": "Tác phẩm ánh sáng",
-      "ar": "تركيبة ضوئية"
+      "ru": "Декоративная композиция",
+      "en": "Decorative composition",
+      "de": "Dekorative Komposition",
+      "it": "Composizione decorativa",
+      "fr": "Composition décorative",
+      "es": "Composición decorativa",
+      "vi": "Tác phẩm trang trí",
+      "ar": "تركيبة زخرفية"
     },
     "urls": {
       "ru": "https://vargov.ru/catalog/lc0611",
@@ -90,14 +90,14 @@
       "ar": "آر ديكو وحِرفة مشاغل الجلود: جلد التمساح موتيفًا، والملمس بطلًا. الرسالة رسالة مكانة: قطعة لفضاءٍ داخلي يقدّر العمل اليدوي."
     },
     "made_to_order": {
-      "ru": "Количество пластин, их длины, материал и цвет, число и место отдельных огней, высоты подвеса — индивидуально, на заказ.",
-      "en": "The number of plates, their lengths, material and colour, the number and placement of the separate lights and the drop heights are all made to order.",
-      "de": "Anzahl der Platten, ihre Längen, Material und Farbe, Anzahl und Position der separaten Leuchten sowie die Abhänghöhen werden individuell auf Bestellung festgelegt.",
-      "it": "Il numero di lastre, le loro lunghezze, il materiale e il colore, il numero e la posizione delle luci separate e le altezze di sospensione sono su misura.",
-      "fr": "Le nombre de plaques, leurs longueurs, le matériau et la couleur, le nombre et l'emplacement des lumières séparées ainsi que les hauteurs de suspension sont sur mesure.",
-      "es": "El número de placas, sus longitudes, el material y el color, el número y la posición de las luces aparte y las alturas de suspensión se hacen a medida.",
-      "vi": "Số lượng tấm, chiều dài, chất liệu và màu sắc, số lượng và vị trí các đèn riêng, độ cao treo đều làm theo yêu cầu riêng.",
-      "ar": "عدد الصفائح، وأطوالها، والمادة واللون، وعدد الأضواء المستقلة ومواضعها، وارتفاعات التعليق — كلها تُنفَّذ حسب الطلب."
+      "ru": "В базовой комплектации композиция идёт без диодов. По желанию между пластинами можно добавить отдельно подвешенные светодиоды. Их количество и расположение, а также число, длину, материал, цвет и высоту подвеса пластин подбираем для каждого заказа.",
+      "en": "The standard composition comes without LEDs. Separate pendant LEDs can be added between the plates on request. Their number and placement, as well as the number, length, material, colour and hanging height of the plates, are chosen for each project.",
+      "de": "Die Grundausführung kommt ohne LEDs aus. Auf Wunsch können zwischen den Platten separat abgehängte LEDs ergänzt werden. Ihre Anzahl und Position sowie Anzahl, Länge, Material, Farbe und Abhängehöhe der Platten werden für jedes Projekt festgelegt.",
+      "it": "La versione base è priva di LED. Su richiesta si possono aggiungere LED sospesi singolarmente tra le lastre. Il numero e la posizione dei LED, così come il numero, la lunghezza, il materiale, il colore e l’altezza di sospensione delle lastre, sono definiti per ogni progetto.",
+      "fr": "La composition est proposée sans LED dans sa version de base. Sur demande, des LED peuvent être suspendues séparément entre les plaques. Leur nombre et leur emplacement, ainsi que le nombre, la longueur, le matériau, la couleur et la hauteur de suspension des plaques, sont définis pour chaque projet.",
+      "es": "La composición se entrega sin LED en su versión básica. Si se desea, se pueden añadir luces LED suspendidas individualmente entre las placas. La cantidad y la ubicación de las luces, así como el número, la longitud, el material, el color y la altura de suspensión de las placas, se eligen para cada proyecto.",
+      "vi": "Phiên bản tiêu chuẩn không có đèn LED. Theo yêu cầu, có thể bổ sung đèn LED treo riêng giữa các tấm. Số lượng và vị trí đèn, cũng như số lượng, chiều dài, chất liệu, màu sắc và độ cao treo của các tấm, được lựa chọn cho từng công trình.",
+      "ar": "تأتي التركيبة الأساسية من دون مصابيح LED. ويمكن عند الطلب إضافة مصابيح LED معلّقة بشكل مستقل بين الصفائح. يُحدَّد لكل مشروع عدد المصابيح ومواضعها، وكذلك عدد الصفائح وأطوالها ومادتها ولونها وارتفاع تعليقها."
     },
     "snippet": {
       "ru": "Композиция о выделанной коже. Каждая пластина — лоскут кожи крокодила: щитки идут рядами, как на настоящей шкуре, а сам лоскут изогнут, как в руках мастера, когда…",

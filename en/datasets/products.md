@@ -4,8 +4,8 @@ Compositions: 611
 
 | Section | Items |
 |---|---|
-| Lighting compositions | 360 |
-| Decorative compositions | 113 |
+| Lighting compositions | 359 |
+| Decorative compositions | 114 |
 | Sculptural compositions & décor | 82 |
 | Floor lamps, sconces, table art objects | 56 |
 
@@ -623,4 +623,4 @@ Compositions: 611
 | LC0605 | Lighting composition | https://vargov.ru/en/catalog/lc0605 |  |
 | LC0607 | Lighting composition | https://vargov.ru/en/catalog/lc0607 |  |
 | LC0610 | Lighting composition | https://vargov.ru/en/catalog/lc0610 |  |
-| LC0611 | Lighting composition | https://vargov.ru/en/catalog/lc0611 |  |
+| LC0611 | Decorative composition | https://vargov.ru/en/catalog/lc0611 |  |

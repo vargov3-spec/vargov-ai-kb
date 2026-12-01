@@ -2,7 +2,7 @@
 
 Section: https://vargov.ru/en/lighting
 
-Items: 360
+Items: 359
 
 ## Contents
 
@@ -365,4 +365,3 @@ Items: 360
 - [LC0605](../products/lighting/LC0605.md) — Lighting composition — https://vargov.ru/en/catalog/lc0605
 - [LC0607](../products/lighting/LC0607.md) — Lighting composition — https://vargov.ru/en/catalog/lc0607
 - [LC0610](../products/lighting/LC0610.md) — Lighting composition — https://vargov.ru/en/catalog/lc0610
-- [LC0611](../products/lighting/LC0611.md) — Lighting composition — https://vargov.ru/en/catalog/lc0611
