@@ -384,7 +384,42 @@
         "@id": "https://vargov.ru#organization"
       },
       "inLanguage": "en",
-      "description": "A composition about finished leather. Every plate is a piece of crocodile skin: the scales run in rows, as on a real hide, and the piece itself is curved as if in…"
+      "description": "A composition about finished leather. Every plate is a piece of crocodile skin: the scales run in rows, as on a real hide, and the piece itself is curved as if in…",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L200",
+          "value": "L200 × W65 × H110 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L200",
+          "value": 0.25,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L250",
+          "value": "L250 × W80 × H140 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L250",
+          "value": 0.48,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L300",
+          "value": "L300 × W95 × H160 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L300",
+          "value": 0.78,
+          "unitCode": "KGM"
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -433,7 +468,48 @@
         "@id": "https://vargov.ru#organization"
       },
       "inLanguage": "en",
-      "description": "A composition about the very first leaves. Each leaf has only just come out of the bud and is still folded in two along its midrib — this is how young leaves…"
+      "description": "A composition about the very first leaves. Each leaf has only just come out of the bud and is still folded in two along its midrib — this is how young leaves…",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H200",
+          "value": "L85 × W25 × H200 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200",
+          "value": 0.26,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L110 × W30 × H250 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 0.44,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300",
+          "value": "L130 × W35 × H300 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300",
+          "value": 0.66,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -478,7 +554,37 @@
         "@id": "https://vargov.ru#organization"
       },
       "inLanguage": "en",
-      "description": "A composition about a lotus pond seen from under the water. Overhead lie the leaves — wavy, with an uneven edge, their veins radiating from the centre, where on a…"
+      "description": "A composition about a lotus pond seen from under the water. Overhead lie the leaves — wavy, with an uneven edge, their veins radiating from the centre, where on a…",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø250",
+          "value": "Ø250 × H110 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø250",
+          "value": 0.93,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø300",
+          "value": "Ø300 × H130 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø300",
+          "value": 1.35,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -523,7 +629,48 @@
         "@id": "https://vargov.ru#organization"
       },
       "inLanguage": "en",
-      "description": "A composition about yarn. Threads come down from the ceiling, and from each hangs a spindle wound with yarn: the fibre has settled into a spiral and stopped…"
+      "description": "A composition about yarn. Threads come down from the ceiling, and from each hangs a spindle wound with yarn: the fibre has settled into a spiral and stopped…",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300",
+          "value": "L55 × W55 × H300 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300",
+          "value": 0.33,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350",
+          "value": "L60 × W60 × H350 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350",
+          "value": 0.46,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400",
+          "value": "L70 × W70 × H400 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400",
+          "value": 0.61,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -570,7 +717,48 @@
         "@id": "https://vargov.ru#organization"
       },
       "inLanguage": "en",
-      "description": "A composition about pearl oysters. Each shell stands slightly open: two wavy valves with an uneven edge, as if built up in layers, meet at the top and bottom, and…"
+      "description": "A composition about pearl oysters. Each shell stands slightly open: two wavy valves with an uneven edge, as if built up in layers, meet at the top and bottom, and…",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø200",
+          "value": "Ø120–200 × H130–200 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø200",
+          "value": 0.74,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø250",
+          "value": "Ø120–250 × H130–250 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø250",
+          "value": 1.21,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø300",
+          "value": "Ø120–300 × H130–300 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø300",
+          "value": 1.79,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per link of the set D200",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -665,7 +853,42 @@
         "@id": "https://vargov.ru#organization"
       },
       "inLanguage": "en",
-      "description": "A composition about a book the wind has taken apart leaf by leaf. Every element is curved like a page at the moment it is turned, and every leaf has a metal edge —…"
+      "description": "A composition about a book the wind has taken apart leaf by leaf. Every element is curved like a page at the moment it is turned, and every leaf has a metal edge —…",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H200",
+          "value": "L200 × W200 × H200 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200",
+          "value": 1.78,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L250 × W250 × H250 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 2.84,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300",
+          "value": "L300 × W300 × H300 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300",
+          "value": 4.14,
+          "unitCode": "KGM"
+        }
+      ]
     },
     {
       "@type": "Product",
