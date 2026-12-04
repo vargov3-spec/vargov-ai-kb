@@ -59559,6 +59559,300 @@
         "@id": "https://vargov.ru#organization"
       },
       "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0623#product",
+      "name": "Lighting composition LC0623",
+      "sku": "LC0623",
+      "url": "https://vargov.ru/en/catalog/lc0623",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0623",
+        "https://vargov.ru/de/catalog/lc0623",
+        "https://vargov.ru/it/catalog/lc0623",
+        "https://vargov.ru/fr/catalog/lc0623",
+        "https://vargov.ru/es/catalog/lc0623",
+        "https://vargov.ru/vi/catalog/lc0623",
+        "https://vargov.ru/ar/catalog/lc0623"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/b481a5eff6763ba5.jpg",
+        "https://vargov.ru/img/catalog/8ab99a482bde2ae2.jpg",
+        "https://vargov.ru/img/catalog/913097a496b2dae7.jpg",
+        "https://vargov.ru/img/catalog/240408d5669d3a74.jpg",
+        "https://vargov.ru/img/catalog/7601322f9ccd1b4d.jpg",
+        "https://vargov.ru/img/catalog/a995ff766a89ccae.jpg",
+        "https://vargov.ru/img/catalog/bf40570942b16cfe.jpg",
+        "https://vargov.ru/img/catalog/377e758ac11cba51.jpg",
+        "https://vargov.ru/img/catalog/a0de2331c27f5693.jpg",
+        "https://vargov.ru/img/catalog/0245fea74787b601.jpg",
+        "https://vargov.ru/img/catalog/3df6e521dc416227.jpg",
+        "https://vargov.ru/img/catalog/29b0512377f78c5a.jpg",
+        "https://vargov.ru/img/catalog/dac797e7bad01be6.jpg",
+        "https://vargov.ru/img/catalog/192cff50aad74c72.jpg",
+        "https://vargov.ru/img/catalog/e83c961dd16c0c49.jpg",
+        "https://vargov.ru/img/catalog/20d2de50529046b0.jpg",
+        "https://vargov.ru/img/catalog/cd53f41ce20c245a.jpg",
+        "https://vargov.ru/img/catalog/41a6617ee1e55626.jpg",
+        "https://vargov.ru/img/catalog/f1466811ae6dc27f.jpg",
+        "https://vargov.ru/img/catalog/e1b174fc901dedf3.jpg",
+        "https://vargov.ru/img/catalog/f3e416ff32fc89f3.jpg",
+        "https://vargov.ru/img/catalog/565dfe607ee93e06.jpg",
+        "https://vargov.ru/img/catalog/24b77e29a4fc24c2.jpg",
+        "https://vargov.ru/img/catalog/5bcd904f5ea25ece.jpg",
+        "https://vargov.ru/img/catalog/b442b8e0bbb23b07.jpg"
+      ],
+      "description": "The twisted pendants change profile as they turn, from a broad rippled face to a slender edge. They hang vertically in the cascading versions and lie along a…",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0621#product",
+      "name": "Lighting composition LC0621",
+      "sku": "LC0621",
+      "url": "https://vargov.ru/en/catalog/lc0621",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0621",
+        "https://vargov.ru/de/catalog/lc0621",
+        "https://vargov.ru/it/catalog/lc0621",
+        "https://vargov.ru/fr/catalog/lc0621",
+        "https://vargov.ru/es/catalog/lc0621",
+        "https://vargov.ru/vi/catalog/lc0621",
+        "https://vargov.ru/ar/catalog/lc0621"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/7367795e19625fef.jpg",
+        "https://vargov.ru/img/catalog/4abeab4841218f5b.jpg",
+        "https://vargov.ru/img/catalog/56d9b4622aa9952a.jpg",
+        "https://vargov.ru/img/catalog/f48a5c9a52cc3c40.jpg",
+        "https://vargov.ru/img/catalog/554b2d82c5f57af3.jpg",
+        "https://vargov.ru/img/catalog/19cfcd25a7beadd2.jpg",
+        "https://vargov.ru/img/catalog/682661c2296c6ef9.jpg",
+        "https://vargov.ru/img/catalog/370982c628d34a22.jpg",
+        "https://vargov.ru/img/catalog/a374cda5132b37b8.jpg"
+      ],
+      "description": "Light shines through long openings in the white ceramic body of each pendant. The gold-coloured fittings are metal. Small spheres hang in the gaps between them.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0620#product",
+      "name": "Lighting composition LC0620",
+      "sku": "LC0620",
+      "url": "https://vargov.ru/en/catalog/lc0620",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0620",
+        "https://vargov.ru/de/catalog/lc0620",
+        "https://vargov.ru/it/catalog/lc0620",
+        "https://vargov.ru/fr/catalog/lc0620",
+        "https://vargov.ru/es/catalog/lc0620",
+        "https://vargov.ru/vi/catalog/lc0620",
+        "https://vargov.ru/ar/catalog/lc0620"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/0d67a1769602e694.jpg",
+        "https://vargov.ru/img/catalog/7f84adfe6a242bec.jpg",
+        "https://vargov.ru/img/catalog/d3a7532d3f594472.jpg",
+        "https://vargov.ru/img/catalog/da429ae3e5b69bb5.jpg",
+        "https://vargov.ru/img/catalog/9619ea688efc0e0a.jpg",
+        "https://vargov.ru/img/catalog/80e72bc59ec0a4b5.jpg",
+        "https://vargov.ru/img/catalog/2669f5161a612cca.jpg",
+        "https://vargov.ru/img/catalog/0a439985724bb153.jpg",
+        "https://vargov.ru/img/catalog/77c3b028efac34ca.jpg",
+        "https://vargov.ru/img/catalog/366f73fb2c747f82.jpg",
+        "https://vargov.ru/img/catalog/62f3e02c4d0b3352.jpg",
+        "https://vargov.ru/img/catalog/a3a0d7c62e7ec8d1.jpg",
+        "https://vargov.ru/img/catalog/caae28bf27cd63b6.jpg",
+        "https://vargov.ru/img/catalog/67eac90e897b549d.jpg",
+        "https://vargov.ru/img/catalog/d280d70b02f4d68d.jpg",
+        "https://vargov.ru/img/catalog/38207a5cb9714079.jpg",
+        "https://vargov.ru/img/catalog/825849692b23374c.jpg",
+        "https://vargov.ru/img/catalog/0569b979c76ddab5.jpg",
+        "https://vargov.ru/img/catalog/f73ec56d8b03e0db.jpg",
+        "https://vargov.ru/img/catalog/b169252292227412.jpg",
+        "https://vargov.ru/img/catalog/54ebe0610b6e5cea.jpg",
+        "https://vargov.ru/img/catalog/37deb0b1ef96c6c6.jpg",
+        "https://vargov.ru/img/catalog/b5c943f9faa5db3a.jpg",
+        "https://vargov.ru/img/catalog/564429dd7e1d7856.jpg",
+        "https://vargov.ru/img/catalog/d7c76e4e10ff7804.jpg",
+        "https://vargov.ru/img/catalog/f312508e5c6ec673.jpg",
+        "https://vargov.ru/img/catalog/3e438dfee128704b.jpg",
+        "https://vargov.ru/img/catalog/7ab555c564884bb5.jpg",
+        "https://vargov.ru/img/catalog/0e06af6701285f63.jpg",
+        "https://vargov.ru/img/catalog/1aec714d5d9a5610.jpg",
+        "https://vargov.ru/img/catalog/99d7d8887c02196a.jpg",
+        "https://vargov.ru/img/catalog/afb2501c0d793175.jpg",
+        "https://vargov.ru/img/catalog/4234e9df062f43f0.jpg",
+        "https://vargov.ru/img/catalog/1f56c1d4f2661fb3.jpg",
+        "https://vargov.ru/img/catalog/d27bbee835e767fb.jpg",
+        "https://vargov.ru/img/catalog/ba08f6fc9a39f281.jpg",
+        "https://vargov.ru/img/catalog/73cbd79660ca7cbf.jpg",
+        "https://vargov.ru/img/catalog/b63c50887590516c.jpg",
+        "https://vargov.ru/img/catalog/46e262c57d6c38c4.jpg",
+        "https://vargov.ru/img/catalog/b9ec45917d0a85e6.jpg",
+        "https://vargov.ru/img/catalog/cfbfcea9198ac1da.jpg",
+        "https://vargov.ru/img/catalog/41e48e7b721e6f58.jpg",
+        "https://vargov.ru/img/catalog/ad65a0ef1e5793c7.jpg",
+        "https://vargov.ru/img/catalog/9412c60de78cc85c.jpg",
+        "https://vargov.ru/img/catalog/ccbf89b19869a808.jpg"
+      ],
+      "description": "The pointed lobes of each pendant trace the outline of a maple leaf. In the decorative versions, the leaves hang without light sources.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0619#product",
+      "name": "Lighting composition LC0619",
+      "sku": "LC0619",
+      "url": "https://vargov.ru/en/catalog/lc0619",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0619",
+        "https://vargov.ru/de/catalog/lc0619",
+        "https://vargov.ru/it/catalog/lc0619",
+        "https://vargov.ru/fr/catalog/lc0619",
+        "https://vargov.ru/es/catalog/lc0619",
+        "https://vargov.ru/vi/catalog/lc0619",
+        "https://vargov.ru/ar/catalog/lc0619"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/3447b21417b5f7d5.jpg",
+        "https://vargov.ru/img/catalog/81ce5b3cdbbeea87.jpg",
+        "https://vargov.ru/img/catalog/50b8aa9af9ac8166.jpg",
+        "https://vargov.ru/img/catalog/450c65ea56678f66.jpg",
+        "https://vargov.ru/img/catalog/b306c588a01c6087.jpg",
+        "https://vargov.ru/img/catalog/1903756886d545a3.jpg",
+        "https://vargov.ru/img/catalog/4345ddafd29cff56.jpg",
+        "https://vargov.ru/img/catalog/fef4dea51a8c39cf.jpg",
+        "https://vargov.ru/img/catalog/35ff773f58f1b8de.jpg"
+      ],
+      "description": "Each pendant is a vertical stack of faceted pieces with narrow gold-toned joins between the wider faces. Cream, pale green and ochre repeat at different heights.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0617#product",
+      "name": "Lighting composition LC0617",
+      "sku": "LC0617",
+      "url": "https://vargov.ru/en/catalog/lc0617",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0617",
+        "https://vargov.ru/de/catalog/lc0617",
+        "https://vargov.ru/it/catalog/lc0617",
+        "https://vargov.ru/fr/catalog/lc0617",
+        "https://vargov.ru/es/catalog/lc0617",
+        "https://vargov.ru/vi/catalog/lc0617",
+        "https://vargov.ru/ar/catalog/lc0617"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/3c26af8f194d9164.jpg",
+        "https://vargov.ru/img/catalog/544187d5d612508d.jpg",
+        "https://vargov.ru/img/catalog/5ca94130f17fc502.jpg",
+        "https://vargov.ru/img/catalog/a63e38ae7d0db60a.jpg",
+        "https://vargov.ru/img/catalog/7dd1a483c6e3b8f4.jpg",
+        "https://vargov.ru/img/catalog/7573a0d906b47331.jpg",
+        "https://vargov.ru/img/catalog/6e249b0b1ef6d584.jpg",
+        "https://vargov.ru/img/catalog/41fe791a006a7fb7.jpg",
+        "https://vargov.ru/img/catalog/fe192240fe40dcb3.jpg",
+        "https://vargov.ru/img/catalog/0afd286506d3ffc0.jpg"
+      ],
+      "description": "Irregular rings hang at different angles. Some face the viewer and reveal their open centres, while others turn edge-on.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0613#product",
+      "name": "Lighting composition LC0613",
+      "sku": "LC0613",
+      "url": "https://vargov.ru/en/catalog/lc0613",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0613",
+        "https://vargov.ru/de/catalog/lc0613",
+        "https://vargov.ru/it/catalog/lc0613",
+        "https://vargov.ru/fr/catalog/lc0613",
+        "https://vargov.ru/es/catalog/lc0613",
+        "https://vargov.ru/vi/catalog/lc0613",
+        "https://vargov.ru/ar/catalog/lc0613"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/8b82ac5ea3a9b97a.jpg",
+        "https://vargov.ru/img/catalog/40ee80f4e7c39e49.jpg",
+        "https://vargov.ru/img/catalog/bd66fea07a62431a.jpg",
+        "https://vargov.ru/img/catalog/7ae51b8d21e58c6b.jpg",
+        "https://vargov.ru/img/catalog/92b9d7c5787a530d.jpg",
+        "https://vargov.ru/img/catalog/fe53760617456517.jpg",
+        "https://vargov.ru/img/catalog/5a35ade19028b2ef.jpg",
+        "https://vargov.ru/img/catalog/ba1f13ee3fa98462.jpg",
+        "https://vargov.ru/img/catalog/9f1452d2abe047a1.jpg",
+        "https://vargov.ru/img/catalog/a4154e14fa73da95.jpg",
+        "https://vargov.ru/img/catalog/96c5d811b62fd30e.jpg",
+        "https://vargov.ru/img/catalog/221f8371ec52e499.jpg",
+        "https://vargov.ru/img/catalog/c7d123bef09647c8.jpg",
+        "https://vargov.ru/img/catalog/23a2bcea756fbd3d.jpg",
+        "https://vargov.ru/img/catalog/ba5fe7c7375348d0.jpg",
+        "https://vargov.ru/img/catalog/2de9af7b5ccfeebf.jpg",
+        "https://vargov.ru/img/catalog/37a09d5d327055ab.jpg",
+        "https://vargov.ru/img/catalog/01c1e4652e508e3f.jpg",
+        "https://vargov.ru/img/catalog/1598be98c041ba79.jpg",
+        "https://vargov.ru/img/catalog/6c75c7966c5c91ed.jpg",
+        "https://vargov.ru/img/catalog/7914d1db88decb23.jpg",
+        "https://vargov.ru/img/catalog/a7170f20d2a7d5aa.jpg",
+        "https://vargov.ru/img/catalog/55bad6fe982b09a6.jpg",
+        "https://vargov.ru/img/catalog/78e4b0cd7a671b8c.jpg",
+        "https://vargov.ru/img/catalog/fbb8d7140ecf166d.jpg",
+        "https://vargov.ru/img/catalog/330ef5a37debcef6.jpg",
+        "https://vargov.ru/img/catalog/bc880ac356479e52.jpg",
+        "https://vargov.ru/img/catalog/cd7c508a55aa88a6.jpg",
+        "https://vargov.ru/img/catalog/83e54465d3dfd5bd.jpg",
+        "https://vargov.ru/img/catalog/1dc8645682b5ea01.jpg",
+        "https://vargov.ru/img/catalog/23d3bd52dfdae451.jpg",
+        "https://vargov.ru/img/catalog/e1c2e2f94c61a840.jpg",
+        "https://vargov.ru/img/catalog/6a41f3c48ac6dd19.jpg",
+        "https://vargov.ru/img/catalog/80f0a60178f5c567.jpg"
+      ],
+      "description": "The elongated pendants taper at the ends. Hung flat, they trace a shallow wave. Hung vertically at different heights, they form a cascade with a distinct low point.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
     }
   ]
 }
