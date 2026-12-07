@@ -1,5 +1,602 @@
 [
   {
+    "code": "LC0623",
+    "slug": "lc0623",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": null,
+      "it": null,
+      "fr": null,
+      "es": null,
+      "vi": null,
+      "ar": null
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0623",
+      "en": "https://vargov.ru/en/catalog/lc0623",
+      "de": "https://vargov.ru/de/catalog/lc0623",
+      "it": "https://vargov.ru/it/catalog/lc0623",
+      "fr": "https://vargov.ru/fr/catalog/lc0623",
+      "es": "https://vargov.ru/es/catalog/lc0623",
+      "vi": "https://vargov.ru/vi/catalog/lc0623",
+      "ar": "https://vargov.ru/ar/catalog/lc0623"
+    },
+    "image": "https://vargov.ru/img/catalog/7601322f9ccd1b4d.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/7601322f9ccd1b4d.jpg",
+      "https://vargov.ru/img/catalog/192cff50aad74c72.jpg",
+      "https://vargov.ru/img/catalog/b481a5eff6763ba5.jpg",
+      "https://vargov.ru/img/catalog/0245fea74787b601.jpg",
+      "https://vargov.ru/img/catalog/8ab99a482bde2ae2.jpg",
+      "https://vargov.ru/img/catalog/3df6e521dc416227.jpg",
+      "https://vargov.ru/img/catalog/913097a496b2dae7.jpg",
+      "https://vargov.ru/img/catalog/29b0512377f78c5a.jpg",
+      "https://vargov.ru/img/catalog/240408d5669d3a74.jpg",
+      "https://vargov.ru/img/catalog/dac797e7bad01be6.jpg",
+      "https://vargov.ru/img/catalog/a995ff766a89ccae.jpg",
+      "https://vargov.ru/img/catalog/e83c961dd16c0c49.jpg",
+      "https://vargov.ru/img/catalog/bf40570942b16cfe.jpg",
+      "https://vargov.ru/img/catalog/20d2de50529046b0.jpg",
+      "https://vargov.ru/img/catalog/377e758ac11cba51.jpg",
+      "https://vargov.ru/img/catalog/cd53f41ce20c245a.jpg",
+      "https://vargov.ru/img/catalog/a0de2331c27f5693.jpg",
+      "https://vargov.ru/img/catalog/41a6617ee1e55626.jpg",
+      "https://vargov.ru/img/catalog/f1466811ae6dc27f.jpg",
+      "https://vargov.ru/img/catalog/e1b174fc901dedf3.jpg",
+      "https://vargov.ru/img/catalog/f3e416ff32fc89f3.jpg",
+      "https://vargov.ru/img/catalog/565dfe607ee93e06.jpg",
+      "https://vargov.ru/img/catalog/24b77e29a4fc24c2.jpg",
+      "https://vargov.ru/img/catalog/5bcd904f5ea25ece.jpg",
+      "https://vargov.ru/img/catalog/b442b8e0bbb23b07.jpg"
+    ],
+    "gallery_total": 25,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Закрученные подвески меняют силуэт при повороте: широкая волнистая поверхность сужается до тонкой кромки. Элементы можно расположить вертикально либо развернуть вдоль горизонтальной волны.\n\nВ галерее представлены прозрачные композиции с янтарными и рубиновыми оттенками, а также бирюзовые варианты.",
+      "en": "The twisted pendants change profile as they turn, from a broad rippled face to a slender edge. They hang vertically in the cascading versions and lie along a horizontal wave in others.\n\nThe gallery includes clear arrangements with amber and ruby tones, alongside turquoise versions."
+    },
+    "where_it_works": {
+      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
+      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+    },
+    "style": {
+      "ru": "Спиральные формы и цветные прозрачные поверхности.",
+      "en": "Twisting forms and translucent colour."
+    },
+    "made_to_order": {
+      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
+      "en": "The overall dimensions and suspension heights are specified for each project."
+    },
+    "snippet": {
+      "ru": "Закрученные подвески меняют силуэт при повороте: широкая волнистая поверхность сужается до тонкой кромки.",
+      "en": "The twisted pendants change profile as they turn, from a broad rippled face to a slender edge. They hang vertically in the cascading versions and lie along a…"
+    }
+  },
+  {
+    "code": "LC0621",
+    "slug": "lc0621",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": null,
+      "it": null,
+      "fr": null,
+      "es": null,
+      "vi": null,
+      "ar": null
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0621",
+      "en": "https://vargov.ru/en/catalog/lc0621",
+      "de": "https://vargov.ru/de/catalog/lc0621",
+      "it": "https://vargov.ru/it/catalog/lc0621",
+      "fr": "https://vargov.ru/fr/catalog/lc0621",
+      "es": "https://vargov.ru/es/catalog/lc0621",
+      "vi": "https://vargov.ru/vi/catalog/lc0621",
+      "ar": "https://vargov.ru/ar/catalog/lc0621"
+    },
+    "image": "https://vargov.ru/img/catalog/a374cda5132b37b8.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/a374cda5132b37b8.jpg",
+      "https://vargov.ru/img/catalog/7367795e19625fef.jpg",
+      "https://vargov.ru/img/catalog/4abeab4841218f5b.jpg",
+      "https://vargov.ru/img/catalog/56d9b4622aa9952a.jpg",
+      "https://vargov.ru/img/catalog/f48a5c9a52cc3c40.jpg",
+      "https://vargov.ru/img/catalog/554b2d82c5f57af3.jpg",
+      "https://vargov.ru/img/catalog/19cfcd25a7beadd2.jpg",
+      "https://vargov.ru/img/catalog/682661c2296c6ef9.jpg",
+      "https://vargov.ru/img/catalog/370982c628d34a22.jpg"
+    ],
+    "gallery_total": 9,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Свет проходит через продольные прорези в белом керамическом корпусе каждой подвески. Золотистая фурнитура выполнена из металла. Между ними на тонких подвесах расположены небольшие сферы.\n\nВ широких композициях овалы выстраиваются плавной дугой. В каскадных вариантах нижние элементы сходятся к центру.",
+      "en": "Light shines through long openings in the white ceramic body of each pendant. The gold-coloured fittings are metal. Small spheres hang in the gaps between them.\n\nIn the wider arrangements the ovals trace a gentle arc. In the cascading versions the lowest pendants draw together towards the centre."
+    },
+    "where_it_works": {
+      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
+      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+    },
+    "style": {
+      "ru": "Овальные контуры, продольные прорези и контрастные округлые детали.",
+      "en": "Oval outlines, long openings and contrasting rounded details."
+    },
+    "made_to_order": {
+      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
+      "en": "The overall dimensions and suspension heights are specified for each project."
+    },
+    "snippet": {
+      "ru": "Свет проходит через продольные прорези в белом керамическом корпусе каждой подвески. Золотистая фурнитура выполнена из металла.",
+      "en": "Light shines through long openings in the white ceramic body of each pendant. The gold-coloured fittings are metal. Small spheres hang in the gaps between them."
+    }
+  },
+  {
+    "code": "LC0620",
+    "slug": "lc0620",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": null,
+      "it": null,
+      "fr": null,
+      "es": null,
+      "vi": null,
+      "ar": null
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0620",
+      "en": "https://vargov.ru/en/catalog/lc0620",
+      "de": "https://vargov.ru/de/catalog/lc0620",
+      "it": "https://vargov.ru/it/catalog/lc0620",
+      "fr": "https://vargov.ru/fr/catalog/lc0620",
+      "es": "https://vargov.ru/es/catalog/lc0620",
+      "vi": "https://vargov.ru/vi/catalog/lc0620",
+      "ar": "https://vargov.ru/ar/catalog/lc0620"
+    },
+    "image": "https://vargov.ru/img/catalog/afb2501c0d793175.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/afb2501c0d793175.jpg",
+      "https://vargov.ru/img/catalog/67eac90e897b549d.jpg",
+      "https://vargov.ru/img/catalog/cfbfcea9198ac1da.jpg",
+      "https://vargov.ru/img/catalog/7ab555c564884bb5.jpg",
+      "https://vargov.ru/img/catalog/366f73fb2c747f82.jpg",
+      "https://vargov.ru/img/catalog/73cbd79660ca7cbf.jpg",
+      "https://vargov.ru/img/catalog/0e06af6701285f63.jpg",
+      "https://vargov.ru/img/catalog/62f3e02c4d0b3352.jpg",
+      "https://vargov.ru/img/catalog/b63c50887590516c.jpg",
+      "https://vargov.ru/img/catalog/1aec714d5d9a5610.jpg",
+      "https://vargov.ru/img/catalog/a3a0d7c62e7ec8d1.jpg",
+      "https://vargov.ru/img/catalog/46e262c57d6c38c4.jpg",
+      "https://vargov.ru/img/catalog/99d7d8887c02196a.jpg",
+      "https://vargov.ru/img/catalog/caae28bf27cd63b6.jpg",
+      "https://vargov.ru/img/catalog/b9ec45917d0a85e6.jpg",
+      "https://vargov.ru/img/catalog/4234e9df062f43f0.jpg",
+      "https://vargov.ru/img/catalog/d280d70b02f4d68d.jpg",
+      "https://vargov.ru/img/catalog/41e48e7b721e6f58.jpg",
+      "https://vargov.ru/img/catalog/1f56c1d4f2661fb3.jpg",
+      "https://vargov.ru/img/catalog/38207a5cb9714079.jpg",
+      "https://vargov.ru/img/catalog/ad65a0ef1e5793c7.jpg",
+      "https://vargov.ru/img/catalog/d27bbee835e767fb.jpg",
+      "https://vargov.ru/img/catalog/825849692b23374c.jpg",
+      "https://vargov.ru/img/catalog/9412c60de78cc85c.jpg",
+      "https://vargov.ru/img/catalog/ba08f6fc9a39f281.jpg",
+      "https://vargov.ru/img/catalog/0569b979c76ddab5.jpg",
+      "https://vargov.ru/img/catalog/ccbf89b19869a808.jpg",
+      "https://vargov.ru/img/catalog/f73ec56d8b03e0db.jpg",
+      "https://vargov.ru/img/catalog/0d67a1769602e694.jpg",
+      "https://vargov.ru/img/catalog/b169252292227412.jpg",
+      "https://vargov.ru/img/catalog/7f84adfe6a242bec.jpg",
+      "https://vargov.ru/img/catalog/54ebe0610b6e5cea.jpg",
+      "https://vargov.ru/img/catalog/d3a7532d3f594472.jpg",
+      "https://vargov.ru/img/catalog/37deb0b1ef96c6c6.jpg",
+      "https://vargov.ru/img/catalog/da429ae3e5b69bb5.jpg",
+      "https://vargov.ru/img/catalog/b5c943f9faa5db3a.jpg",
+      "https://vargov.ru/img/catalog/9619ea688efc0e0a.jpg",
+      "https://vargov.ru/img/catalog/564429dd7e1d7856.jpg",
+      "https://vargov.ru/img/catalog/80e72bc59ec0a4b5.jpg",
+      "https://vargov.ru/img/catalog/d7c76e4e10ff7804.jpg",
+      "https://vargov.ru/img/catalog/2669f5161a612cca.jpg",
+      "https://vargov.ru/img/catalog/f312508e5c6ec673.jpg",
+      "https://vargov.ru/img/catalog/0a439985724bb153.jpg",
+      "https://vargov.ru/img/catalog/3e438dfee128704b.jpg",
+      "https://vargov.ru/img/catalog/77c3b028efac34ca.jpg"
+    ],
+    "gallery_total": 45,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "У каждого подвесного листа резной контур с острыми лопастями, как у клёна. В декоративных вариантах листья подвешены без источников света. В световых исполнениях между листьями видны светящиеся точки.\n\nСреди вариантов есть сочетания прозрачных и золотистых листьев, белые композиции и цветные с зелёными и красными листьями.",
+      "en": "The pointed lobes of each pendant trace the outline of a maple leaf. In the decorative versions, the leaves hang without light sources. In the illuminated versions, points of light appear between the leaves.\n\nFinishes shown include clear and gold-toned leaves, white arrangements, and a combination of green and red."
+    },
+    "where_it_works": {
+      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
+      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+    },
+    "style": {
+      "ru": "Ботанические формы с чётко очерченными лопастями листьев.",
+      "en": "Botanical forms with sharply defined leaf lobes."
+    },
+    "made_to_order": {
+      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
+      "en": "The overall dimensions and suspension heights are specified for each project."
+    },
+    "snippet": {
+      "ru": "У каждого подвесного листа резной контур с острыми лопастями, как у клёна. В декоративных вариантах листья подвешены без источников света.",
+      "en": "The pointed lobes of each pendant trace the outline of a maple leaf. In the decorative versions, the leaves hang without light sources."
+    }
+  },
+  {
+    "code": "LC0619",
+    "slug": "lc0619",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": null,
+      "it": null,
+      "fr": null,
+      "es": null,
+      "vi": null,
+      "ar": null
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0619",
+      "en": "https://vargov.ru/en/catalog/lc0619",
+      "de": "https://vargov.ru/de/catalog/lc0619",
+      "it": "https://vargov.ru/it/catalog/lc0619",
+      "fr": "https://vargov.ru/fr/catalog/lc0619",
+      "es": "https://vargov.ru/es/catalog/lc0619",
+      "vi": "https://vargov.ru/vi/catalog/lc0619",
+      "ar": "https://vargov.ru/ar/catalog/lc0619"
+    },
+    "image": "https://vargov.ru/img/catalog/1903756886d545a3.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/1903756886d545a3.jpg",
+      "https://vargov.ru/img/catalog/3447b21417b5f7d5.jpg",
+      "https://vargov.ru/img/catalog/81ce5b3cdbbeea87.jpg",
+      "https://vargov.ru/img/catalog/50b8aa9af9ac8166.jpg",
+      "https://vargov.ru/img/catalog/450c65ea56678f66.jpg",
+      "https://vargov.ru/img/catalog/b306c588a01c6087.jpg",
+      "https://vargov.ru/img/catalog/4345ddafd29cff56.jpg",
+      "https://vargov.ru/img/catalog/fef4dea51a8c39cf.jpg",
+      "https://vargov.ru/img/catalog/35ff773f58f1b8de.jpg"
+    ],
+    "gallery_total": 9,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "На каждом подвесе несколько гранёных деталей собраны в вертикальную цепочку. Между широкими гранями видны узкие золотистые перемычки.\n\nКремовые, светло-зелёные и охристые оттенки повторяются на разных высотах. В галерее есть вытянутые по горизонтали композиции и каскады, сходящиеся книзу.",
+      "en": "Each pendant is a vertical stack of faceted pieces with narrow gold-toned joins between the wider faces.\n\nCream, pale green and ochre repeat at different heights. The gallery includes wide arrangements and cascades that taper towards a low point."
+    },
+    "where_it_works": {
+      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
+      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+    },
+    "style": {
+      "ru": "Гранёные силуэты и чередование тёплых и холодных оттенков.",
+      "en": "Faceted silhouettes with alternating warm and cool tones."
+    },
+    "made_to_order": {
+      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
+      "en": "The overall dimensions and suspension heights are specified for each project."
+    },
+    "snippet": {
+      "ru": "На каждом подвесе несколько гранёных деталей собраны в вертикальную цепочку. Между широкими гранями видны узкие золотистые перемычки.",
+      "en": "Each pendant is a vertical stack of faceted pieces with narrow gold-toned joins between the wider faces. Cream, pale green and ochre repeat at different heights."
+    }
+  },
+  {
+    "code": "LC0617",
+    "slug": "lc0617",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": null,
+      "it": null,
+      "fr": null,
+      "es": null,
+      "vi": null,
+      "ar": null
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0617",
+      "en": "https://vargov.ru/en/catalog/lc0617",
+      "de": "https://vargov.ru/de/catalog/lc0617",
+      "it": "https://vargov.ru/it/catalog/lc0617",
+      "fr": "https://vargov.ru/fr/catalog/lc0617",
+      "es": "https://vargov.ru/es/catalog/lc0617",
+      "vi": "https://vargov.ru/vi/catalog/lc0617",
+      "ar": "https://vargov.ru/ar/catalog/lc0617"
+    },
+    "image": "https://vargov.ru/img/catalog/a63e38ae7d0db60a.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/a63e38ae7d0db60a.jpg",
+      "https://vargov.ru/img/catalog/3c26af8f194d9164.jpg",
+      "https://vargov.ru/img/catalog/544187d5d612508d.jpg",
+      "https://vargov.ru/img/catalog/5ca94130f17fc502.jpg",
+      "https://vargov.ru/img/catalog/7dd1a483c6e3b8f4.jpg",
+      "https://vargov.ru/img/catalog/7573a0d906b47331.jpg",
+      "https://vargov.ru/img/catalog/6e249b0b1ef6d584.jpg",
+      "https://vargov.ru/img/catalog/41fe791a006a7fb7.jpg",
+      "https://vargov.ru/img/catalog/fe192240fe40dcb3.jpg",
+      "https://vargov.ru/img/catalog/0afd286506d3ffc0.jpg"
+    ],
+    "gallery_total": 10,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Кольца неправильной формы повёрнуты под разными углами. В одних ракурсах видны просветы между их краями, в других кольца выглядят узкими и вытянутыми.\n\nМежду прозрачными и янтарными кольцами висят небольшие отдельные светильники. Подвесы разной длины задают силуэт композиции.",
+      "en": "Irregular rings hang at different angles. Some face the viewer and reveal their open centres, while others turn edge-on.\n\nSmall individual lights hang between the clear and amber rings. The suspension lengths define the outline of each arrangement."
+    },
+    "where_it_works": {
+      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
+      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+    },
+    "style": {
+      "ru": "Неровные кольца и точечные источники света.",
+      "en": "Irregular rings punctuated by points of light."
+    },
+    "made_to_order": {
+      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
+      "en": "The overall dimensions and suspension heights are specified for each project."
+    },
+    "snippet": {
+      "ru": "Кольца неправильной формы повёрнуты под разными углами. В одних ракурсах видны просветы между их краями, в других кольца выглядят узкими и вытянутыми.",
+      "en": "Irregular rings hang at different angles. Some face the viewer and reveal their open centres, while others turn edge-on."
+    }
+  },
+  {
+    "code": "LC0613",
+    "slug": "lc0613",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": null,
+      "it": null,
+      "fr": null,
+      "es": null,
+      "vi": null,
+      "ar": null
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0613",
+      "en": "https://vargov.ru/en/catalog/lc0613",
+      "de": "https://vargov.ru/de/catalog/lc0613",
+      "it": "https://vargov.ru/it/catalog/lc0613",
+      "fr": "https://vargov.ru/fr/catalog/lc0613",
+      "es": "https://vargov.ru/es/catalog/lc0613",
+      "vi": "https://vargov.ru/vi/catalog/lc0613",
+      "ar": "https://vargov.ru/ar/catalog/lc0613"
+    },
+    "image": "https://vargov.ru/img/catalog/8b82ac5ea3a9b97a.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/8b82ac5ea3a9b97a.jpg",
+      "https://vargov.ru/img/catalog/40ee80f4e7c39e49.jpg",
+      "https://vargov.ru/img/catalog/bd66fea07a62431a.jpg",
+      "https://vargov.ru/img/catalog/7ae51b8d21e58c6b.jpg",
+      "https://vargov.ru/img/catalog/92b9d7c5787a530d.jpg",
+      "https://vargov.ru/img/catalog/fe53760617456517.jpg",
+      "https://vargov.ru/img/catalog/5a35ade19028b2ef.jpg",
+      "https://vargov.ru/img/catalog/ba1f13ee3fa98462.jpg",
+      "https://vargov.ru/img/catalog/9f1452d2abe047a1.jpg",
+      "https://vargov.ru/img/catalog/a4154e14fa73da95.jpg",
+      "https://vargov.ru/img/catalog/96c5d811b62fd30e.jpg",
+      "https://vargov.ru/img/catalog/221f8371ec52e499.jpg",
+      "https://vargov.ru/img/catalog/c7d123bef09647c8.jpg",
+      "https://vargov.ru/img/catalog/23a2bcea756fbd3d.jpg",
+      "https://vargov.ru/img/catalog/ba5fe7c7375348d0.jpg",
+      "https://vargov.ru/img/catalog/2de9af7b5ccfeebf.jpg",
+      "https://vargov.ru/img/catalog/37a09d5d327055ab.jpg",
+      "https://vargov.ru/img/catalog/01c1e4652e508e3f.jpg",
+      "https://vargov.ru/img/catalog/1598be98c041ba79.jpg",
+      "https://vargov.ru/img/catalog/6c75c7966c5c91ed.jpg",
+      "https://vargov.ru/img/catalog/7914d1db88decb23.jpg",
+      "https://vargov.ru/img/catalog/a7170f20d2a7d5aa.jpg",
+      "https://vargov.ru/img/catalog/55bad6fe982b09a6.jpg",
+      "https://vargov.ru/img/catalog/78e4b0cd7a671b8c.jpg",
+      "https://vargov.ru/img/catalog/fbb8d7140ecf166d.jpg",
+      "https://vargov.ru/img/catalog/330ef5a37debcef6.jpg",
+      "https://vargov.ru/img/catalog/bc880ac356479e52.jpg",
+      "https://vargov.ru/img/catalog/cd7c508a55aa88a6.jpg",
+      "https://vargov.ru/img/catalog/83e54465d3dfd5bd.jpg",
+      "https://vargov.ru/img/catalog/1dc8645682b5ea01.jpg",
+      "https://vargov.ru/img/catalog/23d3bd52dfdae451.jpg",
+      "https://vargov.ru/img/catalog/e1c2e2f94c61a840.jpg",
+      "https://vargov.ru/img/catalog/6a41f3c48ac6dd19.jpg",
+      "https://vargov.ru/img/catalog/80f0a60178f5c567.jpg"
+    ],
+    "gallery_total": 34,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Вытянутые подвески с заострёнными концами можно расположить плашмя или вертикально. В первом случае они образуют лёгкую волну, во втором — каскад с заметной нижней вершиной.\n\nВ галерее показаны сочетания белых и прозрачных элементов, а также варианты с розово-красными акцентами.",
+      "en": "The elongated pendants taper at the ends. Hung flat, they trace a shallow wave. Hung vertically at different heights, they form a cascade with a distinct low point.\n\nThe gallery shows white and clear arrangements as well as versions with rose-red accents."
+    },
+    "where_it_works": {
+      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
+      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+    },
+    "style": {
+      "ru": "Заострённые формы и открытые промежутки между подвесками.",
+      "en": "Tapered forms with open space between pendants."
+    },
+    "made_to_order": {
+      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
+      "en": "The overall dimensions and suspension heights are specified for each project."
+    },
+    "snippet": {
+      "ru": "Вытянутые подвески с заострёнными концами можно расположить плашмя или вертикально. В первом случае они образуют лёгкую волну, во втором — каскад с заметной нижней…",
+      "en": "The elongated pendants taper at the ends. Hung flat, they trace a shallow wave. Hung vertically at different heights, they form a cascade with a distinct low point."
+    }
+  },
+  {
+    "code": "LC0606",
+    "slug": "lc0606",
+    "category": "floor-table-lamps",
+    "category_label": {
+      "ru": "Торшеры и арт-объекты",
+      "en": "Floor lamps, sconces, table art objects"
+    },
+    "type": {
+      "ru": "Торшер",
+      "en": "Floor lamp",
+      "de": "Stehleuchte",
+      "it": "Piantana",
+      "fr": "Lampadaire",
+      "es": "Lámpara de pie",
+      "vi": "Đèn cây",
+      "ar": "مصباح أرضي"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0606",
+      "en": "https://vargov.ru/en/catalog/lc0606",
+      "de": "https://vargov.ru/de/catalog/lc0606",
+      "it": "https://vargov.ru/it/catalog/lc0606",
+      "fr": "https://vargov.ru/fr/catalog/lc0606",
+      "es": "https://vargov.ru/es/catalog/lc0606",
+      "vi": "https://vargov.ru/vi/catalog/lc0606",
+      "ar": "https://vargov.ru/ar/catalog/lc0606"
+    },
+    "image": "https://vargov.ru/img/catalog/8548f783cb28d7b7.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/8548f783cb28d7b7.jpg",
+      "https://vargov.ru/img/catalog/8075be7638ae05ee.jpg",
+      "https://vargov.ru/img/catalog/701e345dda3b0822.jpg",
+      "https://vargov.ru/img/catalog/04fa621689ce2e71.jpg",
+      "https://vargov.ru/img/catalog/c83dcf6d75e94fec.jpg",
+      "https://vargov.ru/img/catalog/9c9ff718d033ed5a.jpg",
+      "https://vargov.ru/img/catalog/4d1ef0e50618741e.jpg",
+      "https://vargov.ru/img/catalog/84b2c3a3a466b920.jpg"
+    ],
+    "gallery_total": 8,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "В лесу мы сначала замечаем шляпки и только потом, раздвинув траву, видим, как тесно растут ножки. Здесь шляпки подняты так высоко, что из кресла рядом виден пологий свод самой верхней.\n\nИз тёмного цилиндрического основания с узким золотистым ободом поднимаются три прозрачные ножки. Они слегка расходятся и на разной высоте раскрываются широкими шляпками из синтетического стекла. Сквозь ближнюю шляпку виден край дальней. Если обойти торшер, две шляпки на мгновение складываются в один силуэт и снова расходятся.\n\nДнём сквозь шляпки виден интерьер, и цвет стены становится частью композиции. Вечером у самых ножек светится круглая плоскость основания. Свет играет в толще стекла. С одного ракурса шляпка кажется почти невесомой, с другого яснее проступают её глубина и мягкий изгиб.",
+      "en": "In the woods the caps catch the eye first. Only when you part the grass do you see how close the stems grow. From a nearby armchair you can look up at the shallow arch of the highest cap.\n\nThree transparent stems rise from a dark cylindrical base with a narrow gold-coloured rim. They spread slightly and flare at different heights into broad caps of synthetic glass. The edge of a farther cap shows through the one in front. As you walk around the lamp, two caps briefly share an outline before drawing apart again.\n\nBy day, the room is visible through the caps, and the colour of the wall becomes part of the composition. In the evening the circular top of the base glows at the foot of the stems. Light plays within the glass. From one angle a cap looks almost weightless. From another its depth and gentle curve come into view.",
+      "de": "Im Wald fallen zuerst die Hüte auf. Erst wenn man das Gras beiseiteschiebt, sieht man, wie dicht die Stiele beieinanderstehen. Von einem Sessel daneben lässt sich die flache Wölbung des höchsten Hutes von unten betrachten.\n\nAus einem dunklen zylindrischen Sockel mit schmalem goldfarbenem Rand ragen drei transparente Stiele. Sie streben leicht auseinander und weiten sich auf unterschiedlicher Höhe zu breiten Hüten aus synthetischem Glas. Durch den vorderen Hut ist der Rand des hinteren zu sehen. Beim Umrunden der Leuchte verschmelzen zwei Umrisse für einen Augenblick und trennen sich wieder.\n\nBei Tageslicht bleibt das Zimmer durch die Hüte hindurch sichtbar, die Farbe der Wand wird Teil der Komposition. Abends leuchtet die runde Oberseite des Sockels am Fuß der Stiele. Das Licht spielt im Inneren des Glases. Von einer Seite wirkt der Hut fast schwerelos, von einer anderen treten seine Tiefe und die sanfte Wölbung hervor.",
+      "it": "Nel bosco si notano prima i cappelli. Solo scostando l’erba si vede quanto crescano vicini i gambi. Basta sedersi su una poltrona accanto per scorgere dal basso la lieve volta del cappello più alto.\n\nDa una base cilindrica scura, bordata da un sottile anello dorato, si alzano tre gambi trasparenti. Si divaricano appena e a diverse altezze si aprono in ampi cappelli di vetro sintetico. Attraverso quello in primo piano si vede il bordo di quello più lontano. Girando intorno alla lampada, i contorni di due cappelli per un istante si uniscono e poi tornano a separarsi.\n\nDi giorno la stanza si intravede attraverso i cappelli e il colore della parete entra nella composizione. La sera si illumina la superficie circolare della base ai piedi dei gambi. La luce gioca nello spessore del vetro. Da un lato il cappello sembra quasi senza peso, da un altro emergono la sua profondità e la dolce curvatura.",
+      "fr": "En forêt, on remarque d’abord les chapeaux. Il faut écarter les herbes pour voir à quel point les pieds poussent serrés. Depuis un fauteuil voisin, on peut observer par en dessous la voûte peu profonde du plus haut chapeau.\n\nTrois pieds transparents s’élèvent d’un socle cylindrique sombre bordé d’un mince anneau doré. Ils s’écartent légèrement et s’évasent à différentes hauteurs en larges chapeaux de verre synthétique. À travers le premier se dessine le bord de celui qui se trouve derrière. En tournant autour du lampadaire, on voit deux chapeaux se fondre un instant en une seule silhouette, puis se détacher de nouveau.\n\nLe jour, la pièce reste visible à travers les chapeaux et la couleur du mur entre dans la composition. Le soir, la surface ronde du socle s’éclaire à la naissance des pieds. La lumière joue dans l’épaisseur du verre. Sous un angle, le chapeau semble presque sans poids. Sous un autre, sa profondeur et sa courbe douce se révèlent.",
+      "es": "En el bosque llaman la atención primero los sombreros. Solo al apartar la hierba se ve lo juntos que crecen los pies. Desde un sillón cercano se puede contemplar por debajo la suave bóveda del sombrero más alto.\n\nDe una base cilíndrica oscura con un fino aro dorado se alzan tres tallos transparentes. Se separan ligeramente y se abren a distintas alturas en amplios sombreros de vidrio sintético. A través del más cercano se adivina el borde del que queda detrás. Al rodear la lámpara, dos sombreros forman por un momento una sola silueta y vuelven a separarse.\n\nDe día se ve la habitación a través de los sombreros y el color de la pared entra en la composición. De noche se ilumina la superficie circular de la base, justo al pie de los tallos. La luz juega en el espesor del vidrio. Desde un ángulo el sombrero parece casi ingrávido. Desde otro se aprecian mejor su profundidad y su suave curva.",
+      "vi": "Trong rừng, ta thường trông thấy những tán nấm trước. Chỉ khi vạch cỏ mới thấy các cuống mọc sát nhau đến đâu. Từ chiếc ghế bành bên cạnh, ta có thể ngước nhìn vòm cong thoai thoải bên dưới tán cao nhất.\n\nBa cuống trong suốt vươn lên từ đế trụ sẫm màu có viền mảnh màu vàng kim. Chúng hơi tách nhau ra rồi xòe thành những tán rộng bằng thủy tinh tổng hợp ở các độ cao khác nhau. Qua tán trước vẫn nhìn thấy mép tán sau. Khi đi vòng quanh đèn, đường nét của hai tán có lúc chập lại làm một rồi tách ra.\n\nBan ngày vẫn có thể nhìn thấy căn phòng qua các tán nấm, sắc tường cũng góp màu vào tác phẩm. Buổi tối, mặt tròn của đế đèn sáng lên ngay dưới chân các cuống nấm. Ánh sáng biến ảo trong lòng thủy tinh. Ở góc này, tán nấm trông nhẹ bẫng. Sang góc khác, chiều sâu và độ cong mềm mại của tán hiện ra rõ hơn.",
+      "ar": "في الغابة تلفت القبعات النظر أولًا، وحين نزيح العشب نرى مدى تقارب السيقان. يكفي الجلوس في كرسي بقربه لرؤية التقوّس اللطيف لأعلى القبعات من أسفل.\n\nترتفع ثلاث سيقان شفافة من قاعدة أسطوانية داكنة ذات حافة رفيعة ذهبية اللون. تتباعد السيقان قليلًا ثم تنفرج على ارتفاعات مختلفة في قبعات عريضة من الزجاج الاصطناعي. ومن خلال القبعة القريبة تظهر حافة أخرى خلفها. وعند الدوران حول المصباح تتطابق حدود قبعتين لحظةً في هيئة واحدة، ثم تنفصلان من جديد.\n\nنهارًا تظهر الغرفة من خلال القبعات فيدخل لون الجدار في التكوين. وفي المساء يضيء السطح الدائري للقاعدة عند أقدام السيقان. يتلاعب الضوء في عمق الزجاج. ومن زاوية تبدو القبعة خفيفة تكاد تخلو من الوزن، بينما يتجلّى من زاوية أخرى عمقها وانحناؤها الرقيق."
+    },
+    "where_it_works": {
+      "ru": "В гостиной — у низкого кресла, в спальне — чуть в стороне от изголовья. В холле торшеру подойдёт место у поворота, где его видно с нескольких сторон и силуэт меняется по мере приближения.",
+      "en": "Beside a low armchair in the living room or a little to one side of the bedhead. A turn in a hallway offers several views of the lamp as you approach.",
+      "de": "Neben einem niedrigen Sessel im Wohnzimmer oder seitlich vom Kopfende des Bettes. An einer Biegung im Flur lässt sich die Leuchte beim Näherkommen aus mehreren Blickwinkeln betrachten.",
+      "it": "Accanto a una poltrona bassa in soggiorno o poco discosta dalla testata del letto. In un corridoio, una svolta permette di osservare la lampada da più angolazioni mentre ci si avvicina.",
+      "fr": "Près d’un fauteuil bas dans le salon ou légèrement en retrait de la tête de lit. Au détour d’un couloir, la silhouette se découvre sous plusieurs angles à mesure que l’on s’en approche.",
+      "es": "Junto a un sillón bajo en el salón o a un lado del cabecero en el dormitorio. Un recodo en el vestíbulo permite ver la lámpara desde varios ángulos al acercarse.",
+      "vi": "Bên chiếc ghế bành thấp trong phòng khách hoặc chếch sang một bên đầu giường. Ở chỗ rẽ của sảnh, người đến gần có thể ngắm dáng đèn từ nhiều phía.",
+      "ar": "بجوار كرسي منخفض في غرفة الجلوس أو إلى جانب رأس السرير بقليل. وفي البهو يتيح منعطف الممر رؤية المصباح من جوانب عدة مع الاقتراب منه."
+    },
+    "style": {
+      "ru": "Биоморфная скульптура. Строгий цилиндр служит постаментом для трёх свободно растущих форм. У каждой своя высота и свой наклон, как у грибов на одном клочке лесной земли.",
+      "en": "Biomorphic sculpture. The plain cylinder serves as a plinth for three freely growing forms. Each has its own height and inclination, like mushrooms sharing a patch of woodland floor.",
+      "de": "Biomorphe Skulptur. Der schlichte Zylinder dient drei frei wachsenden Formen als Sockel. Jede hat ihre eigene Höhe und Neigung, wie Pilze auf demselben kleinen Stück Waldboden.",
+      "it": "Scultura biomorfica. Il cilindro dalle linee essenziali fa da piedistallo a tre forme che crescono liberamente. Ciascuna ha la propria altezza e inclinazione, come tre funghi sullo stesso lembo di sottobosco.",
+      "fr": "Sculpture biomorphique. Le cylindre sobre sert de socle à trois formes qui poussent librement. Chacune a sa hauteur et son inclinaison, comme des champignons sur un même petit carré de sous-bois.",
+      "es": "Escultura biomórfica. El cilindro de líneas sencillas sirve de pedestal a tres formas que crecen libremente. Cada una tiene su altura y su inclinación, como setas que comparten un pequeño rincón del bosque.",
+      "vi": "Điêu khắc lấy cảm hứng từ hình thái tự nhiên. Khối trụ giản dị làm bệ cho ba dáng nấm vươn lên tự do. Mỗi cây một độ cao, một độ nghiêng, như những cây nấm mọc chung trên một khoảnh đất rừng.",
+      "ar": "قطعة نحتية تستلهم الأشكال الحية. تقوم الأسطوانة البسيطة مقام قاعدة لثلاثة أشكال تنمو بحرية. لكل منها ارتفاعه وميله، مثل فطر ينمو على رقعة واحدة من أرض الغابة."
+    },
+    "made_to_order": {
+      "ru": "Торшер изготавливается на заказ.",
+      "en": "The floor lamp is made to order.",
+      "de": "Die Stehleuchte wird auf Bestellung gefertigt.",
+      "it": "La lampada da terra è realizzata su ordinazione.",
+      "fr": "Le lampadaire est réalisé sur commande.",
+      "es": "La lámpara de pie se fabrica por encargo.",
+      "vi": "Đèn sàn được chế tác theo đơn đặt hàng.",
+      "ar": "يُصنع المصباح الأرضي حسب الطلب."
+    },
+    "snippet": {
+      "ru": "В лесу мы сначала замечаем шляпки и только потом, раздвинув траву, видим, как тесно растут ножки. Здесь шляпки подняты так высоко, что из кресла рядом виден…",
+      "en": "In the woods the caps catch the eye first. Only when you part the grass do you see how close the stems grow.",
+      "de": "Im Wald fallen zuerst die Hüte auf. Erst wenn man das Gras beiseiteschiebt, sieht man, wie dicht die Stiele beieinanderstehen.",
+      "it": "Nel bosco si notano prima i cappelli. Solo scostando l’erba si vede quanto crescano vicini i gambi. Basta sedersi su una poltrona accanto per scorgere dal basso la…",
+      "fr": "En forêt, on remarque d’abord les chapeaux. Il faut écarter les herbes pour voir à quel point les pieds poussent serrés.",
+      "es": "En el bosque llaman la atención primero los sombreros. Solo al apartar la hierba se ve lo juntos que crecen los pies.",
+      "vi": "Trong rừng, ta thường trông thấy những tán nấm trước. Chỉ khi vạch cỏ mới thấy các cuống mọc sát nhau đến đâu.",
+      "ar": "في الغابة تلفت القبعات النظر أولًا، وحين نزيح العشب نرى مدى تقارب السيقان. يكفي الجلوس في كرسي بقربه لرؤية التقوّس اللطيف لأعلى القبعات من أسفل."
+    }
+  },
+  {
     "code": "LC0611",
     "slug": "lc0611",
     "category": "decorative",

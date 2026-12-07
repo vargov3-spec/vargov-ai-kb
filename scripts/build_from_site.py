@@ -1104,10 +1104,13 @@ def main() -> None:
     problems = []
     if len(recs) < 500:
         problems.append(f"композиций всего {len(recs)}")
-    gaps = {l: sum(1 for r in recs if not r["description"].get(l)) for l in LOCALES}
-    for lang, n in gaps.items():
-        if n:
-            problems.append(f"нет описания на {lang}: {n}")
+    facts = json.loads((KB / "references" / "brand-facts.json").read_text(encoding="utf-8"))["facts"]
+    bilingual = set(facts["product_copy_ru_en"]["value"])
+    for r in recs:
+        expected = {"ru", "en"} if r["code"] in bilingual else set(LOCALES)
+        present = {lang for lang, body in r["description"].items() if body and body.strip()}
+        if present != expected:
+            problems.append(f"{r['code']}: языки описаний {sorted(present)}, ожидаются {sorted(expected)}")
     for cat in CATEGORIES:
         n_ru = len(list((KB / "products" / cat).glob("*.md")))
         n_en = len(list((KB / "en" / "products" / cat).glob("*.md")))

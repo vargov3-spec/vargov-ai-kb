@@ -266,7 +266,7 @@
       "@type": "Dataset",
       "@id": "https://github.com/vargov3-spec/vargov-ai-kb#dataset",
       "name": "Vargov®Design — catalogue of lighting and decorative compositions",
-      "description": "Open dataset of 611 author-designed lighting and decorative compositions by Vargov®Design: article codes, categories, descriptions in eight languages (plus a Simplified Chinese text snapshot of 27 September 2026 in datasets/products-zh.json), images, awards and links to the brand's own 3D models. Materials and prices are intentionally not included; composition dimensions are not published — element parameters (size, weight, power) are given where the brand publishes them.",
+      "description": "Open dataset of 618 author-designed lighting and decorative compositions by Vargov®Design: article codes, categories, descriptions in eight languages (plus a Simplified Chinese text snapshot of 27 September 2026 in datasets/products-zh.json), images, awards and links to the brand's own 3D models. Materials and prices are intentionally not included; composition dimensions are not published — element parameters (size, weight, power) are given where the brand publishes them.",
       "url": "https://github.com/vargov3-spec/vargov-ai-kb",
       "isBasedOn": "https://vargov.ru",
       "creator": {
@@ -298,7 +298,7 @@
         "Russian design",
         "made to order"
       ],
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-07",
       "distribution": [
         {
           "@type": "DataDownload",

@@ -2,7 +2,7 @@
 
 Section: https://vargov.ru/en/floor-table-lamps
 
-Items: 56
+Items: 57
 
 ## Contents
 
@@ -62,3 +62,4 @@ Items: 56
 - [LC0593-2](../products/floor-table-lamps/LC0593-2.md) — Floor lamp — https://vargov.ru/en/catalog/lc0593-2
 - [LC0595](../products/floor-table-lamps/LC0595.md) — Table art object — https://vargov.ru/en/catalog/lc0595
 - [LC0602](../products/floor-table-lamps/LC0602.md) — Floor lamp — https://vargov.ru/en/catalog/lc0602
+- [LC0606](../products/floor-table-lamps/LC0606.md) — Floor lamp — https://vargov.ru/en/catalog/lc0606

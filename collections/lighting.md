@@ -2,7 +2,7 @@
 
 Раздел на сайте: https://vargov.ru/lighting
 
-Позиций: 359
+Позиций: 365
 
 ## Состав
 
@@ -365,3 +365,9 @@
 - [LC0605](../products/lighting/LC0605.md) — Световая композиция — https://vargov.ru/catalog/lc0605
 - [LC0607](../products/lighting/LC0607.md) — Световая композиция — https://vargov.ru/catalog/lc0607
 - [LC0610](../products/lighting/LC0610.md) — Световая композиция — https://vargov.ru/catalog/lc0610
+- [LC0613](../products/lighting/LC0613.md) — Световая композиция — https://vargov.ru/catalog/lc0613
+- [LC0617](../products/lighting/LC0617.md) — Световая композиция — https://vargov.ru/catalog/lc0617
+- [LC0619](../products/lighting/LC0619.md) — Световая композиция — https://vargov.ru/catalog/lc0619
+- [LC0620](../products/lighting/LC0620.md) — Световая композиция — https://vargov.ru/catalog/lc0620
+- [LC0621](../products/lighting/LC0621.md) — Световая композиция — https://vargov.ru/catalog/lc0621
+- [LC0623](../products/lighting/LC0623.md) — Световая композиция — https://vargov.ru/catalog/lc0623

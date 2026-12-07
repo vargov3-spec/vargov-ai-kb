@@ -3,23 +3,50 @@
  "checked": "2026-10-26",
  "facts": {
   "catalogue_total": {
-   "value": 611,
-   "source": "datasets/products.json — число записей (python -I: len = 611); references/catalog.jsonld — 611 узлов Product; products/<раздел>/*.md — 611 файлов",
-   "checked": "2026-11-30"
+   "value": 618,
+   "source": "datasets/products.json — число записей (python -I: len = 618); references/catalog.jsonld — 618 узлов Product; products/<раздел>/*.md — 618 файлов",
+   "checked": "2026-12-07"
   },
   "catalogue_codes": {
-   "value": {"first": "LC0001", "last": "LC0611"},
+   "value": {"first": "LC0001", "last": "LC0623"},
    "source": "datasets/products.json — min/max поля code",
-   "checked": "2026-11-30"
+   "checked": "2026-12-07"
   },
   "families": {
-   "value": {"lighting": 360, "decorative": 113, "sculptural-decor": 82, "floor-table-lamps": 56},
+   "value": {"lighting": 365, "decorative": 114, "sculptural-decor": 82, "floor-table-lamps": 57},
    "labels_ru": {"lighting": "Световые композиции", "decorative": "Декоративные композиции", "sculptural-decor": "Скульптурные композиции", "floor-table-lamps": "Торшеры и арт-объекты"},
    "labels_en": {"lighting": "Lighting compositions", "decorative": "Decorative compositions", "sculptural-decor": "Sculptural compositions & décor", "floor-table-lamps": "Floor lamps, sconces, table art objects"},
    "section_titles_ru": {"lighting": "Световые композиции", "decorative": "Декоративные композиции", "sculptural-decor": "Скульптурные композиции и декор", "floor-table-lamps": "Торшеры, бра, настольные арт-объекты"},
    "section_titles_zh": {"lighting": "灯光构成", "decorative": "装饰构成", "sculptural-decor": "雕塑构成与装饰", "floor-table-lamps": "落地灯、壁灯与桌面艺术品"},
-   "source": "datasets/products.json — Counter(category) и category_label (ru/en); 360 + 113 + 82 + 56 = 611; названия разделов сайта — llms.txt / en/llms.txt / zh/llms.txt, раздел «Каталог»",
+   "source": "datasets/products.json — Counter(category) и category_label (ru/en); 365 + 114 + 82 + 57 = 618; названия разделов сайта — llms.txt / en/llms.txt / zh/llms.txt, раздел «Каталог»",
+   "checked": "2026-12-07"
+  },
+  "configurator_registry": {
+   "value": 374,
+   "fixed_scenes": [
+    "LC0406-1",
+    "LC0556",
+    "LC0606"
+   ],
+   "source": "https://configurator.vargov.ru/open-skus.json — count, уникальные skus и scenes",
+   "checked": "2026-12-07"
+  },
+  "export_audit_catalogue": {
+   "value": 611,
+   "source": "Знаменатель опубликованного отчёта по IFC4 и монтажным схемам: каталог на 30.11.2026; возможности экспорта проверены в октябре.",
    "checked": "2026-11-30"
+  },
+  "product_copy_ru_en": {
+   "value": [
+    "LC0613",
+    "LC0617",
+    "LC0619",
+    "LC0620",
+    "LC0621",
+    "LC0623"
+   ],
+   "source": "https://vargov.ru/datasets/products.jsonl — у этих артикулов опубликованы тексты RU и EN; у остальных — восемь языков.",
+   "checked": "2026-12-07"
   },
   "open_with_calc": {
    "value": 360,
@@ -49,9 +76,9 @@
   },
   "models3d_linked": {
    "value": 603,
-   "without": ["LC0255", "LC0257", "LC0603", "LC0604", "LC0605", "LC0607", "LC0610", "LC0611"],
-   "source": "datasets/products.json — model3d непуст у 603 записей, пусто у LC0255 и LC0257 и у шести артикулов, вышедших 30.11.2026 (их модели ещё не выложены); references/catalog.jsonld — узел 3DModel есть у 603 Product",
-   "checked": "2026-11-30"
+   "without": ["LC0255", "LC0257", "LC0603", "LC0604", "LC0605", "LC0606", "LC0607", "LC0610", "LC0611", "LC0613", "LC0617", "LC0619", "LC0620", "LC0621", "LC0623"],
+   "source": "datasets/products.json — model3d непуст у 603 записей, у 15 записей в базе нет прямой ссылки; references/catalog.jsonld — узел 3DModel есть у 603 Product",
+   "checked": "2026-12-07"
   },
   "models3d_registry_entries": {
    "value": 603,

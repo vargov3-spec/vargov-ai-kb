@@ -43,6 +43,7 @@ from __future__ import annotations
 import argparse
 import json
 import hashlib
+import os
 import re
 import sys
 import urllib.request
@@ -55,7 +56,7 @@ FACTS_PATH = KB / "references" / "brand-facts.json"
 OPTIONAL_FILES = {
     "handoff/novoe-na-saite-s-2026-10-01.md",
 }
-CONFIGURATOR = Path(r"V:/защита контента/configurator")
+CONFIGURATOR = Path(os.environ.get("VARGOV_CONFIGURATOR", "V:/защита контента/configurator"))
 
 MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July",
              "August", "September", "October", "November", "December"]
@@ -92,6 +93,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
     fam = v("families")
     n_aw, n_pr = str(v("awards_total")), str(v("awards_programmes"))
     total, calc, scheme = str(v("catalogue_total")), str(v("open_with_calc")), str(v("mounting_scheme"))
+    audit_catalogue = str(v("export_audit_catalogue"))
     n_rib, n_fr = str(len(v("ribbons"))), str(len(v("frame")))
     scene = v("fixed_scenes")[0]
     reg, linked = str(v("models3d_registry_entries")), str(v("models3d_linked"))
@@ -127,7 +129,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
         (f, "trademark RU", r"Россия, свидетельство № (\d+) \(до (\d\d\.\d\d\.\d{4})\)", (str(tm["ru_no"]), iso_ru(TM["ru_until"]))),
         (f, "trademark IR", r"Мадридской системе № ([\d ]+) с охраной в Китае \(до (\d\d\.\d\d\.\d{4})\), класс (\d+)", (str(tm["ir_no"]), iso_ru(TM["ir_china_until"]), str(tm["ir_class"]))),
         (f, "trademark логотип", r"Логотип VARGOV® DESIGN: Россия, свидетельство № (\d+) \(приоритет (\d\d\.\d\d\.\d{4}), зарегистрирован (\d\d\.\d\d\.\d{4}), действует до (\d\d\.\d\d\.\d{4})\)", (str(tm["logo_ru_no"]), iso_ru(TM["logo_priority"]), iso_ru(TM["logo_registered"]), iso_ru(TM["logo_until"]))),
-        (f, "open_with_calc", r"Полный расчёт и выгрузка — у (\d+) композиций из (\d+)", (calc, total)),
+        (f, "open_with_calc", r"Полный расчёт и выгрузка — у (\d+) композиций из (\d+)", (calc, audit_catalogue)),
         (f, "ceiling_default_mm", r"по умолчанию (\d+) мм — высота помещения", (ceil,)),
         (f, "fbx_button_path", r"в том же ящике «([^»]+)» шага «([^»]+)», сразу под «([^»]+)» — стоит кнопка «([^»]+)»", (fbx["drawer_ru"], fbx["step_ru"], fbx["under_ru"], fbx["button_ru"])),
         (f, "fbx_fixings — класс «на нить / на отверстие»", r"потолочные крепления отдельными объектами \((одно крепление на каждое отверстие|крепление на каждую нить)", (fix["ru"],)),
@@ -162,7 +164,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
         (f, "trademark RU", r"Russia, registration No\. (\d+) \(to (\d+ \w+ \d{4})\)", (str(tm["ru_no"]), iso_en(TM["ru_until"]))),
         (f, "trademark IR", r"Madrid System No\. ([\d ]+) with protection in China \(to (\d+ \w+ \d{4})\), class (\d+)", (str(tm["ir_no"]), iso_en(TM["ir_china_until"]), str(tm["ir_class"]))),
         (f, "trademark logo", r"logo: Russia, registration No\. (\d+) \(priority (\d+ \w+ \d{4}), registered (\d+ \w+ \d{4}), in force until (\d+ \w+ \d{4})\)", (str(tm["logo_ru_no"]), iso_en(TM["logo_priority"]), iso_en(TM["logo_registered"]), iso_en(TM["logo_until"]))),
-        (f, "open_with_calc", r"export are available for (\d+) of (\d+) compositions", (calc, total)),
+        (f, "open_with_calc", r"export are available for (\d+) of (\d+) compositions", (calc, audit_catalogue)),
         (f, "ceiling_default_mm", r"default ([\d,]+) mm — the room height", (ceil,)),
         (f, "fbx_button_path", r'the same "([^"]+)" drawer of the "([^"]+)" step, right under "([^"]+)", also carries a "([^"]+)" button', (fbx["drawer_en"], fbx["step_en"], fbx["under_en"], fbx["button_en"])),
         (f, "fbx_fixings — strand / hole class", r"the ceiling fixings as separate objects \((one per ceiling hole|one per strand)", (fix["en"],)),
@@ -198,7 +200,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
         (f, "certification 有效期", r"EAC 标志，有效至 (\d{4}) 年", (str(cert["valid_until_year"]),)),
         (f, "trademark RU + IR", r"俄罗斯注册号 (\d+)；马德里体系国际注册号 ([\d ]+)，在中国受保护（至 (\d{4}) 年 (\d+) 月 (\d+) 日），第 (\d+) 类", (str(tm["ru_no"]), str(tm["ir_no"]), zh_ir[0], zh_ir[1], zh_ir[2], str(tm["ir_class"]))),
         (f, "trademark 标志", r"标志 VARGOV® DESIGN，俄罗斯注册号 (\d+)（优先权日 (\d{4}) 年 (\d+) 月 (\d+) 日，注册日 (\d{4}) 年 (\d+) 月 (\d+) 日，有效期至 (\d{4}) 年 (\d+) 月 (\d+) 日）", (str(tm["logo_ru_no"]), *zh_lp, *zh_lr, *zh_lu)),
-        (f, "open_with_calc", r"(\d+) 件构成中有 (\d+) 件可完整计算并导出", (total, calc)),
+        (f, "open_with_calc", r"(\d+) 件构成中有 (\d+) 件可完整计算并导出", (audit_catalogue, calc)),
         (f, "ceiling_default_mm", r"默认 (\d+) 毫米", (ceil,)),
         (f, "fbx_button_path", r"在“([^”]+)”（[^）]*）步骤的“([^”]+)”（[^）]*）抽屉内，紧邻“([^”]+)”下方设有“([^”]+)”按钮", (fbx["step_zh"], fbx["drawer_zh"], fbx["under_en"], fbx["button_en"])),
         (f, "fbx_fixings — 吊线 / 孔", r"吊顶固定件为独立对象（(每个吊顶孔一个|每根吊线一个)", (fix["zh"],)),
@@ -277,8 +279,8 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
     # ---------------------------------------------------------------- knowledge/whats-new-2026-10.md
     f = "knowledge/whats-new-2026-10.md"
     A += [
-        (f, "open_with_calc RU", r"Полный расчёт — у (\d+) композиций из (\d+)", (calc, total)),
-        (f, "open_with_calc EN", r"Full calculation: (\d+) of (\d+) compositions", (calc, total)),
+        (f, "open_with_calc RU", r"Полный расчёт — у (\d+) композиций из (\d+)", (calc, audit_catalogue)),
+        (f, "open_with_calc EN", r"Full calculation: (\d+) of (\d+) compositions", (calc, audit_catalogue)),
         (f, "mounting_scheme RU", r"Схема есть у (\d+) из (\d+) композиций", (scheme, calc)),
         (f, "mounting_scheme EN", r"drawing exists for (\d+) of the (\d+) compositions", (scheme, calc)),
         (f, "ribbons RU", r"её нет у (\d+) лент", (n_rib,)),
@@ -292,8 +294,8 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
         (f, "awards_total EN", r"(\d+) awards in total", (n_aw,)),
         (f, "fbx_fixings RU", r"креплениями \((одно крепление на\s+каждое отверстие|крепление на каждую нить)", (fix["ru"],)),
         (f, "fbx_fixings EN", r"the fixings \((one per\s+ceiling hole|one per strand)", (fix["en"],)),
-        (f, "open_with_calc — круг FBX RU", r"Круг тот же, что у выгрузки IFC4: (\d+) композиций из (\d+)", (calc, total)),
-        (f, "open_with_calc — FBX scope EN", r"The scope is the same as for the IFC4 export: (\d+) compositions out of (\d+)", (calc, total)),
+        (f, "open_with_calc — круг FBX RU", r"Круг тот же, что у выгрузки IFC4: (\d+) композиций из (\d+)", (calc, audit_catalogue)),
+        (f, "open_with_calc — FBX scope EN", r"The scope is the same as for the IFC4 export: (\d+) compositions out of (\d+)", (calc, audit_catalogue)),
     ]
     # ---------------------------------------------------------------- knowledge/award-profiles-fix-2026-09.md
     f = "knowledge/award-profiles-fix-2026-09.md"
@@ -316,7 +318,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
         (f, "open_with_calc", r"For the (\d+) compositions that open with a full calculation", (calc,)),
         (f, "fbx_button_path", r'the "([^"]+)" drawer of the "([^"]+)" step, right under "([^"]+)"', (fbx["drawer_en"], fbx["step_en"], fbx["under_en"])),
         (f, "fbx_fixings", r"ceiling fixings as separate objects \((one per ceiling hole|one per strand)", (fix["en"],)),
-        (f, "open_with_calc — FBX scope", r"Both exports cover the same (\d+)\s+of (\d+) compositions", (calc, total)),
+        (f, "open_with_calc — FBX scope", r"Both exports cover the same (\d+)\s+of (\d+) compositions", (calc, audit_catalogue)),
     ]
     # ---------------------------------------------------------------- handoff (вне репозитория)
     f = "handoff/novoe-na-saite-s-2026-10-01.md"
@@ -331,7 +333,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
     A += [
         (f, "границ в разделе «Где файл заканчивается» (RU)", r"^(\S+) границ, названных прямо", ("пять",)),
         (f, "limits in 'Where the file stops' (EN)", r"^(\S+) limits, stated plainly", ("five",)),
-        (f, "open_with_calc RU", r"Полностью выгружаются (\d+) композиций из (\d+)", (calc, total)),
+        (f, "open_with_calc RU", r"Полностью выгружаются (\d+) композиций из (\d+)", (calc, audit_catalogue)),
         (f, "fixed_scenes — настенное бра RU", r"Готовая сцена (LC\d{4}(?:-\d)?) — настенное бра", (scene,)),
         (f, "fixed_scenes — wall light EN", r"The ready-made scene (LC\d{4}(?:-\d)?) is a wall light", (scene,)),
     ]
@@ -456,10 +458,13 @@ def structural(F: dict) -> list[tuple[str, str, str, str, str]]:
     check(rel, "certification — записей с cert", c["tr_cu_004"], len(cert))
     years = {str(p["cert"].get("untilIso", ""))[:4] for p in cert}
     check(rel, "certification.valid_until_year", {str(c["valid_until_year"])}, years)
-    langs = set()
-    for p in P[:5]:
-        langs |= set((p.get("description") or {}).keys())
-    check(rel, "languages_site — ключи i18n", sorted(v("languages_site")), sorted(langs))
+    # Check the published languages for every SKU, including partial translations.
+    bilingual = set(v("product_copy_ru_en"))
+    check(rel, "product_copy_ru_en — known codes", [], sorted(bilingual - set(codes)))
+    for p in P:
+        expected = ["en", "ru"] if p["code"] in bilingual else sorted(v("languages_site"))
+        present = sorted(lang for lang, body in p["description"].items() if body and body.strip())
+        check(rel, f"{p['code']} — published descriptions", expected, present)
     # 3ddd-models.json
     rel = "references/3ddd-models.json"
     items = jload(rel)["items"]
@@ -471,15 +476,18 @@ def structural(F: dict) -> list[tuple[str, str, str, str, str]]:
     if osk.is_file():
         o = json.loads(osk.read_text(encoding="utf-8"))
         rel = "configurator/public/open-skus.json"
-        check(rel, "open_with_calc — count", v("open_with_calc"), o.get("count"))
-        check(rel, "open_with_calc — len(skus)", v("open_with_calc"), len(set(o.get("skus") or [])))
+        check(rel, "open_with_calc — count", v("configurator_registry"), o.get("count"))
+        check(rel, "open_with_calc — len(skus)", v("configurator_registry"), len(set(o.get("skus") or [])))
         check(rel, "frame — frames", sorted(v("frame")), sorted(o.get("frames") or []))
         rib = sorted(k for k, s in (o.get("series") or {}).items() if isinstance(s, dict) and s.get("ribbon"))
         check(rel, "ribbons — series.ribbon", sorted(v("ribbons")), rib)
-        check(rel, "mounting_scheme = count − ленты − каркасные − сцены",
-              v("mounting_scheme"), (o.get("count") or 0) - len(rib) - len(o.get("frames") or []) - len(v("fixed_scenes")))
+        check(rel, "fixed scenes in the current registry", sorted(F["configurator_registry"]["fixed_scenes"]),
+              sorted(o["scenes"]))
     else:
-        out.append(("skipped", "configurator/public/open-skus.json", "open_with_calc / ribbons / frame", "", "конфигуратора на этой машине нет — пропущено"))
+        out.append(("skipped", "configurator/public/open-skus.json", "current registry", "", "конфигуратора на этой машине нет — пропущено"))
+    # This formula belongs to the October audit. Later releases added frame suspension plans.
+    check("references/brand-facts.json", "mounting_scheme — October audit", v("mounting_scheme"),
+          v("open_with_calc") - len(v("ribbons")) - len(v("frame")) - len(v("fixed_scenes")))
     return out
 
 
@@ -493,7 +501,7 @@ def live(F: dict) -> list[tuple[str, str, str, str, str]]:
     """Живые якоря: (вид, источник, факт, ожидалось, найдено). По одному запросу на источник."""
     out = []
     v = lambda k: F[k]["value"]
-    n_aw, total, calc = str(v("awards_total")), str(v("catalogue_total")), str(v("open_with_calc"))
+    n_aw, total, calc = str(v("awards_total")), str(v("catalogue_total")), str(v("configurator_registry"))
     fbx, fix = v("fbx_button_path"), v("fbx_fixings")
     srcs = v("live_sources")
 

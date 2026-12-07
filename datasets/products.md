@@ -1,13 +1,13 @@
 # Vargov Design — каталог
 
-Всего композиций: 611
+Всего композиций: 618
 
 | Раздел | Позиций |
 |---|---|
-| Световые композиции | 359 |
+| Световые композиции | 365 |
 | Декоративные композиции | 114 |
 | Скульптурные композиции | 82 |
-| Торшеры и арт-объекты | 56 |
+| Торшеры и арт-объекты | 57 |
 
 ## Полный список
 
@@ -621,6 +621,13 @@
 | LC0603 | Световая композиция | https://vargov.ru/catalog/lc0603 |  |
 | LC0604 | Световая композиция | https://vargov.ru/catalog/lc0604 |  |
 | LC0605 | Световая композиция | https://vargov.ru/catalog/lc0605 |  |
+| LC0606 | Торшер | https://vargov.ru/catalog/lc0606 |  |
 | LC0607 | Световая композиция | https://vargov.ru/catalog/lc0607 |  |
 | LC0610 | Световая композиция | https://vargov.ru/catalog/lc0610 |  |
 | LC0611 | Декоративная композиция | https://vargov.ru/catalog/lc0611 |  |
+| LC0613 | Световая композиция | https://vargov.ru/catalog/lc0613 |  |
+| LC0617 | Световая композиция | https://vargov.ru/catalog/lc0617 |  |
+| LC0619 | Световая композиция | https://vargov.ru/catalog/lc0619 |  |
+| LC0620 | Световая композиция | https://vargov.ru/catalog/lc0620 |  |
+| LC0621 | Световая композиция | https://vargov.ru/catalog/lc0621 |  |
+| LC0623 | Световая композиция | https://vargov.ru/catalog/lc0623 |  |

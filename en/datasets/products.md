@@ -1,13 +1,13 @@
 # Vargov Design — catalogue
 
-Compositions: 611
+Compositions: 618
 
 | Section | Items |
 |---|---|
-| Lighting compositions | 359 |
+| Lighting compositions | 365 |
 | Decorative compositions | 114 |
 | Sculptural compositions & décor | 82 |
-| Floor lamps, sconces, table art objects | 56 |
+| Floor lamps, sconces, table art objects | 57 |
 
 ## Full list
 
@@ -621,6 +621,13 @@ Compositions: 611
 | LC0603 | Lighting composition | https://vargov.ru/en/catalog/lc0603 |  |
 | LC0604 | Lighting composition | https://vargov.ru/en/catalog/lc0604 |  |
 | LC0605 | Lighting composition | https://vargov.ru/en/catalog/lc0605 |  |
+| LC0606 | Floor lamp | https://vargov.ru/en/catalog/lc0606 |  |
 | LC0607 | Lighting composition | https://vargov.ru/en/catalog/lc0607 |  |
 | LC0610 | Lighting composition | https://vargov.ru/en/catalog/lc0610 |  |
 | LC0611 | Decorative composition | https://vargov.ru/en/catalog/lc0611 |  |
+| LC0613 | Lighting composition | https://vargov.ru/en/catalog/lc0613 |  |
+| LC0617 | Lighting composition | https://vargov.ru/en/catalog/lc0617 |  |
+| LC0619 | Lighting composition | https://vargov.ru/en/catalog/lc0619 |  |
+| LC0620 | Lighting composition | https://vargov.ru/en/catalog/lc0620 |  |
+| LC0621 | Lighting composition | https://vargov.ru/en/catalog/lc0621 |  |
+| LC0623 | Lighting composition | https://vargov.ru/en/catalog/lc0623 |  |

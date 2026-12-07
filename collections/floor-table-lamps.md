@@ -2,7 +2,7 @@
 
 Раздел на сайте: https://vargov.ru/floor-table-lamps
 
-Позиций: 56
+Позиций: 57
 
 ## Состав
 
@@ -62,3 +62,4 @@
 - [LC0593-2](../products/floor-table-lamps/LC0593-2.md) — Торшер — https://vargov.ru/catalog/lc0593-2
 - [LC0595](../products/floor-table-lamps/LC0595.md) — Настольный арт-объект — https://vargov.ru/catalog/lc0595
 - [LC0602](../products/floor-table-lamps/LC0602.md) — Торшер — https://vargov.ru/catalog/lc0602
+- [LC0606](../products/floor-table-lamps/LC0606.md) — Торшер — https://vargov.ru/catalog/lc0606

@@ -12,7 +12,7 @@ Vargov®Design makes bespoke sculptural lighting — sculptural chandeliers and 
 
 ## Contents
 
-- `datasets/` — 611 compositions as JSON, JSONL, CSV and Markdown (English texts)
+- `datasets/` — 618 compositions as JSON, JSONL, CSV and Markdown (English texts)
 - `products/` — one page per composition: description, where it works, style, awards, images
 - `collections/` — the four catalogue sections
 - `guides/` — thematic material; `russian-lighting-design.md` — essay on Russian lighting design (source for eight languages: `../datasets/journal/`)
