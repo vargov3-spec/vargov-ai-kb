@@ -106,6 +106,19 @@ PRECONNECT_RE = re.compile(r'<link[^>]+rel="(?:preconnect|dns-prefetch)"[^>]+hre
 LOCAL_JS_RE = re.compile(r'(?:src="|href=")(/(?:_next/static|assets)/[^"]+\.js)"')
 METRIKA_ID_RE = re.compile(r'(?:tag\.js\?id=|ym\(\s*)(\d{6,})')
 
+# В шейдере PMREM из Three.js это библиографическая ссылка (отчёт 07.12.2026).
+THREE_BUNDLE_RE = re.compile(r"https://(?:configurator\.vargov\.ru|vargov\.design)/assets/three-[A-Za-z0-9_-]+\.js")
+GGX_CITATION = (
+    '\n\t\t\t// "Sampling the GGX Distribution of Visible Normals"'
+    '\n\t\t\t// https://jcgt.org/published/0007/04/01/\n'
+)
+
+
+def js_hosts(js_url, source):
+    if THREE_BUNDLE_RE.fullmatch(js_url):
+        source = source.replace(GGX_CITATION, "\n", 1)
+    return URL_RE.findall(source)
+
 
 def curl(url, max_time=30):
     time.sleep(1.5)  # пауза между обращениями: сервер ограничивает частоту запросов
@@ -152,7 +165,7 @@ def main():
 
         seen_js = sorted(js_urls)
         for js_url, js in zip(seen_js, pool.map(curl, seen_js)):
-            for h in URL_RE.findall(js):
+            for h in js_hosts(js_url, js):
                 all_hosts.setdefault(h.lower(), set()).add(js_url)
             for mid in METRIKA_ID_RE.findall(js):
                 metrika_ids.setdefault(mid, set()).add(js_url)
