@@ -2,7 +2,7 @@
 
 > Vargov®Design is a Russian brand of author's lighting and decorative compositions: collectible light sculptures in art glass, crystal, ceramics and metal. First works in 2018; founded and led by designer Anton Vargov. Own production, made to order — every composition is assembled for a specific interior, its scale and geometry adjusted to the space. Trademark VARGOV No. 896936.
 
-The catalogue holds 618 compositions with LC article codes (LC0001…LC0623) in four families. 27 awards from international juries.
+The catalogue holds 629 compositions with LC article codes (LC0001…LC0631) in four families. 27 awards from international juries.
 
 ## Canonical source
 
@@ -16,11 +16,11 @@ This repository is a supporting knowledge base: verified facts, awards with link
 
 Licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) — full text in [LICENSE](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/LICENSE). Materials and prices are intentionally absent from the data; composition dimensions are not published — element parameters (size, weight, power) are given where the brand publishes them.
 
-- [datasets/products.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.json) — 618 compositions: 612 with descriptions in eight languages and six with Russian and English copy, images, awards, links to the brand's own 3D models
+- [datasets/products.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.json) — 629 compositions with descriptions in eight languages, images, awards, links to the brand's own 3D models
 - [datasets/products.jsonl](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.jsonl) · [datasets/products.csv](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/datasets/products.csv) · [en/datasets/products.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/en/datasets/products.json) — English only
-- [references/catalog.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/catalog.jsonld) — schema.org graph: Organization, Person, Store (the showroom), Dataset and 618 Product nodes
+- [references/catalog.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/catalog.jsonld) — schema.org graph: Organization, Person, Store (the showroom), Dataset and 629 Product nodes
 - [references/organization.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/organization.jsonld) · [references/dataset.jsonld](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/dataset.jsonld)
-- [references/3ddd-models.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/3ddd-models.json) — LC code → the brand's own 3D-model card (603 entries — one for each composition that carries a link: 603 of the 618 in the catalogue; LC0255 and LC0257 have no model, and another 13 articles have no direct link in this registry)
+- [references/3ddd-models.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/3ddd-models.json) — LC code → the brand's own 3D-model card (603 entries — one for each composition that carries a link: 603 of the 629 in the catalogue; LC0255 and LC0257 have no model, and another 24 articles have no direct link in this registry)
 - Hugging Face dataset: [vargov-design/vargov-design-catalog](https://huggingface.co/datasets/vargov-design/vargov-design-catalog) — refreshed by the nightly sync from this repository
 - [references/brand-facts.json](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/references/brand-facts.json) — machine-readable source of the brand's numbers (catalogue and families, configurator, awards, certification, trademarks, languages), each with its source and check date; `scripts/check_facts.py` checks the texts of this base against it
 
@@ -43,9 +43,9 @@ VARGOV trademark: Russia, registration No. 896936 (to 29 April 2032); internatio
 
 ## Catalogue
 
-- [Catalogue, 618 compositions](https://vargov.ru/en/catalog) — searchable by LC code, filterable by type, search by photograph
-- [Lighting compositions](https://vargov.ru/en/lighting) — 365 items
-- [Decorative compositions](https://vargov.ru/en/decorative) — 114 items
+- [Catalogue, 629 compositions](https://vargov.ru/en/catalog) — searchable by LC code, filterable by type, search by photograph
+- [Lighting compositions](https://vargov.ru/en/lighting) — 375 items
+- [Decorative compositions](https://vargov.ru/en/decorative) — 115 items
 - [Sculptural compositions & décor](https://vargov.ru/en/sculptural-decor) — 82 items
 - [Floor lamps, sconces, table art objects](https://vargov.ru/en/floor-table-lamps) — 57 items
 - [Elements in stock](https://vargov.ru/en/in-stock) — updated four times a day
@@ -75,7 +75,7 @@ VARGOV trademark: Russia, registration No. 896936 (to 29 April 2032); internatio
 
 - [What's new at Vargov®Design — October 2026](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/whats-new-2026-10.md) — a summary of what changed on the website and in the configurator between 1 and 19 October 2026 (RU + EN)
 - [The light fitting that never arrives in the model](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/ifc4-in-the-model-essay.md) — an essay for architects and engineers (English and Russian): what has to be inside an IFC4 file before a decorative light fitting can take part in coordination, and where that file stops
-The [configurator registry](https://configurator.vargov.ru/open-skus.json) lists 374 articles as of 7 December 2026. The IFC4 and mounting-plan figures below refer to the October 2026 audit.
+The [configurator registry](https://configurator.vargov.ru/open-skus.json) lists 384 articles as of 13 December 2026. The IFC4 and mounting-plan figures below refer to the October 2026 audit.
 
 - [IFC4 export from the configurator](https://vargov.ru/en/configurator/ifc4) — a page for architects: what the file contains and how to open it. Full calculation and export are available for 360 of 611 compositions (360 per the open-skus.json run of 25 October 2026, 611 per the dataset of 30 November 2026); their pages carry the line "IFC4 · PDF spec sheet · tender sheet — in the configurator"; the ceiling height is set before the export (default 2,700 mm — the room height, not a product size); GUIDs are derived from the configuration, so different compositions of one article combine in one federated BIM model without clashes. Since 24 October 2026 the same "Documents" drawer of the "3D composition scheme" step, right under "Download IFC (BIM)", also carries a "Download FBX (3ds Max)" button ([the FBX export page](https://vargov.ru/en/configurator/fbx)) — the same 360 compositions: the composition assembled, as separate objects, in millimetres, suspension strands as solid bodies, the ceiling fixings as separate objects (one per ceiling hole: two strands meeting in one hole share one fixing, and a strand that runs from the frame rather than from the ceiling carries none), and the ceiling plane; the origin is the ceiling and the composition hangs down (IFC4 keeps the origin on the floor); colour and opacity carry over, there are no textures and no UVs, identical elements are copies of one geometry; the FBX holds no BIM properties — loads, mass, power and article codes stay in IFC4. The file goes in with a plain import: the scale is declared inside it, so a 1,500 mm composition opens as 1,500 mm whatever the system units are, and the importer itself turns it to the Z-up that Max expects. Ribbons have their own export button, in the ribbon panel
 - [RAL painting and electroplating](https://vargov.ru/en/specifications/colours) — RAL Classic, 210 colours; in the configurator up to 8 RAL colours in one composition, plus electroplating (4 transparent tones, 3 mirror finishes) and clear colourless; transparency only where the elements can physically be transparent · [Metal finishes](https://vargov.ru/en/specifications/finishes) — 24 codes JN-9001…JN-9024 (8 colours × 3 finishes), the physical catalogue is in the showroom

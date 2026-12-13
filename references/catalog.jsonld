@@ -266,7 +266,7 @@
       "@type": "Dataset",
       "@id": "https://github.com/vargov3-spec/vargov-ai-kb#dataset",
       "name": "Vargov®Design — catalogue of lighting and decorative compositions",
-      "description": "Open dataset of 618 author-designed lighting and decorative compositions by Vargov®Design: article codes, categories, descriptions in eight languages (plus a Simplified Chinese text snapshot of 27 September 2026 in datasets/products-zh.json), images, awards and links to the brand's own 3D models. Materials and prices are intentionally not included; composition dimensions are not published — element parameters (size, weight, power) are given where the brand publishes them.",
+      "description": "Open dataset of 629 author-designed lighting and decorative compositions by Vargov®Design: article codes, categories, descriptions in eight languages (plus a Simplified Chinese text snapshot of 27 September 2026 in datasets/products-zh.json), images, awards and links to the brand's own 3D models. Materials and prices are intentionally not included; composition dimensions are not published — element parameters (size, weight, power) are given where the brand publishes them.",
       "url": "https://github.com/vargov3-spec/vargov-ai-kb",
       "isBasedOn": "https://vargov.ru",
       "creator": {
@@ -298,7 +298,7 @@
         "Russian design",
         "made to order"
       ],
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-13",
       "distribution": [
         {
           "@type": "DataDownload",
@@ -6808,6 +6808,7 @@
         "https://vargov.ru/img/catalog/0afb617c3366d488.jpg",
         "https://vargov.ru/img/catalog/6f184b680be7462d.jpg",
         "https://vargov.ru/img/catalog/c4acdc85987668a7.jpg",
+        "https://vargov.ru/img/catalog/0f5d445953c5130a.jpg",
         "https://vargov.ru/img/catalog/f3458fa3dc8f8687.jpg",
         "https://vargov.ru/img/catalog/99e0c0f5a14e769b.jpg",
         "https://vargov.ru/img/catalog/2afddb64f826c350.jpg",
@@ -17892,34 +17893,34 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
-          "name": "Element size H250",
+          "name": "Element size Ø250",
           "value": "L250 × W20 × H250 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H250",
+          "name": "Element weight Ø250",
           "value": 0.89,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size H300",
+          "name": "Element size Ø300",
           "value": "L280 × W25 × H300 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H300",
+          "name": "Element weight Ø300",
           "value": 1.54,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size H350",
+          "name": "Element size Ø350",
           "value": "L330 × W30 × H350 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H350",
+          "name": "Element weight Ø350",
           "value": 2.43,
           "unitCode": "KGM"
         },
@@ -23258,52 +23259,63 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
-          "name": "Element size H350",
-          "value": "L50 × W50 × H520 mm"
+          "name": "Element size L350",
+          "value": "L50 × W50 × H350 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H350",
-          "value": 2.21,
+          "name": "Element weight L350",
+          "value": 1.61,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size H400",
-          "value": "L50 × W50 × H570 mm"
+          "name": "Element size L450",
+          "value": "L50 × W50 × H450 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H400",
-          "value": 2.42,
+          "name": "Element weight L450",
+          "value": 2.08,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size H450",
-          "value": "L50 × W50 × H620 mm"
+          "name": "Element size L550",
+          "value": "L50 × W50 × H550 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H450",
-          "value": 2.64,
+          "name": "Element weight L550",
+          "value": 2.55,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size H500",
-          "value": "L50 × W50 × H670 mm"
+          "name": "Element size L650",
+          "value": "L50 × W50 × H650 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H500",
-          "value": 2.85,
+          "name": "Element weight L650",
+          "value": 3.02,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L750",
+          "value": "L50 × W50 × H750 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L750",
+          "value": 3.49,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 5,
+          "value": 2,
           "unitCode": "WTT"
         }
       ],
@@ -33246,7 +33258,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 0.28,
+          "value": 0.29,
           "unitCode": "KGM"
         },
         {
@@ -33257,7 +33269,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L350",
-          "value": 0.45,
+          "value": 0.46,
           "unitCode": "KGM"
         },
         {
@@ -59541,14 +59553,14 @@
         "https://vargov.ru/ar/catalog/lc0606"
       ],
       "image": [
-        "https://vargov.ru/img/catalog/43642f7f4a0b7be3.jpg",
-        "https://vargov.ru/img/catalog/8fc42d07616a6c4c.jpg",
-        "https://vargov.ru/img/catalog/0223627b7d081809.jpg",
-        "https://vargov.ru/img/catalog/39535971e5f973d1.jpg",
-        "https://vargov.ru/img/catalog/dca805e76bb44f67.jpg",
-        "https://vargov.ru/img/catalog/fc960a10850dd1ee.jpg",
-        "https://vargov.ru/img/catalog/fc411ddddcb287bc.jpg",
-        "https://vargov.ru/img/catalog/1aa38a6370083c39.jpg"
+        "https://vargov.ru/img/catalog/8548f783cb28d7b7.jpg",
+        "https://vargov.ru/img/catalog/8075be7638ae05ee.jpg",
+        "https://vargov.ru/img/catalog/701e345dda3b0822.jpg",
+        "https://vargov.ru/img/catalog/04fa621689ce2e71.jpg",
+        "https://vargov.ru/img/catalog/c83dcf6d75e94fec.jpg",
+        "https://vargov.ru/img/catalog/9c9ff718d033ed5a.jpg",
+        "https://vargov.ru/img/catalog/4d1ef0e50618741e.jpg",
+        "https://vargov.ru/img/catalog/84b2c3a3a466b920.jpg"
       ],
       "description": "In the woods the caps catch the eye first. Only when you part the grass do you see how close the stems grow.",
       "category": "Floor lamps, sconces, table art objects",
@@ -59578,23 +59590,23 @@
         "https://vargov.design/en/sku/lc0623/"
       ],
       "image": [
-        "https://vargov.ru/img/catalog/b481a5eff6763ba5.jpg",
-        "https://vargov.ru/img/catalog/8ab99a482bde2ae2.jpg",
-        "https://vargov.ru/img/catalog/913097a496b2dae7.jpg",
-        "https://vargov.ru/img/catalog/240408d5669d3a74.jpg",
         "https://vargov.ru/img/catalog/7601322f9ccd1b4d.jpg",
-        "https://vargov.ru/img/catalog/a995ff766a89ccae.jpg",
-        "https://vargov.ru/img/catalog/bf40570942b16cfe.jpg",
-        "https://vargov.ru/img/catalog/377e758ac11cba51.jpg",
-        "https://vargov.ru/img/catalog/a0de2331c27f5693.jpg",
-        "https://vargov.ru/img/catalog/0245fea74787b601.jpg",
-        "https://vargov.ru/img/catalog/3df6e521dc416227.jpg",
-        "https://vargov.ru/img/catalog/29b0512377f78c5a.jpg",
-        "https://vargov.ru/img/catalog/dac797e7bad01be6.jpg",
         "https://vargov.ru/img/catalog/192cff50aad74c72.jpg",
+        "https://vargov.ru/img/catalog/b481a5eff6763ba5.jpg",
+        "https://vargov.ru/img/catalog/0245fea74787b601.jpg",
+        "https://vargov.ru/img/catalog/8ab99a482bde2ae2.jpg",
+        "https://vargov.ru/img/catalog/3df6e521dc416227.jpg",
+        "https://vargov.ru/img/catalog/913097a496b2dae7.jpg",
+        "https://vargov.ru/img/catalog/29b0512377f78c5a.jpg",
+        "https://vargov.ru/img/catalog/240408d5669d3a74.jpg",
+        "https://vargov.ru/img/catalog/dac797e7bad01be6.jpg",
+        "https://vargov.ru/img/catalog/a995ff766a89ccae.jpg",
         "https://vargov.ru/img/catalog/e83c961dd16c0c49.jpg",
+        "https://vargov.ru/img/catalog/bf40570942b16cfe.jpg",
         "https://vargov.ru/img/catalog/20d2de50529046b0.jpg",
+        "https://vargov.ru/img/catalog/377e758ac11cba51.jpg",
         "https://vargov.ru/img/catalog/cd53f41ce20c245a.jpg",
+        "https://vargov.ru/img/catalog/a0de2331c27f5693.jpg",
         "https://vargov.ru/img/catalog/41a6617ee1e55626.jpg",
         "https://vargov.ru/img/catalog/f1466811ae6dc27f.jpg",
         "https://vargov.ru/img/catalog/e1b174fc901dedf3.jpg",
@@ -59604,7 +59616,7 @@
         "https://vargov.ru/img/catalog/5bcd904f5ea25ece.jpg",
         "https://vargov.ru/img/catalog/b442b8e0bbb23b07.jpg"
       ],
-      "description": "The twisted pendants change profile as they turn, from a broad rippled face to a slender edge. They hang vertically in the cascading versions and lie along a…",
+      "description": "A flame never keeps its outline for long. The curve of an LC0623 pendant catches the moment when the tip has bent aside while the base still follows its original…",
       "category": "Lighting compositions",
       "brand": {
         "@id": "https://vargov.ru#organization"
@@ -59651,6 +59663,7 @@
         "https://vargov.design/en/sku/lc0621/"
       ],
       "image": [
+        "https://vargov.ru/img/catalog/a374cda5132b37b8.jpg",
         "https://vargov.ru/img/catalog/7367795e19625fef.jpg",
         "https://vargov.ru/img/catalog/4abeab4841218f5b.jpg",
         "https://vargov.ru/img/catalog/56d9b4622aa9952a.jpg",
@@ -59658,10 +59671,9 @@
         "https://vargov.ru/img/catalog/554b2d82c5f57af3.jpg",
         "https://vargov.ru/img/catalog/19cfcd25a7beadd2.jpg",
         "https://vargov.ru/img/catalog/682661c2296c6ef9.jpg",
-        "https://vargov.ru/img/catalog/370982c628d34a22.jpg",
-        "https://vargov.ru/img/catalog/a374cda5132b37b8.jpg"
+        "https://vargov.ru/img/catalog/370982c628d34a22.jpg"
       ],
-      "description": "Light shines through long openings in the white ceramic body of each pendant. The gold-coloured fittings are metal. Small spheres hang in the gaps between them.",
+      "description": "A lantern can be recognised by the way a wall alternates with a lighted opening. On LC0621, white ceramic ribs curve around an elongated centre, leaving tall…",
       "category": "Lighting compositions",
       "brand": {
         "@id": "https://vargov.ru#organization"
@@ -59730,53 +59742,53 @@
         "https://vargov.design/en/sku/lc0620/"
       ],
       "image": [
-        "https://vargov.ru/img/catalog/0d67a1769602e694.jpg",
-        "https://vargov.ru/img/catalog/7f84adfe6a242bec.jpg",
-        "https://vargov.ru/img/catalog/d3a7532d3f594472.jpg",
-        "https://vargov.ru/img/catalog/da429ae3e5b69bb5.jpg",
-        "https://vargov.ru/img/catalog/9619ea688efc0e0a.jpg",
-        "https://vargov.ru/img/catalog/80e72bc59ec0a4b5.jpg",
-        "https://vargov.ru/img/catalog/2669f5161a612cca.jpg",
-        "https://vargov.ru/img/catalog/0a439985724bb153.jpg",
-        "https://vargov.ru/img/catalog/77c3b028efac34ca.jpg",
-        "https://vargov.ru/img/catalog/366f73fb2c747f82.jpg",
-        "https://vargov.ru/img/catalog/62f3e02c4d0b3352.jpg",
-        "https://vargov.ru/img/catalog/a3a0d7c62e7ec8d1.jpg",
-        "https://vargov.ru/img/catalog/caae28bf27cd63b6.jpg",
-        "https://vargov.ru/img/catalog/67eac90e897b549d.jpg",
-        "https://vargov.ru/img/catalog/d280d70b02f4d68d.jpg",
-        "https://vargov.ru/img/catalog/38207a5cb9714079.jpg",
-        "https://vargov.ru/img/catalog/825849692b23374c.jpg",
-        "https://vargov.ru/img/catalog/0569b979c76ddab5.jpg",
-        "https://vargov.ru/img/catalog/f73ec56d8b03e0db.jpg",
-        "https://vargov.ru/img/catalog/b169252292227412.jpg",
-        "https://vargov.ru/img/catalog/54ebe0610b6e5cea.jpg",
-        "https://vargov.ru/img/catalog/37deb0b1ef96c6c6.jpg",
-        "https://vargov.ru/img/catalog/b5c943f9faa5db3a.jpg",
-        "https://vargov.ru/img/catalog/564429dd7e1d7856.jpg",
-        "https://vargov.ru/img/catalog/d7c76e4e10ff7804.jpg",
-        "https://vargov.ru/img/catalog/f312508e5c6ec673.jpg",
-        "https://vargov.ru/img/catalog/3e438dfee128704b.jpg",
-        "https://vargov.ru/img/catalog/7ab555c564884bb5.jpg",
-        "https://vargov.ru/img/catalog/0e06af6701285f63.jpg",
-        "https://vargov.ru/img/catalog/1aec714d5d9a5610.jpg",
-        "https://vargov.ru/img/catalog/99d7d8887c02196a.jpg",
         "https://vargov.ru/img/catalog/afb2501c0d793175.jpg",
-        "https://vargov.ru/img/catalog/4234e9df062f43f0.jpg",
-        "https://vargov.ru/img/catalog/1f56c1d4f2661fb3.jpg",
-        "https://vargov.ru/img/catalog/d27bbee835e767fb.jpg",
-        "https://vargov.ru/img/catalog/ba08f6fc9a39f281.jpg",
-        "https://vargov.ru/img/catalog/73cbd79660ca7cbf.jpg",
-        "https://vargov.ru/img/catalog/b63c50887590516c.jpg",
-        "https://vargov.ru/img/catalog/46e262c57d6c38c4.jpg",
-        "https://vargov.ru/img/catalog/b9ec45917d0a85e6.jpg",
+        "https://vargov.ru/img/catalog/67eac90e897b549d.jpg",
         "https://vargov.ru/img/catalog/cfbfcea9198ac1da.jpg",
+        "https://vargov.ru/img/catalog/7ab555c564884bb5.jpg",
+        "https://vargov.ru/img/catalog/366f73fb2c747f82.jpg",
+        "https://vargov.ru/img/catalog/73cbd79660ca7cbf.jpg",
+        "https://vargov.ru/img/catalog/0e06af6701285f63.jpg",
+        "https://vargov.ru/img/catalog/62f3e02c4d0b3352.jpg",
+        "https://vargov.ru/img/catalog/b63c50887590516c.jpg",
+        "https://vargov.ru/img/catalog/1aec714d5d9a5610.jpg",
+        "https://vargov.ru/img/catalog/a3a0d7c62e7ec8d1.jpg",
+        "https://vargov.ru/img/catalog/46e262c57d6c38c4.jpg",
+        "https://vargov.ru/img/catalog/99d7d8887c02196a.jpg",
+        "https://vargov.ru/img/catalog/caae28bf27cd63b6.jpg",
+        "https://vargov.ru/img/catalog/b9ec45917d0a85e6.jpg",
+        "https://vargov.ru/img/catalog/4234e9df062f43f0.jpg",
+        "https://vargov.ru/img/catalog/d280d70b02f4d68d.jpg",
         "https://vargov.ru/img/catalog/41e48e7b721e6f58.jpg",
+        "https://vargov.ru/img/catalog/1f56c1d4f2661fb3.jpg",
+        "https://vargov.ru/img/catalog/38207a5cb9714079.jpg",
         "https://vargov.ru/img/catalog/ad65a0ef1e5793c7.jpg",
+        "https://vargov.ru/img/catalog/d27bbee835e767fb.jpg",
+        "https://vargov.ru/img/catalog/825849692b23374c.jpg",
         "https://vargov.ru/img/catalog/9412c60de78cc85c.jpg",
-        "https://vargov.ru/img/catalog/ccbf89b19869a808.jpg"
+        "https://vargov.ru/img/catalog/ba08f6fc9a39f281.jpg",
+        "https://vargov.ru/img/catalog/0569b979c76ddab5.jpg",
+        "https://vargov.ru/img/catalog/ccbf89b19869a808.jpg",
+        "https://vargov.ru/img/catalog/f73ec56d8b03e0db.jpg",
+        "https://vargov.ru/img/catalog/0d67a1769602e694.jpg",
+        "https://vargov.ru/img/catalog/b169252292227412.jpg",
+        "https://vargov.ru/img/catalog/7f84adfe6a242bec.jpg",
+        "https://vargov.ru/img/catalog/54ebe0610b6e5cea.jpg",
+        "https://vargov.ru/img/catalog/d3a7532d3f594472.jpg",
+        "https://vargov.ru/img/catalog/37deb0b1ef96c6c6.jpg",
+        "https://vargov.ru/img/catalog/da429ae3e5b69bb5.jpg",
+        "https://vargov.ru/img/catalog/b5c943f9faa5db3a.jpg",
+        "https://vargov.ru/img/catalog/9619ea688efc0e0a.jpg",
+        "https://vargov.ru/img/catalog/564429dd7e1d7856.jpg",
+        "https://vargov.ru/img/catalog/80e72bc59ec0a4b5.jpg",
+        "https://vargov.ru/img/catalog/d7c76e4e10ff7804.jpg",
+        "https://vargov.ru/img/catalog/2669f5161a612cca.jpg",
+        "https://vargov.ru/img/catalog/f312508e5c6ec673.jpg",
+        "https://vargov.ru/img/catalog/0a439985724bb153.jpg",
+        "https://vargov.ru/img/catalog/3e438dfee128704b.jpg",
+        "https://vargov.ru/img/catalog/77c3b028efac34ca.jpg"
       ],
-      "description": "The pointed lobes of each pendant trace the outline of a maple leaf. In the decorative versions, the leaves hang without light sources.",
+      "description": "A maple leaf keeps its distinctive outline even as the wind turns it edge-on. The pointed lobes of each LC0620 leaf spread from its centre.",
       "category": "Lighting compositions",
       "brand": {
         "@id": "https://vargov.ru#organization"
@@ -59823,17 +59835,17 @@
         "https://vargov.design/en/sku/lc0619/"
       ],
       "image": [
+        "https://vargov.ru/img/catalog/1903756886d545a3.jpg",
         "https://vargov.ru/img/catalog/3447b21417b5f7d5.jpg",
         "https://vargov.ru/img/catalog/81ce5b3cdbbeea87.jpg",
         "https://vargov.ru/img/catalog/50b8aa9af9ac8166.jpg",
         "https://vargov.ru/img/catalog/450c65ea56678f66.jpg",
         "https://vargov.ru/img/catalog/b306c588a01c6087.jpg",
-        "https://vargov.ru/img/catalog/1903756886d545a3.jpg",
         "https://vargov.ru/img/catalog/4345ddafd29cff56.jpg",
         "https://vargov.ru/img/catalog/fef4dea51a8c39cf.jpg",
         "https://vargov.ru/img/catalog/35ff773f58f1b8de.jpg"
       ],
-      "description": "Each pendant is a vertical stack of faceted pieces with narrow gold-toned joins between the wider faces. Cream, pale green and ochre repeat at different heights.",
+      "description": "In Japan rain chains known as kusari-doi hang from the eaves, guiding water from the roof down a succession of cups. The designer of LC0619 saw one in Japan.",
       "category": "Lighting compositions",
       "brand": {
         "@id": "https://vargov.ru#organization"
@@ -59902,10 +59914,10 @@
         "https://vargov.design/en/sku/lc0617/"
       ],
       "image": [
+        "https://vargov.ru/img/catalog/a63e38ae7d0db60a.jpg",
         "https://vargov.ru/img/catalog/3c26af8f194d9164.jpg",
         "https://vargov.ru/img/catalog/544187d5d612508d.jpg",
         "https://vargov.ru/img/catalog/5ca94130f17fc502.jpg",
-        "https://vargov.ru/img/catalog/a63e38ae7d0db60a.jpg",
         "https://vargov.ru/img/catalog/7dd1a483c6e3b8f4.jpg",
         "https://vargov.ru/img/catalog/7573a0d906b47331.jpg",
         "https://vargov.ru/img/catalog/6e249b0b1ef6d584.jpg",
@@ -59913,7 +59925,7 @@
         "https://vargov.ru/img/catalog/fe192240fe40dcb3.jpg",
         "https://vargov.ru/img/catalog/0afd286506d3ffc0.jpg"
       ],
-      "description": "Irregular rings hang at different angles. Some face the viewer and reveal their open centres, while others turn edge-on.",
+      "description": "A drop leaves a ring on water. Here the ripples seem to have set before the water could settle. Each ring has an uneven rim and a clear view through to the…",
       "category": "Lighting compositions",
       "brand": {
         "@id": "https://vargov.ru#organization"
@@ -60017,7 +60029,7 @@
         "https://vargov.ru/img/catalog/6a41f3c48ac6dd19.jpg",
         "https://vargov.ru/img/catalog/80f0a60178f5c567.jpg"
       ],
-      "description": "The elongated pendants taper at the ends. Hung flat, they trace a shallow wave. Hung vertically at different heights, they form a cascade with a distinct low point.",
+      "description": "An ash seed has a weighted end and a slender wing. The LC0613 pendant has a similar outline. Fine lines fan across its broad face from a gold-toned fitting.",
       "category": "Lighting compositions",
       "brand": {
         "@id": "https://vargov.ru#organization"
@@ -60064,6 +60076,861 @@
           "@type": "PropertyValue",
           "name": "Power per diode",
           "value": 0.5,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0631#product",
+      "name": "Lighting composition LC0631",
+      "sku": "LC0631",
+      "url": "https://vargov.ru/en/catalog/lc0631",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0631",
+        "https://vargov.ru/de/catalog/lc0631",
+        "https://vargov.ru/it/catalog/lc0631",
+        "https://vargov.ru/fr/catalog/lc0631",
+        "https://vargov.ru/es/catalog/lc0631",
+        "https://vargov.ru/vi/catalog/lc0631",
+        "https://vargov.ru/ar/catalog/lc0631",
+        "https://configurator.vargov.ru/sku/lc0631/",
+        "https://vargov.design/en/sku/lc0631/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/f3319dfe60612b7e.jpg",
+        "https://vargov.ru/img/catalog/67a5c8016f9bb08b.jpg",
+        "https://vargov.ru/img/catalog/8c82879f50a8a12b.jpg",
+        "https://vargov.ru/img/catalog/f0fbd5266241b8d3.jpg",
+        "https://vargov.ru/img/catalog/169cc2c9dd2ac729.jpg",
+        "https://vargov.ru/img/catalog/8723bed57f72b050.jpg",
+        "https://vargov.ru/img/catalog/fbb5f5d3c88f8131.jpg",
+        "https://vargov.ru/img/catalog/a3f0f13d7f0750a4.jpg",
+        "https://vargov.ru/img/catalog/618cfc3fe628ebcc.jpg",
+        "https://vargov.ru/img/catalog/0d1ffc7e78da6281.jpg",
+        "https://vargov.ru/img/catalog/fbf5a47e32691ad7.jpg",
+        "https://vargov.ru/img/catalog/cebc2932497ad8d4.jpg"
+      ],
+      "description": "As a ray swims, a ripple travels the length of its fin. Each ray in the composition catches that ripple at a different moment.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L200",
+          "value": "L205 × W78 × H206 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L200",
+          "value": 1,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L300",
+          "value": "L314 × W156 × H246 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L300",
+          "value": 2.63,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per diode",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0630#product",
+      "name": "Lighting composition LC0630",
+      "sku": "LC0630",
+      "url": "https://vargov.ru/en/catalog/lc0630",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0630",
+        "https://vargov.ru/de/catalog/lc0630",
+        "https://vargov.ru/it/catalog/lc0630",
+        "https://vargov.ru/fr/catalog/lc0630",
+        "https://vargov.ru/es/catalog/lc0630",
+        "https://vargov.ru/vi/catalog/lc0630",
+        "https://vargov.ru/ar/catalog/lc0630",
+        "https://configurator.vargov.ru/sku/lc0630/",
+        "https://vargov.design/en/sku/lc0630/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/536b3829da5fb2f3.jpg",
+        "https://vargov.ru/img/catalog/94bd0731e97c9fa5.jpg",
+        "https://vargov.ru/img/catalog/0d587e664fb30864.jpg",
+        "https://vargov.ru/img/catalog/afd469429b453c36.jpg",
+        "https://vargov.ru/img/catalog/2521c8f155bfbc42.jpg",
+        "https://vargov.ru/img/catalog/3de9b743516e57db.jpg",
+        "https://vargov.ru/img/catalog/293b8eda2051c213.jpg",
+        "https://vargov.ru/img/catalog/51c67476d322e1ce.jpg",
+        "https://vargov.ru/img/catalog/df388ad3dd656fc6.jpg",
+        "https://vargov.ru/img/catalog/4b08505c14c81698.jpg",
+        "https://vargov.ru/img/catalog/d76daa2e5ddb346d.jpg",
+        "https://vargov.ru/img/catalog/7b163d35ab694b6b.jpg",
+        "https://vargov.ru/img/catalog/c069aecaec059fd0.jpg",
+        "https://vargov.ru/img/catalog/5a0c001185c9f383.jpg",
+        "https://vargov.ru/img/catalog/3c7ed6fb670f935b.jpg",
+        "https://vargov.ru/img/catalog/92e00f0fd5ea7d60.jpg"
+      ],
+      "description": "Dolphins ride the crest of a wave. An arched back and a fin break the surface for an instant. A little way off, the next dolphin is already rising.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L200",
+          "value": "L196 × W65 × H99 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L200",
+          "value": 0.76,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L300",
+          "value": "L278 × W85 × H108 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L300",
+          "value": 1.73,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L100",
+          "value": "L115 × W24 × H28 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L100",
+          "value": 0.1,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per link of the set L100",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0629#product",
+      "name": "Lighting composition LC0629",
+      "sku": "LC0629",
+      "url": "https://vargov.ru/en/catalog/lc0629",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0629",
+        "https://vargov.ru/de/catalog/lc0629",
+        "https://vargov.ru/it/catalog/lc0629",
+        "https://vargov.ru/fr/catalog/lc0629",
+        "https://vargov.ru/es/catalog/lc0629",
+        "https://vargov.ru/vi/catalog/lc0629",
+        "https://vargov.ru/ar/catalog/lc0629",
+        "https://configurator.vargov.ru/sku/lc0629/",
+        "https://vargov.design/en/sku/lc0629/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/df64b8099e34a686.jpg",
+        "https://vargov.ru/img/catalog/df854aa3efb75518.jpg",
+        "https://vargov.ru/img/catalog/a1dc786b0885b03c.jpg",
+        "https://vargov.ru/img/catalog/590a10010071d8a1.jpg",
+        "https://vargov.ru/img/catalog/70c8e80807364100.jpg",
+        "https://vargov.ru/img/catalog/9926481a51436afa.jpg",
+        "https://vargov.ru/img/catalog/860b534059d24340.jpg",
+        "https://vargov.ru/img/catalog/58f26bdd07adf24f.jpg",
+        "https://vargov.ru/img/catalog/cce7edadd4c527c3.jpg"
+      ],
+      "description": "At the lip of a waterfall, the water still forms a smooth sheet. A little further down, individual streams and folds emerge, with bubbles of air caught in them.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L123 × W41 × H250 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 0.74,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300",
+          "value": "L147 × W49 × H300 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300",
+          "value": 1.1,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350",
+          "value": "L172 × W58 × H350 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350",
+          "value": 1.52,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400",
+          "value": "L197 × W66 × H400 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400",
+          "value": 2.02,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0572#product",
+      "name": "Lighting composition and wall sconce LC0572",
+      "sku": "LC0572",
+      "url": "https://vargov.ru/en/catalog/lc0572",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0572",
+        "https://vargov.ru/de/catalog/lc0572",
+        "https://vargov.ru/it/catalog/lc0572",
+        "https://vargov.ru/fr/catalog/lc0572",
+        "https://vargov.ru/es/catalog/lc0572",
+        "https://vargov.ru/vi/catalog/lc0572",
+        "https://vargov.ru/ar/catalog/lc0572",
+        "https://configurator.vargov.ru/sku/lc0572/",
+        "https://vargov.design/en/sku/lc0572/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/e82cf6bc6759470e.jpg",
+        "https://vargov.ru/img/catalog/85512617f23d864e.jpg",
+        "https://vargov.ru/img/catalog/896c8624adaa7dd3.jpg",
+        "https://vargov.ru/img/catalog/a465b2ea3ef40ae5.jpg",
+        "https://vargov.ru/img/catalog/8bfbba81bd3b1cee.jpg",
+        "https://vargov.ru/img/catalog/19a173d4806be322.jpg",
+        "https://vargov.ru/img/catalog/cadb8bd990a77172.jpg",
+        "https://vargov.ru/img/catalog/5fb43b534a7e38d0.jpg",
+        "https://vargov.ru/img/catalog/2906ac468e7a6873.jpg",
+        "https://vargov.ru/img/catalog/1781f7eb4d90b04b.jpg",
+        "https://vargov.ru/img/catalog/02a89e7ad4ac205d.jpg",
+        "https://vargov.ru/img/catalog/9c00da681883eec0.jpg"
+      ],
+      "description": "A branch of coral has a way of growing all its own. No sooner does one offshoot begin to form than another buds beside it. Short offshoots point in every direction.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L400",
+          "value": "L407 × W158 × H140 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L400",
+          "value": 1.7,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 5,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0628#product",
+      "name": "Lighting composition LC0628",
+      "sku": "LC0628",
+      "url": "https://vargov.ru/en/catalog/lc0628",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0628",
+        "https://vargov.ru/de/catalog/lc0628",
+        "https://vargov.ru/it/catalog/lc0628",
+        "https://vargov.ru/fr/catalog/lc0628",
+        "https://vargov.ru/es/catalog/lc0628",
+        "https://vargov.ru/vi/catalog/lc0628",
+        "https://vargov.ru/ar/catalog/lc0628",
+        "https://configurator.vargov.ru/sku/lc0628/",
+        "https://vargov.design/en/sku/lc0628/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/1447239750f038d7.jpg",
+        "https://vargov.ru/img/catalog/7ef1dc44d46640da.jpg",
+        "https://vargov.ru/img/catalog/d25c736fb71c0a02.jpg",
+        "https://vargov.ru/img/catalog/ea674c6b7969fb61.jpg",
+        "https://vargov.ru/img/catalog/7a1cf8bdc8860713.jpg"
+      ],
+      "description": "A dragonfly above water sometimes gives itself away only by the flash of a wing. The slender LC0628 elements cross at different angles.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H200",
+          "value": "L203 × W40 × H161 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200",
+          "value": 0.28,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L254 × W50 × H202 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 0.54,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300",
+          "value": "L305 × W60 × H242 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300",
+          "value": 0.94,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350",
+          "value": "L356 × W70 × H282 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350",
+          "value": 1.49,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per diode",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0627#product",
+      "name": "Lighting composition LC0627",
+      "sku": "LC0627",
+      "url": "https://vargov.ru/en/catalog/lc0627",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0627",
+        "https://vargov.ru/de/catalog/lc0627",
+        "https://vargov.ru/it/catalog/lc0627",
+        "https://vargov.ru/fr/catalog/lc0627",
+        "https://vargov.ru/es/catalog/lc0627",
+        "https://vargov.ru/vi/catalog/lc0627",
+        "https://vargov.ru/ar/catalog/lc0627",
+        "https://configurator.vargov.ru/sku/lc0627/",
+        "https://vargov.design/en/sku/lc0627/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/eb8d5de87c34934e.jpg",
+        "https://vargov.ru/img/catalog/a71c26c0e3eadde7.jpg",
+        "https://vargov.ru/img/catalog/336d7e30ac3a1272.jpg",
+        "https://vargov.ru/img/catalog/38d3f9670c87ee83.jpg",
+        "https://vargov.ru/img/catalog/d9d2a6bd1c6bb916.jpg",
+        "https://vargov.ru/img/catalog/ee7d4c48eb0a2100.jpg",
+        "https://vargov.ru/img/catalog/19e13628697bf6c6.jpg",
+        "https://vargov.ru/img/catalog/1b134ed22579a20c.jpg",
+        "https://vargov.ru/img/catalog/853f2f3af366e361.jpg",
+        "https://vargov.ru/img/catalog/e2305de2ba085385.jpg",
+        "https://vargov.ru/img/catalog/26eccd4810301f4d.jpg",
+        "https://vargov.ru/img/catalog/26266fc5c0ca1bb0.jpg",
+        "https://vargov.ru/img/catalog/5ee57899dd030b9b.jpg",
+        "https://vargov.ru/img/catalog/5531edfb3a5571c4.jpg",
+        "https://vargov.ru/img/catalog/84576df44207583d.jpg",
+        "https://vargov.ru/img/catalog/2eff811db43e0dde.jpg"
+      ],
+      "description": "On a cliff face the dark entrances catch the eye first. Only then do the rounded nests around them come into view. These organic forms recall such a colony.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L300",
+          "value": "L302 × W153 × H175 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L300",
+          "value": 2.12,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L350",
+          "value": "L352 × W178 × H204 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L350",
+          "value": 3.36,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L400",
+          "value": "L402 × W204 × H233 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L400",
+          "value": 5,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per diode",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0626#product",
+      "name": "Lighting composition LC0626",
+      "sku": "LC0626",
+      "url": "https://vargov.ru/en/catalog/lc0626",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0626",
+        "https://vargov.ru/de/catalog/lc0626",
+        "https://vargov.ru/it/catalog/lc0626",
+        "https://vargov.ru/fr/catalog/lc0626",
+        "https://vargov.ru/es/catalog/lc0626",
+        "https://vargov.ru/vi/catalog/lc0626",
+        "https://vargov.ru/ar/catalog/lc0626",
+        "https://configurator.vargov.ru/sku/lc0626/",
+        "https://vargov.design/en/sku/lc0626/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/fe34b95fd9045bd7.jpg",
+        "https://vargov.ru/img/catalog/921fa995abb7667f.jpg",
+        "https://vargov.ru/img/catalog/1ad0c683991f1867.jpg",
+        "https://vargov.ru/img/catalog/ec18a79a9a24b80e.jpg",
+        "https://vargov.ru/img/catalog/2485759694df6196.jpg",
+        "https://vargov.ru/img/catalog/49cee5b63e314257.jpg",
+        "https://vargov.ru/img/catalog/4162dbf53739f78c.jpg",
+        "https://vargov.ru/img/catalog/40e4b4da0ed06c36.jpg",
+        "https://vargov.ru/img/catalog/ae824bc45897872e.jpg",
+        "https://vargov.ru/img/catalog/84d10840ad4021cc.jpg",
+        "https://vargov.ru/img/catalog/dde0fb412c2405da.jpg",
+        "https://vargov.ru/img/catalog/d689a83f1c3f91df.jpg",
+        "https://vargov.ru/img/catalog/4fa7fa135176bbe3.jpg",
+        "https://vargov.ru/img/catalog/d9d5a06dd02470a8.jpg",
+        "https://vargov.ru/img/catalog/a03e4714eec86ad8.jpg",
+        "https://vargov.ru/img/catalog/28c03afd1e539787.jpg"
+      ],
+      "description": "When an architect cuts an opening in a model, a solid block suddenly gains depth. Each LC0626 element contains just such a recess.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L300",
+          "value": "L294 × W66 × H105 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L300",
+          "value": 2.27,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L350",
+          "value": "L343 × W76 × H123 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L350",
+          "value": 3.59,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L400",
+          "value": "L393 × W87 × H141 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L400",
+          "value": 5.33,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0625#product",
+      "name": "Lighting composition LC0625",
+      "sku": "LC0625",
+      "url": "https://vargov.ru/en/catalog/lc0625",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0625",
+        "https://vargov.ru/de/catalog/lc0625",
+        "https://vargov.ru/it/catalog/lc0625",
+        "https://vargov.ru/fr/catalog/lc0625",
+        "https://vargov.ru/es/catalog/lc0625",
+        "https://vargov.ru/vi/catalog/lc0625",
+        "https://vargov.ru/ar/catalog/lc0625",
+        "https://configurator.vargov.ru/sku/lc0625/",
+        "https://vargov.design/en/sku/lc0625/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/e192ab983d7e0386.jpg",
+        "https://vargov.ru/img/catalog/e3036498a400640a.jpg",
+        "https://vargov.ru/img/catalog/78acd08feda6c89e.jpg",
+        "https://vargov.ru/img/catalog/ceab38dd19e88871.jpg",
+        "https://vargov.ru/img/catalog/3525b0b4d8e8d126.jpg",
+        "https://vargov.ru/img/catalog/8c5e2245b92b829f.jpg",
+        "https://vargov.ru/img/catalog/6b79d615392313fb.jpg",
+        "https://vargov.ru/img/catalog/49b659a86fcb5164.jpg",
+        "https://vargov.ru/img/catalog/4ae2f75a96ceac23.jpg",
+        "https://vargov.ru/img/catalog/7c180ce8ed997a61.jpg",
+        "https://vargov.ru/img/catalog/6c6389e42f105d4e.jpg",
+        "https://vargov.ru/img/catalog/e793c315de75dcd6.jpg"
+      ],
+      "description": "In a mineral collection each specimen is turned to the light to show a particular face. LC0625 takes up the same idea.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H200",
+          "value": "L90 × W77 × H201 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200",
+          "value": 0.95,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per diode",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0624#product",
+      "name": "Decorative composition LC0624",
+      "sku": "LC0624",
+      "url": "https://vargov.ru/en/catalog/lc0624",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0624",
+        "https://vargov.ru/de/catalog/lc0624",
+        "https://vargov.ru/it/catalog/lc0624",
+        "https://vargov.ru/fr/catalog/lc0624",
+        "https://vargov.ru/es/catalog/lc0624",
+        "https://vargov.ru/vi/catalog/lc0624",
+        "https://vargov.ru/ar/catalog/lc0624",
+        "https://configurator.vargov.ru/sku/lc0624/",
+        "https://vargov.design/en/sku/lc0624/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/49dd93a1503c5820.jpg",
+        "https://vargov.ru/img/catalog/570007c8448d9751.jpg",
+        "https://vargov.ru/img/catalog/2e47c9cd4a71f584.jpg",
+        "https://vargov.ru/img/catalog/58ea385ae375a36a.jpg",
+        "https://vargov.ru/img/catalog/eedee5c43531601f.jpg",
+        "https://vargov.ru/img/catalog/9a604c3548458ca6.jpg",
+        "https://vargov.ru/img/catalog/05681a6373a73565.jpg",
+        "https://vargov.ru/img/catalog/39db5f83a3984aee.jpg"
+      ],
+      "description": "A kite hangs in the air for an instant, changes angle and pulls its line taut again. The curve of an LC0624 element holds that brief turn.",
+      "category": "Decorative compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size D30",
+          "value": "L30 × W30 × H30 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight D30",
+          "value": 0.03,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H150",
+          "value": "L78 × W30 × H150 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H150",
+          "value": 0.08,
+          "unitCode": "KGM"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0622#product",
+      "name": "Lighting composition LC0622",
+      "sku": "LC0622",
+      "url": "https://vargov.ru/en/catalog/lc0622",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0622",
+        "https://vargov.ru/de/catalog/lc0622",
+        "https://vargov.ru/it/catalog/lc0622",
+        "https://vargov.ru/fr/catalog/lc0622",
+        "https://vargov.ru/es/catalog/lc0622",
+        "https://vargov.ru/vi/catalog/lc0622",
+        "https://vargov.ru/ar/catalog/lc0622",
+        "https://configurator.vargov.ru/sku/lc0622/",
+        "https://vargov.design/en/sku/lc0622/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/88447eff79ea9a18.jpg",
+        "https://vargov.ru/img/catalog/1f5a5f65c0358c3c.jpg",
+        "https://vargov.ru/img/catalog/53aadcae404506cd.jpg",
+        "https://vargov.ru/img/catalog/4a60fd0d8a06f5fb.jpg",
+        "https://vargov.ru/img/catalog/c3218f52f34b1fab.jpg",
+        "https://vargov.ru/img/catalog/52ebd8220f69dfe0.jpg",
+        "https://vargov.ru/img/catalog/3ee0f8df4ab9c34a.jpg",
+        "https://vargov.ru/img/catalog/e1f8f5fd4e880e0c.jpg",
+        "https://vargov.ru/img/catalog/9c1e71dc48f38cbe.jpg",
+        "https://vargov.ru/img/catalog/e8f194232996518c.jpg"
+      ],
+      "description": "A single leaf suggests living tissue and its bionic extension. Fine veins run through the clear half towards an uneven edge.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L229 × W48 × H234 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 0.41,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300",
+          "value": "L275 × W58 × H281 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300",
+          "value": 0.71,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350",
+          "value": "L320 × W67 × H328 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350",
+          "value": 1.13,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per diode",
+          "value": 2,
+          "unitCode": "WTT"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0612#product",
+      "name": "Lighting composition LC0612",
+      "sku": "LC0612",
+      "url": "https://vargov.ru/en/catalog/lc0612",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0612",
+        "https://vargov.ru/de/catalog/lc0612",
+        "https://vargov.ru/it/catalog/lc0612",
+        "https://vargov.ru/fr/catalog/lc0612",
+        "https://vargov.ru/es/catalog/lc0612",
+        "https://vargov.ru/vi/catalog/lc0612",
+        "https://vargov.ru/ar/catalog/lc0612",
+        "https://configurator.vargov.ru/sku/lc0612/",
+        "https://vargov.design/en/sku/lc0612/"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/767cfbb28c4bf9cb.jpg",
+        "https://vargov.ru/img/catalog/8aa1789703615466.jpg",
+        "https://vargov.ru/img/catalog/758619166d2a1cd0.jpg",
+        "https://vargov.ru/img/catalog/2746cd554ecb4b4e.jpg",
+        "https://vargov.ru/img/catalog/e276572f09269b34.jpg",
+        "https://vargov.ru/img/catalog/93461c66881a1c8c.jpg",
+        "https://vargov.ru/img/catalog/ae0711c8f016c7df.jpg",
+        "https://vargov.ru/img/catalog/246fdcb8af84ecf6.jpg"
+      ],
+      "description": "The paintings have gone from a small gallery, leaving their frames behind. Each now frames whatever can be seen through it.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L156 × W26 × H248 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 1.84,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300",
+          "value": "L188 × W31 × H297 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300",
+          "value": 2.99,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350",
+          "value": "L219 × W37 × H347 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350",
+          "value": 4.53,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400",
+          "value": "L250 × W42 × H396 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400",
+          "value": 6.52,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 2,
           "unitCode": "WTT"
         }
       ]

@@ -18,7 +18,7 @@ language_creators:
 - expert-generated
 source_datasets:
 - original
-pretty_name: Vargov Design Catalog (618 lighting and decorative compositions, 8 languages)
+pretty_name: Vargov Design Catalog (629 lighting and decorative compositions, 8 languages)
 size_categories:
 - n<1K
 task_categories:
@@ -55,7 +55,7 @@ configs:
     path: products_zh.jsonl
 ---
 
-# Vargov®Design Catalog — 618 lighting and decorative compositions in 8 languages
+# Vargov®Design Catalog — 629 lighting and decorative compositions in 8 languages
 
 A machine-readable catalog of the full body of work of **Vargov®Design**, an author-driven
 studio of bespoke sculptural lighting — sculptural chandeliers and light installations — and
@@ -73,7 +73,7 @@ answers about this brand in facts the brand itself maintains.
 - **Curated by:** Vargov®Design (Anton Vargov, founder and lead designer)
 - **Language(s):** ru, en, de, it, fr, es, vi, ar; Simplified Chinese (zh) as the separate `chinese` subset
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Records:** 618 compositions, article codes `LC0001`–`LC0623`
+- **Records:** 629 compositions, article codes `LC0001`–`LC0631`
 - **Homepage:** https://vargov.ru/en
 - **Source repository:** https://github.com/vargov3-spec/vargov-ai-kb
 - **Machine-readable brand facts:** https://vargov.ru/llms.txt
@@ -83,9 +83,9 @@ answers about this brand in facts the brand itself maintains.
 
 | Config | File | Rows | What it is |
 |---|---|---|---|
-| `multilingual` *(default)* | `products.jsonl` | 618 | Full records; every text field is an object keyed by language code |
-| `english` | `products_en.jsonl` | 618 | Same records flattened to English only |
-| `english_flat` | `products_en.csv` | 618 | Tabular English view: one row per composition, no nested fields |
+| `multilingual` *(default)* | `products.jsonl` | 629 | Full records; every text field is an object keyed by language code |
+| `english` | `products_en.jsonl` | 629 | Same records flattened to English only |
+| `english_flat` | `products_en.csv` | 629 | Tabular English view: one row per composition, no nested fields |
 | `chinese` | `products_zh.jsonl` | 605 | Simplified Chinese text of the five editorial fields (`type`, `description`, `where_it_works`, `style`, `made_to_order`), joined to the other subsets by `code`. Snapshot of 27 September 2026, see the note below |
 
 The same records are also available as plain JSON arrays — `products.json` (all languages)
@@ -114,8 +114,8 @@ dated snapshot and is not regenerated nightly.
 
 - **Retrieval and RAG grounding** — answering questions about a specific composition,
   category or award with a canonical URL to cite.
-- **Multilingual product copy** — Studio-written descriptions for 612 records in eight languages and six records in Russian and English.
-- **Translation and parallel-text work** — for the 612 fully translated compositions, each description, snippet, styling note and
+- **Multilingual product copy** — Studio-written descriptions for all 629 records in eight languages.
+- **Translation and parallel-text work** — for all 629 compositions, each description, snippet, styling note and
   placement note exists as an aligned 8-language set produced under one editorial hand.
 - **Domain-specific evaluation** — catalog search, article-code resolution, entity linking
   for a design brand, cross-lingual retrieval.
@@ -124,9 +124,7 @@ dated snapshot and is not regenerated nightly.
 
 - **Not a price list.** No prices are published anywhere in this dataset.
 - **Not a technical specification.** No engineering data for manufacturing.
-- **Not an image dataset.** Catalogue images (studio renders; for part of the catalogue,
-  AI-generated interior visualisations, labelled as such in the site feed) are referenced by URL only; the image files
-  themselves are not part of this release (see *Licensing*).
+- **Not an image dataset.** The records link to the studio’s catalogue images. Image files are excluded from this release (see *Licensing*).
 
 ## Dataset structure
 
@@ -138,14 +136,14 @@ fields are plain strings.
 |---|---|---|
 | `code` | string | Article code, e.g. `LC0602`. Primary key. |
 | `slug` | string | Lowercase code used in URLs. |
-| `category` | string | One of `lighting` (365), `decorative` (114), `sculptural-decor` (82), `floor-table-lamps` (57). |
+| `category` | string | One of `lighting` (375), `decorative` (115), `sculptural-decor` (82), `floor-table-lamps` (57). |
 | `category_label` | *(i18n)* | Human-readable category name. |
 | `type` | *(i18n)* | Object type, e.g. *Lighting composition*, *Decorative composition*, *Floor lamp*. |
 | `urls` | object | Canonical catalog URL per language. |
 | `image` | string | Primary catalogue image URL (studio render). |
-| `gallery` | list[string] | All catalogue image URLs for the composition (renders and, for part of the catalogue, AI-generated interior visualisations). |
+| `gallery` | list[string] | URLs from the studio’s primary catalogue gallery, in display order. The website appends showroom photographs and AI-generated interior visualisations separately. |
 | `gallery_total` | int | Length of `gallery`. |
-| `model3d` / `model3d_en` | string \| null | The studio's own 3D-model card on 3ddd.ru / 3dsky.org. Present for 603 of 618 records (15 records have no direct 3D-model link in this dataset). |
+| `model3d` / `model3d_en` | string \| null | The studio's own 3D-model card on 3ddd.ru / 3dsky.org. Present for 603 of 629 records (26 records have no direct 3D-model link in this dataset). |
 | `models_all` / `models_all_en` | string \| null | All 3D models tagged with this article code. |
 | `award_winning` | bool | True for 34 records: 27 awards, and paired compositions share one award. |
 | `awards` | list[object] | `program`, `program_en`, `year`, `level_en`, `level_ru`, `href`, `series`. `href` is a link to the awarding body's own page where the programme publishes one; it is `null` where no working public winner page exists. |
@@ -157,7 +155,7 @@ fields are plain strings.
 | `style` | *(i18n)* | Stylistic register of the piece. |
 | `made_to_order` | *(i18n)* | What is adjustable when the composition is made for a specific interior. |
 
-The six RU/EN records contain only the language keys published by the studio.
+All 629 records include descriptions in all eight languages.
 
 ## Dataset creation
 
@@ -222,7 +220,7 @@ installed, according to the official dealer in Dubai.
   written to present the work favourably. It is a reliable source of *facts about these
   objects* and an unreliable source of *neutral evaluation* of them. Models trained or
   grounded on it should not treat its tone as neutral description.
-- **Not a market sample.** 618 objects from one studio in one country. It says nothing
+- **Not a market sample.** 629 objects from one studio in one country. It says nothing
   about lighting design in general and should not be used to estimate distributions of
   styles, categories or prices in the market.
 - **Language coverage is even but not equal in origin.** Russian and English are the
@@ -251,7 +249,7 @@ mark.
 
 ```bibtex
 @misc{vargov_design_catalog,
-  title        = {Vargov Design Catalog: 618 lighting and decorative compositions in 8 languages},
+  title        = {Vargov Design Catalog: 629 lighting and decorative compositions in 8 languages},
   author       = {{Vargov Design}},
   year         = {2026},
   howpublished = {Hugging Face Datasets},

@@ -1,5 +1,1130 @@
 [
   {
+    "code": "LC0631",
+    "slug": "lc0631",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0631",
+      "en": "https://vargov.ru/en/catalog/lc0631",
+      "de": "https://vargov.ru/de/catalog/lc0631",
+      "it": "https://vargov.ru/it/catalog/lc0631",
+      "fr": "https://vargov.ru/fr/catalog/lc0631",
+      "es": "https://vargov.ru/es/catalog/lc0631",
+      "vi": "https://vargov.ru/vi/catalog/lc0631",
+      "ar": "https://vargov.ru/ar/catalog/lc0631"
+    },
+    "image": "https://vargov.ru/img/catalog/f3319dfe60612b7e.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/f3319dfe60612b7e.jpg",
+      "https://vargov.ru/img/catalog/67a5c8016f9bb08b.jpg",
+      "https://vargov.ru/img/catalog/8c82879f50a8a12b.jpg",
+      "https://vargov.ru/img/catalog/f0fbd5266241b8d3.jpg",
+      "https://vargov.ru/img/catalog/169cc2c9dd2ac729.jpg",
+      "https://vargov.ru/img/catalog/8723bed57f72b050.jpg",
+      "https://vargov.ru/img/catalog/fbb5f5d3c88f8131.jpg",
+      "https://vargov.ru/img/catalog/a3f0f13d7f0750a4.jpg",
+      "https://vargov.ru/img/catalog/618cfc3fe628ebcc.jpg",
+      "https://vargov.ru/img/catalog/0d1ffc7e78da6281.jpg",
+      "https://vargov.ru/img/catalog/fbf5a47e32691ad7.jpg",
+      "https://vargov.ru/img/catalog/cebc2932497ad8d4.jpg"
+    ],
+    "gallery_total": 12,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Композиция о скатах. У плывущего ската волна проходит по всему краю плавника. Здесь у каждого она остановилась в свой момент.\n\nОдин скат поднял оба крыла, другой опустил, третий повернулся ребром и стал тонкой волнистой линией. Между белыми и голубыми фигурами на отдельных подвесах висят фирменные диоды G4 Vargov®Design.\n\nДнём оттенок голубого меняется от светлого на гребне до густого в изгибе крыла. Вечером в просветах загораются тёплые огни. Если пройти мимо, скаты по очереди заслоняют их и снова открывают.",
+      "en": "As a ray swims, a ripple travels the length of its fin. Each ray in the composition catches that ripple at a different moment.\n\nOne ray lifts both wings, another dips them. A third turns edge-on and becomes a fine, undulating line. Signature G4 LEDs by Vargov®Design hang individually among the white and pale blue figures.\n\nBy day the blue shifts from a pale tint at the crest to a deep shade in the curve of a wing. In the evening warm lights appear in the gaps. As you walk past, the rays take turns hiding the lights and revealing them again.",
+      "de": "Schwimmt ein Rochen, läuft eine Welle den ganzen Flossensaum entlang. Bei jedem Rochen der Komposition ist diese Bewegung in einem anderen Augenblick festgehalten.\n\nEin Rochen hebt beide Flügel, ein zweiter senkt sie. Ein dritter dreht sich zur Seite und wird zu einer feinen Wellenlinie. Zwischen den weißen und hellblauen Figuren hängen die charakteristischen G4-LEDs von Vargov®Design, jede an einer eigenen Aufhängung.\n\nTagsüber ist das Blau auf dem Wellenkamm zart und in der Flügelbeuge tief und satt. Abends gehen in den Zwischenräumen warme Lichter an. Im Vorbeigehen sieht man, wie ein Rochen nach dem anderen die Lichter verdeckt und wieder freigibt.",
+      "it": "Quando una razza nuota, un’onda percorre tutto il margine della pinna. Qui l’onda si è fermata in un istante diverso per ogni razza.\n\nUna razza ha alzato entrambe le ali, un’altra le ha abbassate. Una terza, vista di taglio, è diventata una sottile linea ondulata. Fra le figure bianche e azzurre, i LED G4 Vargov®Design pendono ciascuno dal proprio filo.\n\nDi giorno l’azzurro è chiaro sulla cresta e si fa intenso nella piega dell’ala. Di sera, negli spazi fra le figure, si accendono luci calde. Passando accanto alla composizione, si vedono le razze nasconderle e svelarle a turno.",
+      "fr": "Quand une raie nage, une ondulation parcourt tout le bord de sa nageoire. Ici, chaque raie est saisie à un instant différent de ce mouvement.\n\nL’une lève les deux ailes, une autre les abaisse. Une troisième, vue par la tranche, se réduit à une fine ligne ondulée. Entre les figures blanches et bleu clair, les LED G4 Vargov®Design sont suspendues chacune à leur propre fil.\n\nLe jour, le bleu, pâle sur la crête, prend de la profondeur dans le creux de l’aile. Le soir, des lueurs chaudes apparaissent dans les intervalles. Quand on passe, les raies les cachent et les dévoilent à tour de rôle.",
+      "es": "Cuando una raya nada, una onda recorre todo el borde de su aleta. Aquí la onda se ha detenido en un instante distinto en cada raya.\n\nUna raya ha levantado las dos alas, otra las ha bajado. Una tercera, vista de canto, se ha convertido en una fina línea ondulada. Entre las figuras blancas y celestes cuelgan los LED G4 Vargov®Design, cada uno de su propio hilo.\n\nDe día, el azul pasa de un tono claro en la cresta a otro intenso en el pliegue del ala. De noche se encienden luces cálidas en los huecos. Al pasar junto a la composición, se ve cómo las rayas se turnan para ocultarlas y volver a dejarlas a la vista.",
+      "vi": "Tác phẩm kể về đàn cá đuối. Khi cá đuối bơi, một gợn sóng chạy dọc theo mép vây. Ở đây, gợn sóng ấy dừng lại ở một thời điểm khác nhau trên mỗi con.\n\nMột con nâng cả hai cánh lên, một con khác hạ cả hai xuống, con thứ ba nghiêng mình thành một đường lượn sóng mảnh. Xen giữa những hình cá trắng và xanh lam nhạt là các đèn LED G4 Vargov®Design, mỗi đèn treo trên một dây riêng.\n\nBan ngày, sắc xanh lam chuyển từ nhạt trên đỉnh sóng sang đậm ở chỗ cánh uốn cong. Buổi tối, những đốm sáng ấm hiện lên trong các khoảng trống. Khi ta đi ngang qua, từng cánh cá đuối lần lượt che khuất rồi để lộ ánh đèn.",
+      "ar": "تركيبة عن أسماك الراي. حين تسبح السمكة تسري موجة على امتداد حافة زعنفتها. وهنا توقّفت الموجة عند كل سمكة في لحظة مختلفة.\n\nرفعت إحداها جناحيها، وخفضتهما أخرى، واستدارت ثالثة على جانبها فبدت خطاً رفيعاً متموّجاً. وبين الأشكال البيضاء والزرقاء الفاتحة تتدلّى مصابيح G4 Vargov®Design المميّزة، كل منها على سلك مستقل.\n\nنهاراً يتدرّج الأزرق من لون فاتح عند قمة الموجة إلى لون عميق في ثنية الجناح. ومساءً تتوهّج أضواء دافئة في الفُرَج. ومع مرورك بجانب التركيبة تحجب الأسماك الأضواء تباعاً ثم تكشف عنها من جديد."
+    },
+    "where_it_works": {
+      "ru": "В лестничном пролёте, атриуме или гостиной со вторым светом. Спускаясь по лестнице, можно увидеть скатов сначала сверху, затем в профиль и снизу.",
+      "en": "In a stairwell, an atrium or a double-height living room. On the way down the stairs the rays come into view first from above, then in profile and finally from below.",
+      "de": "Im Treppenhaus, im Atrium oder in einem zweigeschossigen Wohnraum. Wer die Treppe hinabgeht, sieht die Rochen zuerst von oben, dann im Profil und schließlich von unten.",
+      "it": "Nel vano di una scala, in un atrio o in un soggiorno a doppia altezza. Scendendo le scale si vedono le razze prima dall’alto, poi di profilo e infine dal basso.",
+      "fr": "Dans une cage d’escalier, un atrium ou un séjour en double hauteur. En descendant l’escalier, on voit les raies d’abord de dessus, puis de profil et enfin de dessous.",
+      "es": "En el hueco de una escalera, en un atrio o en un salón de doble altura. Al bajar la escalera se ven las rayas primero desde arriba, luego de perfil y por último desde abajo.",
+      "vi": "Trong khoảng thông tầng của cầu thang, sảnh giữa hoặc phòng khách. Khi đi xuống cầu thang, ta lần lượt thấy đàn cá đuối từ trên cao, từ bên cạnh rồi từ phía dưới.",
+      "ar": "في فراغ الدرج أو في فناء داخلي أو غرفة جلوس بارتفاع طابقين. وأنت تنزل الدرج ترى أسماك الراي أولاً من أعلى، ثم من الجانب، وأخيراً من أسفل."
+    },
+    "style": {
+      "ru": "Морская бионика. Одна и та же плавная линия передаёт и очертание крыла, и движение воды.",
+      "en": "Design inspired by marine life. A single flowing line traces both the outline of a wing and the movement of water.",
+      "de": "Bionik nach dem Vorbild der Meereswelt. Dieselbe fließende Linie zeichnet den Umriss eines Flügels und die Bewegung des Wassers nach.",
+      "it": "Bionica marina. La stessa linea sinuosa disegna il profilo dell’ala e il movimento dell’acqua.",
+      "fr": "Bionique marine. Une même courbe souple dessine le contour de l’aile et le mouvement de l’eau.",
+      "es": "Biónica marina. Una misma curva suave dibuja el contorno del ala y el movimiento del agua.",
+      "vi": "Thiết kế phỏng sinh học lấy cảm hứng từ biển. Cùng một đường cong mềm mại gợi cả dáng cánh cá đuối lẫn chuyển động của nước.",
+      "ar": "تصميم يحاكي الأحياء البحرية. خط واحد انسيابي يرسم محيط الجناح وحركة الماء معاً."
+    },
+    "made_to_order": {
+      "ru": "Число фигур, высоту каждого подвеса и расположение диодов выбираем под проект.",
+      "en": "We select the number of figures, the height of each pendant and the positions of the LEDs for each project.",
+      "de": "Die Zahl der Figuren, die Höhe jedes Pendels und die Positionen der LEDs stimmen wir auf das Projekt ab.",
+      "it": "Il numero delle figure, l’altezza di ciascuna sospensione e la posizione dei LED si definiscono in base al progetto.",
+      "fr": "Le nombre de figures, la hauteur de chaque suspension et la position des LED sont choisis pour chaque projet.",
+      "es": "El número de figuras, la altura de cada colgante y la posición de los LED se eligen para cada proyecto.",
+      "vi": "Số lượng hình cá, cao độ của từng chi tiết treo và vị trí các đèn LED được lựa chọn theo dự án.",
+      "ar": "نختار عدد المجسّمات وارتفاع كل منها ومواضع المصابيح وفق المشروع."
+    },
+    "snippet": {
+      "ru": "Композиция о скатах. У плывущего ската волна проходит по всему краю плавника. Здесь у каждого она остановилась в свой момент.",
+      "en": "As a ray swims, a ripple travels the length of its fin. Each ray in the composition catches that ripple at a different moment.",
+      "de": "Schwimmt ein Rochen, läuft eine Welle den ganzen Flossensaum entlang. Bei jedem Rochen der Komposition ist diese Bewegung in einem anderen Augenblick festgehalten.",
+      "it": "Quando una razza nuota, un’onda percorre tutto il margine della pinna. Qui l’onda si è fermata in un istante diverso per ogni razza.",
+      "fr": "Quand une raie nage, une ondulation parcourt tout le bord de sa nageoire. Ici, chaque raie est saisie à un instant différent de ce mouvement.",
+      "es": "Cuando una raya nada, una onda recorre todo el borde de su aleta. Aquí la onda se ha detenido en un instante distinto en cada raya.",
+      "vi": "Tác phẩm kể về đàn cá đuối. Khi cá đuối bơi, một gợn sóng chạy dọc theo mép vây. Ở đây, gợn sóng ấy dừng lại ở một thời điểm khác nhau trên mỗi con.",
+      "ar": "تركيبة عن أسماك الراي. حين تسبح السمكة تسري موجة على امتداد حافة زعنفتها. وهنا توقّفت الموجة عند كل سمكة في لحظة مختلفة."
+    }
+  },
+  {
+    "code": "LC0630",
+    "slug": "lc0630",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0630",
+      "en": "https://vargov.ru/en/catalog/lc0630",
+      "de": "https://vargov.ru/de/catalog/lc0630",
+      "it": "https://vargov.ru/it/catalog/lc0630",
+      "fr": "https://vargov.ru/fr/catalog/lc0630",
+      "es": "https://vargov.ru/es/catalog/lc0630",
+      "vi": "https://vargov.ru/vi/catalog/lc0630",
+      "ar": "https://vargov.ru/ar/catalog/lc0630"
+    },
+    "image": "https://vargov.ru/img/catalog/536b3829da5fb2f3.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/536b3829da5fb2f3.jpg",
+      "https://vargov.ru/img/catalog/94bd0731e97c9fa5.jpg",
+      "https://vargov.ru/img/catalog/0d587e664fb30864.jpg",
+      "https://vargov.ru/img/catalog/afd469429b453c36.jpg",
+      "https://vargov.ru/img/catalog/2521c8f155bfbc42.jpg",
+      "https://vargov.ru/img/catalog/3de9b743516e57db.jpg",
+      "https://vargov.ru/img/catalog/293b8eda2051c213.jpg",
+      "https://vargov.ru/img/catalog/51c67476d322e1ce.jpg",
+      "https://vargov.ru/img/catalog/df388ad3dd656fc6.jpg",
+      "https://vargov.ru/img/catalog/4b08505c14c81698.jpg",
+      "https://vargov.ru/img/catalog/d76daa2e5ddb346d.jpg",
+      "https://vargov.ru/img/catalog/7b163d35ab694b6b.jpg",
+      "https://vargov.ru/img/catalog/c069aecaec059fd0.jpg",
+      "https://vargov.ru/img/catalog/5a0c001185c9f383.jpg",
+      "https://vargov.ru/img/catalog/3c7ed6fb670f935b.jpg",
+      "https://vargov.ru/img/catalog/92e00f0fd5ea7d60.jpg"
+    ],
+    "gallery_total": 16,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Композиция о дельфинах на гребне волны. На мгновение над водой показывается выгнутая спина с плавником. Поодаль уже поднимается следующая.\n\nУ каждой фигурки светлое брюшко и зеркальная спина, золотистая или серебристая. Между крупными силуэтами мелькают маленькие светящиеся овалы, словно за стаей увязался косяк рыб.\n\nДнём на спинах отражается комната. Стоит пройти под композицией, и блик скользит от носа к плавнику. Вечером светятся маленькие рыбки, а на спинах дельфинов появляются их отражения.",
+      "en": "Dolphins ride the crest of a wave. An arched back and a fin break the surface for an instant. A little way off, the next dolphin is already rising.\n\nEach figure has a pale belly and a mirror-bright back in tones of gold or silver. Small luminous ovals dart between the larger silhouettes, as if a shoal of fish had tagged along with the pod.\n\nBy day the dolphins’ backs reflect the room. Walk underneath and a glint travels from snout to fin. In the evening the little fish light up, reflected in the backs of the dolphins.",
+      "de": "Delfine auf einem Wellenkamm. Für einen Augenblick durchbricht ein gewölbter Rücken mit einer Finne die Wasseroberfläche. Ein Stück weiter taucht schon der nächste auf.\n\nJede Figur hat einen hellen Bauch und einen spiegelnden Rücken in einem Gold- oder Silberton. Zwischen den großen Silhouetten huschen kleine leuchtende Ovale hindurch, als hätte sich ein Fischschwarm den Delfinen angeschlossen.\n\nTagsüber spiegelt sich der Raum auf den Rücken der Delfine. Geht man unter ihnen hindurch, gleitet ein Lichtreflex von der Schnauze bis zur Finne. Abends leuchten die kleinen Fische auf und spiegeln sich auf den Delfinrücken.",
+      "it": "Delfini sulla cresta dell’onda. Per un istante affiora un dorso arcuato con la sua pinna. Poco più in là ne sta già emergendo un altro.\n\nOgni delfino ha il ventre chiaro e il dorso a specchio, dorato o argentato. Fra le sagome più grandi guizzano piccoli ovali luminosi, come un banco di pesci al seguito dei delfini.\n\nDi giorno sui dorsi si riflette la stanza. Basta passare sotto la composizione perché un riflesso scivoli dal muso alla pinna. Di sera i pesciolini si accendono e la loro immagine compare sul dorso dei delfini.",
+      "fr": "Des dauphins sur la crête d’une vague. Un instant, un dos arqué surmonté d’un aileron émerge de l’eau. Un peu plus loin, un autre se soulève déjà.\n\nChaque dauphin a le ventre clair et le dos doré ou argenté, poli comme un miroir. De petits ovales lumineux filent entre les grandes silhouettes, comme un banc de poissons dans le sillage des dauphins.\n\nLe jour, la pièce se reflète sur les dos. Il suffit de passer sous la composition pour voir un éclat glisser du museau à l’aileron. Le soir, les petits poissons s’allument et se reflètent à leur tour sur le dos des dauphins.",
+      "es": "Delfines en la cresta de una ola. Por un instante asoma sobre el agua un lomo arqueado con su aleta. Un poco más allá ya empieza a surgir otro.\n\nCada delfín tiene el vientre claro y el lomo dorado o plateado, pulido como un espejo. Entre las siluetas grandes se deslizan pequeños óvalos luminosos, como un banco de peces que sigue la estela de los delfines.\n\nDe día, la habitación se refleja en los lomos. Basta con pasar bajo la composición para que un destello se deslice del hocico a la aleta. De noche, los pececillos se iluminan y su reflejo aparece en el lomo de los delfines.",
+      "vi": "Tác phẩm kể về đàn cá heo trên ngọn sóng. Một tấm lưng cong với chiếc vây nhô lên khỏi mặt nước trong thoáng chốc. Cách đó một quãng, một tấm lưng khác đã bắt đầu nhô lên.\n\nMỗi chú cá heo có phần bụng sáng màu và tấm lưng ánh vàng hoặc ánh bạc bóng như gương. Giữa những dáng cá lớn, các đốm sáng nhỏ hình bầu dục thoắt ẩn thoắt hiện, như một đàn cá con bơi theo.\n\nBan ngày, cả căn phòng in bóng trên lưng cá heo. Khi ta đi bên dưới, một vệt sáng lướt từ mõm đến vây lưng. Buổi tối, những chú cá nhỏ sáng lên, bóng chúng hiện trên lưng cá heo.",
+      "ar": "تركيبة عن الدلافين على قمة الموجة. للحظة يبرز فوق الماء ظهر مقوّس تعلوه زعنفة. وعلى مسافة قصيرة يبدأ ظهر آخر بالظهور.\n\nلكل دلفين بطن فاتح وظهر ذهبي أو فضي اللون يلمع كالمرآة. وبين الأجسام الكبيرة تومض أشكال بيضوية صغيرة، كأن سرباً من الأسماك لحق بالدلافين.\n\nنهاراً تنعكس الغرفة على ظهور الدلافين. وما إن تمرّ تحت التركيبة حتى ينزلق بريق من طرف الخطم إلى الزعنفة. ومساءً تضيء الأسماك الصغيرة وتظهر انعكاساتها على ظهور الدلافين."
+    },
+    "where_it_works": {
+      "ru": "В гостиной, над столом или в просторном холле. Особенно хорошо, когда стаю видно и сбоку, и прямо снизу.",
+      "en": "In a living room, above a table or in a spacious entrance hall. A position with views of the pod both in profile and from directly below brings out the movement.",
+      "de": "Im Wohnzimmer, über einem Tisch oder in einer großzügigen Eingangshalle. Besonders gut lässt sich die Bewegung der Gruppe von der Seite und direkt von unten verfolgen.",
+      "it": "In soggiorno, sopra un tavolo o in un ampio ingresso, soprattutto dove si può osservare il gruppo sia di profilo sia dal basso, passandoci sotto.",
+      "fr": "Dans un séjour, au-dessus d’une table ou dans un vaste hall, de préférence là où l’on peut voir le groupe de profil puis passer juste en dessous.",
+      "es": "En un salón, sobre una mesa o en un vestíbulo amplio. El grupo se aprecia especialmente bien donde se puede ver de perfil y también desde justo debajo.",
+      "vi": "Trong phòng khách, phía trên bàn hoặc giữa một tiền sảnh rộng. Đẹp nhất là nơi có thể ngắm đàn cá cả từ bên cạnh lẫn từ ngay bên dưới.",
+      "ar": "في غرفة الجلوس، أو فوق طاولة، أو في بهو فسيح. ويُفضّل أن يتاح للناظر أن يرى السرب من الجانب ومن أسفله مباشرة."
+    },
+    "style": {
+      "ru": "Анималистика в нескольких линиях. Изгиба спины и одного плавника хватает, чтобы узнать дельфина.",
+      "en": "Animal forms drawn in a few lines. The curve of a back and a single fin are enough to suggest a dolphin.",
+      "de": "Tiergestalten in wenigen Linien. Die Wölbung des Rückens und eine einzige Finne genügen, um einen Delfin zu erkennen.",
+      "it": "Scultura animalista in pochi tratti. Bastano la curva del dorso e una pinna per riconoscere il delfino.",
+      "fr": "L’art animalier en quelques lignes. La courbe d’un dos et un aileron suffisent pour reconnaître le dauphin.",
+      "es": "Arte animalista en unos pocos trazos. Bastan la curva del lomo y una aleta para reconocer al delfín.",
+      "vi": "Vài nét phác hình muông thú. Chỉ một đường lưng cong và một chiếc vây đã đủ để nhận ra cá heo.",
+      "ar": "رسم الحيوان بخطوط قليلة. يكفي تقوّس الظهر وزعنفة واحدة لتمييز الدلفين."
+    },
+    "made_to_order": {
+      "ru": "Масштаб стаи, расположение фигур и отделку подбираем индивидуально.",
+      "en": "We tailor the scale of the pod, the arrangement of the figures and the finish to the project.",
+      "de": "Die Größe der Gruppe, die Anordnung der Figuren und die Oberflächen wählen wir für jedes Projekt individuell.",
+      "it": "Le proporzioni del gruppo, la disposizione delle figure e la finitura si scelgono per ogni progetto.",
+      "fr": "L’échelle du groupe, la disposition des figures et la finition sont adaptées à chaque projet.",
+      "es": "La escala del grupo, la disposición de las figuras y el acabado se adaptan a cada proyecto.",
+      "vi": "Quy mô đàn cá, cách sắp đặt từng hình và lớp hoàn thiện được lựa chọn riêng cho mỗi dự án.",
+      "ar": "نختار حجم السرب وتوزيع مجسّماته وتشطيبها لكل مشروع على حدة."
+    },
+    "snippet": {
+      "ru": "Композиция о дельфинах на гребне волны. На мгновение над водой показывается выгнутая спина с плавником. Поодаль уже поднимается следующая.",
+      "en": "Dolphins ride the crest of a wave. An arched back and a fin break the surface for an instant. A little way off, the next dolphin is already rising.",
+      "de": "Delfine auf einem Wellenkamm. Für einen Augenblick durchbricht ein gewölbter Rücken mit einer Finne die Wasseroberfläche.",
+      "it": "Delfini sulla cresta dell’onda. Per un istante affiora un dorso arcuato con la sua pinna. Poco più in là ne sta già emergendo un altro.",
+      "fr": "Des dauphins sur la crête d’une vague. Un instant, un dos arqué surmonté d’un aileron émerge de l’eau. Un peu plus loin, un autre se soulève déjà.",
+      "es": "Delfines en la cresta de una ola. Por un instante asoma sobre el agua un lomo arqueado con su aleta. Un poco más allá ya empieza a surgir otro.",
+      "vi": "Tác phẩm kể về đàn cá heo trên ngọn sóng. Một tấm lưng cong với chiếc vây nhô lên khỏi mặt nước trong thoáng chốc.",
+      "ar": "تركيبة عن الدلافين على قمة الموجة. للحظة يبرز فوق الماء ظهر مقوّس تعلوه زعنفة. وعلى مسافة قصيرة يبدأ ظهر آخر بالظهور."
+    }
+  },
+  {
+    "code": "LC0629",
+    "slug": "lc0629",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0629",
+      "en": "https://vargov.ru/en/catalog/lc0629",
+      "de": "https://vargov.ru/de/catalog/lc0629",
+      "it": "https://vargov.ru/it/catalog/lc0629",
+      "fr": "https://vargov.ru/fr/catalog/lc0629",
+      "es": "https://vargov.ru/es/catalog/lc0629",
+      "vi": "https://vargov.ru/vi/catalog/lc0629",
+      "ar": "https://vargov.ru/ar/catalog/lc0629"
+    },
+    "image": "https://vargov.ru/img/catalog/df64b8099e34a686.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/df64b8099e34a686.jpg",
+      "https://vargov.ru/img/catalog/df854aa3efb75518.jpg",
+      "https://vargov.ru/img/catalog/a1dc786b0885b03c.jpg",
+      "https://vargov.ru/img/catalog/590a10010071d8a1.jpg",
+      "https://vargov.ru/img/catalog/70c8e80807364100.jpg",
+      "https://vargov.ru/img/catalog/9926481a51436afa.jpg",
+      "https://vargov.ru/img/catalog/860b534059d24340.jpg",
+      "https://vargov.ru/img/catalog/58f26bdd07adf24f.jpg",
+      "https://vargov.ru/img/catalog/cce7edadd4c527c3.jpg"
+    ],
+    "gallery_total": 9,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Композиция о воде на краю водопада. У самой кромки она ещё лежит ровной плоскостью. Чуть ниже уже видны отдельные струи, складки и застывшие в них пузырьки воздуха.\n\nУ каждого подвеса тонкая золотистая кромка. Из-под неё спускается прозрачная рельефная пластина. Внизу одна складка обрывается раньше, другая вытягивается в каплю.\n\nДнём сквозь складки видны соседние пластины. Их очертания дрожат, как за струёй воды. Вечером свет тянется по рельефу и собирается на самых кончиках капель.",
+      "en": "At the lip of a waterfall, the water still forms a smooth sheet. A little further down, individual streams and folds emerge, with bubbles of air caught in them.\n\nA transparent panel falls in deep folds from the fine gold-toned rim of each pendant. Along the lower edge one fold breaks off short, another draws out into a drop.\n\nBy day the neighbouring panels are visible through the folds. Their outlines waver as if seen through running water. In the evening light follows the ridges and gathers at the very tips of the drops.",
+      "de": "An der Kante eines Wasserfalls bildet das Wasser noch eine glatte Fläche. Ein Stück tiefer zeichnen sich schon einzelne Strahlen und Falten ab, in denen Luftbläschen eingeschlossen sind.\n\nUnter dem schmalen goldfarbenen Rand jedes Pendels fällt eine transparente Platte in tiefen Falten herab. Am unteren Rand endet eine Falte früher, eine andere zieht sich zu einem Tropfen aus.\n\nTagsüber sind durch die Falten hindurch die benachbarten Platten zu sehen. Ihre Umrisse flimmern wie hinter fließendem Wasser. Abends folgt das Licht dem Relief und sammelt sich an den äußersten Spitzen der Tropfen.",
+      "it": "Sul ciglio di una cascata l’acqua è ancora una distesa liscia. Poco più in basso si distinguono già i singoli rivoli, le pieghe e le bollicine d’aria che vi sono rimaste intrappolate.\n\nDal sottile bordo dorato di ogni elemento sospeso scende una lastra trasparente lavorata a rilievo. In basso una piega si interrompe prima delle altre, un’altra si allunga fino a formare una goccia.\n\nDi giorno attraverso le pieghe si intravedono le lastre vicine. I loro contorni tremano come dietro un velo d’acqua. Di sera la luce segue il rilievo e si raccoglie sulla punta delle gocce.",
+      "fr": "Au seuil d’une cascade, l’eau forme encore une nappe lisse. Un peu plus bas, on distingue déjà des filets d’eau, des plis et les bulles d’air qui y restent prises.\n\nUn fin liseré doré borde le haut de chaque élément suspendu. Une plaque transparente travaillée en relief se déploie sous ce trait. En bas, un pli s’interrompt, un autre s’étire en une goutte.\n\nLe jour, on aperçoit les plaques voisines à travers les plis. Leurs contours tremblent comme derrière un rideau d’eau. Le soir, la lumière suit le relief et se concentre à la pointe des gouttes.",
+      "es": "Al borde de una cascada, el agua aún forma una lámina lisa. Un poco más abajo ya se distinguen los hilos de agua, los pliegues y las burbujas de aire atrapadas en ellos.\n\nDel fino borde dorado de cada colgante cae una placa transparente con relieve. En la parte inferior, un pliegue se interrumpe antes que los demás y otro se alarga hasta formar una gota.\n\nDe día, a través de los pliegues se ven las placas vecinas. Sus contornos tiemblan como detrás de una cortina de agua. De noche, la luz recorre el relieve y se concentra en la punta de cada gota.",
+      "vi": "Tác phẩm gợi khoảnh khắc nước chạm mép thác. Ngay sát mép, mặt nước vẫn còn phẳng. Chỉ thấp hơn một chút đã thấy từng dòng nước tách ra, từng nếp gấp và những bọt khí đọng lại trong nếp.\n\nMỗi chi tiết treo có một đường viền mảnh ánh vàng. Từ dưới đường viền ấy buông xuống một tấm trong suốt với những nếp nổi. Ở mép dưới, có nếp dừng lại sớm, có nếp kéo dài thành giọt.\n\nBan ngày, qua các nếp gấp có thể nhìn thấy những tấm bên cạnh. Đường nét của chúng rung rinh như nhìn qua một dòng nước đổ. Buổi tối, ánh sáng men theo từng nếp nổi rồi tụ lại ở đầu mỗi giọt.",
+      "ar": "تركيبة عن الماء عند حافة الشلّال. عند الحافة نفسها لا يزال سطح الماء مستوياً. وأسفل منها بقليل تتمايز خيوط الماء وتظهر الطيّات وفقاعات الهواء العالقة فيها.\n\nلكل عنصر معلّق حافة رفيعة ذهبية اللون، تنسدل من تحتها صفيحة شفافة ذات طيّات بارزة. وعند الطرف السفلي تنتهي طيّة قبل جارتها، فيما تستطيل أخرى حتى تصير قطرة.\n\nنهاراً تظهر الصفائح المجاورة من خلال الطيّات، وترتعش حدودها كما لو كانت خلف ستار من الماء المنهمر. ومساءً يمتدّ الضوء على طول النتوءات ويتجمّع عند أطراف القطرات."
+    },
+    "where_it_works": {
+      "ru": "Над лестницей, в двусветной гостиной или в лобби отеля. С верхнего яруса хорошо видны золотистые кромки, снизу — прозрачные складки.",
+      "en": "Above a staircase, in a double-height living room or in a hotel lobby. The upper level gives a clear view of the gold-toned rims. From below, the transparent folds come into view.",
+      "de": "Über einer Treppe, in einem zweigeschossigen Wohnraum oder in einer Hotellobby. Von der Galerie aus sieht man die goldfarbenen Kanten, von unten die transparenten Falten.",
+      "it": "Sopra una scala, in un soggiorno a doppia altezza o nella hall di un albergo. Dal piano superiore si vedono bene i bordi dorati, dal basso le pieghe trasparenti.",
+      "fr": "Au-dessus d’un escalier, dans un séjour en double hauteur ou un hall d’hôtel. De l’étage, on distingue les liserés dorés. D’en bas, on voit les plis transparents.",
+      "es": "Sobre una escalera, en un salón de doble altura o en el vestíbulo de un hotel. Desde la planta superior se aprecian los bordes dorados y desde abajo, los pliegues transparentes.",
+      "vi": "Phía trên cầu thang, trong phòng khách thông tầng hoặc sảnh khách sạn. Từ tầng trên nhìn rõ những đường viền ánh vàng, từ dưới nhìn lên lại thấy những nếp gấp trong suốt.",
+      "ar": "فوق الدرج، أو في غرفة جلوس بارتفاع طابقين، أو في بهو فندق. من الطابق العلوي تظهر الحواف الذهبية بوضوح، ومن أسفل تبرز الطيّات الشفافة."
+    },
+    "style": {
+      "ru": "Природный мотив в геометрическом обрамлении. Строгая линия сверху придаёт движению воды отчётливое начало.",
+      "en": "A natural motif in a geometric frame. The crisp line at the top marks the precise point where the water begins to fall.",
+      "de": "Ein Naturmotiv in einem geometrischen Rahmen. Die klare Linie am oberen Rand zeigt genau, wo das Wasser zu fallen beginnt.",
+      "it": "Un motivo naturale in una cornice geometrica. La linea netta del bordo superiore segna il punto in cui l’acqua comincia a cadere.",
+      "fr": "Un motif naturel dans un cadre géométrique. La ligne nette du bord supérieur marque l’instant où l’eau prend son élan.",
+      "es": "Un motivo natural en un marco geométrico. La línea precisa del borde superior marca el punto donde el agua empieza a caer.",
+      "vi": "Một hình ảnh thiên nhiên trong khuôn hình học. Đường thẳng dứt khoát phía trên cho thấy chính xác nơi dòng nước bắt đầu đổ xuống.",
+      "ar": "مشهد من الطبيعة في إطار هندسي. يرسم الخط المستقيم في الأعلى بداية واضحة لحركة الماء."
+    },
+    "made_to_order": {
+      "ru": "Число элементов, расстояния между ними и высоту подвесов определяем для каждого интерьера.",
+      "en": "The number of elements, their spacing and the height of each pendant are chosen to suit the room.",
+      "de": "Die Zahl der Elemente, ihre Abstände und die Abhängehöhen stimmen wir auf den jeweiligen Raum ab.",
+      "it": "Il numero degli elementi, la distanza fra loro e le altezze di sospensione si definiscono per ogni ambiente.",
+      "fr": "Le nombre d’éléments, leur espacement et les hauteurs de suspension sont définis pour chaque intérieur.",
+      "es": "El número de elementos, la separación entre ellos y las alturas de suspensión se definen para cada espacio.",
+      "vi": "Số lượng chi tiết, khoảng cách giữa chúng và cao độ treo được xác định riêng cho từng không gian.",
+      "ar": "نحدّد عدد العناصر والمسافات بينها ومناسيب تعليقها بما يلائم كل فراغ داخلي."
+    },
+    "snippet": {
+      "ru": "Композиция о воде на краю водопада. У самой кромки она ещё лежит ровной плоскостью. Чуть ниже уже видны отдельные струи, складки и застывшие в них пузырьки воздуха.",
+      "en": "At the lip of a waterfall, the water still forms a smooth sheet. A little further down, individual streams and folds emerge, with bubbles of air caught in them.",
+      "de": "An der Kante eines Wasserfalls bildet das Wasser noch eine glatte Fläche. Ein Stück tiefer zeichnen sich schon einzelne Strahlen und Falten ab, in denen…",
+      "it": "Sul ciglio di una cascata l’acqua è ancora una distesa liscia. Poco più in basso si distinguono già i singoli rivoli, le pieghe e le bollicine d’aria che vi sono…",
+      "fr": "Au seuil d’une cascade, l’eau forme encore une nappe lisse. Un peu plus bas, on distingue déjà des filets d’eau, des plis et les bulles d’air qui y restent prises.",
+      "es": "Al borde de una cascada, el agua aún forma una lámina lisa. Un poco más abajo ya se distinguen los hilos de agua, los pliegues y las burbujas de aire atrapadas en…",
+      "vi": "Tác phẩm gợi khoảnh khắc nước chạm mép thác. Ngay sát mép, mặt nước vẫn còn phẳng. Chỉ thấp hơn một chút đã thấy từng dòng nước tách ra, từng nếp gấp và những bọt…",
+      "ar": "تركيبة عن الماء عند حافة الشلّال. عند الحافة نفسها لا يزال سطح الماء مستوياً. وأسفل منها بقليل تتمايز خيوط الماء وتظهر الطيّات وفقاعات الهواء العالقة فيها."
+    }
+  },
+  {
+    "code": "LC0572",
+    "slug": "lc0572",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция и бра",
+      "en": "Lighting composition and wall sconce",
+      "de": "Lichtkomposition und Wandleuchte",
+      "it": "Composizione luminosa e applique",
+      "fr": "Composition lumineuse et applique murale",
+      "es": "Composición luminosa y aplique",
+      "vi": "Tác phẩm ánh sáng và đèn tường",
+      "ar": "تركيبة ضوئية ومصباح جداري"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0572",
+      "en": "https://vargov.ru/en/catalog/lc0572",
+      "de": "https://vargov.ru/de/catalog/lc0572",
+      "it": "https://vargov.ru/it/catalog/lc0572",
+      "fr": "https://vargov.ru/fr/catalog/lc0572",
+      "es": "https://vargov.ru/es/catalog/lc0572",
+      "vi": "https://vargov.ru/vi/catalog/lc0572",
+      "ar": "https://vargov.ru/ar/catalog/lc0572"
+    },
+    "image": "https://vargov.ru/img/catalog/e82cf6bc6759470e.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/e82cf6bc6759470e.jpg",
+      "https://vargov.ru/img/catalog/85512617f23d864e.jpg",
+      "https://vargov.ru/img/catalog/896c8624adaa7dd3.jpg",
+      "https://vargov.ru/img/catalog/a465b2ea3ef40ae5.jpg",
+      "https://vargov.ru/img/catalog/8bfbba81bd3b1cee.jpg",
+      "https://vargov.ru/img/catalog/19a173d4806be322.jpg",
+      "https://vargov.ru/img/catalog/cadb8bd990a77172.jpg",
+      "https://vargov.ru/img/catalog/5fb43b534a7e38d0.jpg",
+      "https://vargov.ru/img/catalog/2906ac468e7a6873.jpg",
+      "https://vargov.ru/img/catalog/1781f7eb4d90b04b.jpg",
+      "https://vargov.ru/img/catalog/02a89e7ad4ac205d.jpg",
+      "https://vargov.ru/img/catalog/9c00da681883eec0.jpg"
+    ],
+    "gallery_total": 12,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Композиция о коралловой ветви. У неё есть свой способ расти. Едва наметится новое ответвление, как рядом с ним уже проклёвывается следующее.\n\nКороткие отростки смотрят во все стороны. У одних на конце крохотное отверстие, у других — широкий раструб. В подвесном исполнении ветвь тянется над столом, в настенном растёт вверх.\n\nДнём по гладкой поверхности можно проследить каждую развилку. Вечером в глубине раструбов загорается свет. На белой ветви он смягчает края, на чёрной каждый огонёк виден по отдельности.",
+      "en": "A branch of coral has a way of growing all its own. No sooner does one offshoot begin to form than another buds beside it.\n\nShort offshoots point in every direction. Some end in a tiny opening, others flare into a wide bell. Suspended above a table, the branch stretches out lengthways. On the wall it grows upwards.\n\nIn daylight the eye can follow every fork along the smooth surface. In the evening light wells up from deep inside the openings. It softens the edges of the white branch. On the black branch each point of light stands out.",
+      "de": "Ein Korallenast wächst auf seine eigene Weise. Kaum zeichnet sich eine Verzweigung ab, da sprießt daneben schon der nächste Trieb.\n\nKurze Ausläufer weisen in alle Richtungen. Manche enden in einer winzigen Öffnung, andere weiten sich zu einem Trichter. Als Pendelleuchte zieht sich der Ast über den Tisch, als Wandleuchte wächst er in die Höhe.\n\nBei Tag lässt sich auf der glatten Oberfläche jede Verzweigung nachzeichnen. Abends leuchtet es tief in den Öffnungen. Am weißen Ast lässt das Licht die Ränder weicher erscheinen, am schwarzen hebt sich jeder Lichtpunkt einzeln ab.",
+      "it": "Un ramo di corallo ha un modo tutto suo di crescere. Appena si delinea una ramificazione, accanto ne spunta già un’altra.\n\nBrevi diramazioni si protendono in tutte le direzioni. Alcune terminano con un foro minuscolo, altre si allargano a campana. Nella versione a sospensione il ramo si distende sopra il tavolo, in quella a parete cresce verso l’alto.\n\nDi giorno si può seguire ogni biforcazione lungo la superficie liscia. Di sera la luce si accende in fondo alle aperture. Sul ramo bianco addolcisce i contorni, su quello nero si distingue ogni singolo punto di luce.",
+      "fr": "Une branche de corail a sa manière bien à elle de pousser. À peine une ramification se dessine-t-elle qu’une autre pointe déjà à côté.\n\nDe courts rameaux partent dans toutes les directions. Les uns se terminent par un minuscule orifice, les autres s’évasent largement. En suspension, la branche s’étire au-dessus de la table. En applique, elle pousse vers le haut.\n\nLe jour, le regard suit chaque bifurcation sur la surface lisse. Le soir, la lumière s’allume au creux des rameaux. Sur la branche blanche, elle adoucit les contours. Sur la noire, chaque lueur se détache.",
+      "es": "Una rama de coral tiene su propia manera de crecer. Apenas se insinúa una ramificación, ya asoma otra a su lado.\n\nLos brazos cortos apuntan en todas direcciones. Unos terminan en un orificio diminuto, otros se abren en forma de campana. En la versión suspendida, la rama se extiende sobre la mesa. En la de pared, crece hacia arriba.\n\nDe día, la mirada sigue cada bifurcación por la superficie lisa. De noche, la luz se enciende en el fondo de las aberturas. En la rama blanca suaviza los bordes. En la negra se distingue cada punto de luz.",
+      "vi": "Tác phẩm kể về một cành san hô và cách nó lớn lên. Một nhánh vừa nhú thì ngay bên cạnh, một nhánh khác đã chớm hình thành.\n\nNhững nhánh ngắn vươn ra mọi phía. Có nhánh chỉ hé một lỗ nhỏ xíu ở đầu, có nhánh lại loe rộng như miệng kèn. Khi treo từ trần, cành san hô vươn dài phía trên mặt bàn. Khi gắn lên tường, cành mọc hướng lên cao.\n\nBan ngày, mắt có thể lần theo từng chỗ phân nhánh trên bề mặt nhẵn bóng. Buổi tối, ánh sáng hắt ra từ sâu trong những miệng loe. Trên cành trắng, ánh sáng làm dịu đường viền. Trên cành đen, từng đốm sáng hiện lên riêng rẽ.",
+      "ar": "تركيبة عن غصن من المرجان له طريقته الخاصة في النمو. ما إن يلوح طرف فرع جديد حتى يطلّ بجانبه فرع آخر.\n\nتمتدّ فروع قصيرة في كل اتجاه. ينتهي بعضها بفتحة دقيقة، ويتّسع طرف بعضها الآخر كبوق. في النسخة المعلّقة يمتدّ الغصن فوق الطاولة، وعلى الجدار ينمو إلى أعلى.\n\nنهاراً يمكن تتبّع كل تفرّع على السطح الأملس. ومساءً يضيء عمق الفتحات المتّسعة. على الغصن الأبيض يلطّف الضوء حدّة الحواف، وعلى الأسود تبدو كل نقطة ضوء على حدة."
+    },
+    "where_it_works": {
+      "ru": "Подвесная ветвь уместна над обеденным столом или барной стойкой. Настенные ветви могут обрамлять зеркало или отмечать поворот лестницы.",
+      "en": "The pendant lends itself to a position above a dining table or bar. A pair of wall lights can frame a mirror or mark a turn in the stairs.",
+      "de": "Über einem Esstisch oder einer Bar kommt der schwebende Ast gut zur Geltung. An der Wand können die Äste einen Spiegel rahmen oder die Biegung einer Treppe markieren.",
+      "it": "Il ramo sospeso trova posto sopra il tavolo da pranzo o il bancone di un bar. A parete, i rami possono incorniciare uno specchio o segnare la svolta di una scala.",
+      "fr": "La branche suspendue trouve sa place au-dessus d’une table de salle à manger ou d’un comptoir de bar. En applique, les branches peuvent encadrer un miroir ou marquer le tournant d’un escalier.",
+      "es": "La rama suspendida encuentra su lugar sobre la mesa del comedor o la barra de un bar. En la pared, las ramas pueden enmarcar un espejo o señalar el giro de una escalera.",
+      "vi": "Cành treo thích hợp với khoảng không trên bàn ăn hoặc quầy bar. Những cành gắn tường có thể viền hai bên gương hoặc đánh dấu chỗ ngoặt của cầu thang.",
+      "ar": "يلائم الغصن المعلّق طاولة الطعام أو منضدة البار. وعلى الجدار يمكن أن تحيط الأغصان بمرآة أو تحدّد موضع انعطاف الدرج."
+    },
+    "style": {
+      "ru": "Биоморфная пластика. Ветвь узнаётся по тому, как от неё отходят всё новые побеги.",
+      "en": "Biomorphic sculpture. What gives the branch its character is the way new shoots keep springing from it.",
+      "de": "Biomorphe Plastik. An den immer neuen Verzweigungen erkennt man den Ast.",
+      "it": "Scultura biomorfa. Il ramo si riconosce dal modo in cui i nuovi germogli si susseguono lungo il suo profilo.",
+      "fr": "Sculpture biomorphique. On reconnaît la branche à la façon dont les pousses se succèdent le long de son axe.",
+      "es": "Escultura biomórfica. La rama se reconoce por la forma en que brotan de ella nuevos brazos.",
+      "vi": "Điêu khắc lấy cảm hứng từ hình thái sinh vật. Có thể nhận ra cành san hô qua cách những nhánh mới liên tiếp mọc ra.",
+      "ar": "نحت يستلهم الأشكال العضوية. تُعرَف هيئة الغصن من الطريقة التي تتوالى بها فروعه الجديدة."
+    },
+    "made_to_order": {
+      "ru": "Длину ветви, отделку и способ крепления подбираем под проект.",
+      "en": "We tailor the length of the branch, the finish and the mounting to the project.",
+      "de": "Länge, Oberfläche und Befestigung des Astes stimmen wir auf das Projekt ab.",
+      "it": "La lunghezza del ramo, la finitura e il sistema di fissaggio si scelgono in base al progetto.",
+      "fr": "La longueur de la branche, la finition et le mode de fixation sont choisis pour chaque projet.",
+      "es": "La longitud de la rama, el acabado y el sistema de fijación se eligen para cada proyecto.",
+      "vi": "Chiều dài cành, lớp hoàn thiện và cách lắp đặt được lựa chọn theo từng dự án.",
+      "ar": "نختار طول الغصن وتشطيبه وطريقة تثبيته وفق كل مشروع."
+    },
+    "snippet": {
+      "ru": "Композиция о коралловой ветви. У неё есть свой способ расти. Едва наметится новое ответвление, как рядом с ним уже проклёвывается следующее.",
+      "en": "A branch of coral has a way of growing all its own. No sooner does one offshoot begin to form than another buds beside it. Short offshoots point in every direction.",
+      "de": "Ein Korallenast wächst auf seine eigene Weise. Kaum zeichnet sich eine Verzweigung ab, da sprießt daneben schon der nächste Trieb.",
+      "it": "Un ramo di corallo ha un modo tutto suo di crescere. Appena si delinea una ramificazione, accanto ne spunta già un’altra.",
+      "fr": "Une branche de corail a sa manière bien à elle de pousser. À peine une ramification se dessine-t-elle qu’une autre pointe déjà à côté.",
+      "es": "Una rama de coral tiene su propia manera de crecer. Apenas se insinúa una ramificación, ya asoma otra a su lado. Los brazos cortos apuntan en todas direcciones.",
+      "vi": "Tác phẩm kể về một cành san hô và cách nó lớn lên. Một nhánh vừa nhú thì ngay bên cạnh, một nhánh khác đã chớm hình thành. Những nhánh ngắn vươn ra mọi phía.",
+      "ar": "تركيبة عن غصن من المرجان له طريقته الخاصة في النمو. ما إن يلوح طرف فرع جديد حتى يطلّ بجانبه فرع آخر. تمتدّ فروع قصيرة في كل اتجاه."
+    }
+  },
+  {
+    "code": "LC0628",
+    "slug": "lc0628",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0628",
+      "en": "https://vargov.ru/en/catalog/lc0628",
+      "de": "https://vargov.ru/de/catalog/lc0628",
+      "it": "https://vargov.ru/it/catalog/lc0628",
+      "fr": "https://vargov.ru/fr/catalog/lc0628",
+      "es": "https://vargov.ru/es/catalog/lc0628",
+      "vi": "https://vargov.ru/vi/catalog/lc0628",
+      "ar": "https://vargov.ru/ar/catalog/lc0628"
+    },
+    "image": "https://vargov.ru/img/catalog/1447239750f038d7.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/1447239750f038d7.jpg",
+      "https://vargov.ru/img/catalog/7ef1dc44d46640da.jpg",
+      "https://vargov.ru/img/catalog/d25c736fb71c0a02.jpg",
+      "https://vargov.ru/img/catalog/ea674c6b7969fb61.jpg",
+      "https://vargov.ru/img/catalog/7a1cf8bdc8860713.jpg"
+    ],
+    "gallery_total": 5,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Стрекозу над водой порой выдаёт только блеск крыла. Длинные узкие элементы LC0628 пересекаются под разными углами. На миг в просвете видна целая пара крыльев, затем одно исчезает за другим.\n\nУ прозрачных и сиреневых поверхностей заметно утолщение ближе к середине и тонкий закруглённый конец. При взгляде вдоль кромки широкое крыло становится почти невидимым.\n\nДнём сиреневый оттенок гуще там, где поверхности перекрываются. Вечером фирменные диоды G4 Vargov®Design, каждый на своём подвесе среди крыльев, отмечают их края короткими бликами.",
+      "en": "A dragonfly above water sometimes gives itself away only by the flash of a wing. The slender LC0628 elements cross at different angles. A pair of wings comes into view for an instant before one slips behind the other.\n\nThe clear and lilac surfaces thicken a little towards the middle and taper to fine rounded tips. Seen along its edge, a broad wing almost disappears.\n\nBy day the lilac deepens where the surfaces overlap. In the evening Vargov®Design G4 LEDs, each on its own suspension among the wings, catch their edges in brief glints.",
+      "de": "Eine Libelle über dem Wasser verrät sich manchmal nur durch das Aufblitzen eines Flügels. Die langen, schmalen Elemente von LC0628 kreuzen sich in verschiedenen Winkeln. Für einen Augenblick erscheint ein Flügelpaar, dann gleitet ein Flügel hinter den anderen.\n\nDie klaren und fliederfarbenen Flächen sind zur Mitte hin etwas kräftiger und laufen in fein gerundete Spitzen aus. Entlang der Kante betrachtet, verschwindet der breite Flügel fast.\n\nTagsüber vertieft sich das Flieder dort, wo sich Flächen überlagern. Abends setzen die G4-LEDs von Vargov®Design kurze Reflexe auf die Kanten. Jede LED hängt einzeln zwischen den Flügeln.",
+      "it": "Sopra l’acqua a volte una libellula si rivela solo per il lampo di un’ala. Gli elementi lunghi e sottili di LC0628 si incrociano con angoli diversi. Per un attimo appare una coppia d’ali, poi una passa dietro l’altra.\n\nLe superfici trasparenti e lilla si ispessiscono un poco al centro e terminano in punte sottili e arrotondate. Vista lungo il bordo, un’ala larga quasi scompare.\n\nDi giorno il lilla diventa più intenso nelle sovrapposizioni. Di sera i LED G4 Vargov®Design, ciascuno appeso separatamente tra le ali, ne segnano i bordi con brevi riflessi.",
+      "fr": "Au-dessus de l’eau, une libellule se trahit parfois uniquement par l’éclat d’une aile. Les éléments longs et fins de LC0628 se croisent sous des angles différents. Une paire d’ailes apparaît un instant avant que l’une ne passe derrière l’autre.\n\nLes surfaces transparentes et lilas s’épaississent légèrement au milieu et s’achèvent en pointes fines et arrondies. Vue dans l’axe de sa tranche, une aile large disparaît presque.\n\nLe jour, le lilas s’intensifie là où les surfaces se recouvrent. Le soir, les LED G4 Vargov®Design, chacune sur sa propre suspension parmi les ailes, déposent de brefs éclats sur leurs bords.",
+      "es": "Sobre el agua, una libélula a veces solo se delata por el destello de un ala. Los elementos largos y finos de LC0628 se cruzan en distintos ángulos. Durante un instante se ve un par de alas antes de que una pase detrás de la otra.\n\nLas superficies transparentes y lilas se engrosan ligeramente hacia el centro y terminan en puntas finas y redondeadas. Vista de canto, un ala ancha casi desaparece.\n\nDe día el lila se intensifica donde se superponen las superficies. De noche los LED G4 Vargov®Design, cada uno con su propia suspensión entre las alas, dibujan breves destellos en los bordes.",
+      "vi": "Trên mặt nước, đôi khi chỉ một ánh lóe từ cánh mới cho thấy có con chuồn chuồn. Các chi tiết dài mảnh của LC0628 đan chéo ở nhiều góc. Một đôi cánh hiện ra thoáng chốc rồi cánh này lướt khuất sau cánh kia.\n\nCác mặt trong suốt và tím nhạt hơi dày lên ở giữa rồi thu về đầu mảnh bo tròn. Nhìn dọc theo mép, một cánh rộng gần như biến mất.\n\nBan ngày, màu tím đậm lên ở những chỗ các cánh chồng lên nhau. Buổi tối, đèn LED G4 Vargov®Design, mỗi đèn treo riêng giữa các cánh, để lại những ánh lóe ngắn trên mép cánh.",
+      "ar": "أحياناً لا يدل على اليعسوب فوق الماء سوى ومضة جناح. تتقاطع عناصر LC0628 الطويلة الرفيعة بزوايا مختلفة. وللحظة يظهر جناحان معاً قبل أن يتوارى أحدهما خلف الآخر.\n\nتزداد سماكة السطوح الشفافة والليلكية قليلاً نحو الوسط ثم تنتهي بأطراف رفيعة مستديرة. وعند النظر بمحاذاة الحافة يكاد الجناح العريض يختفي.\n\nنهاراً يزداد اللون الليلكي عمقاً حيث تتراكب السطوح. ومساءً تلتقط حواف الأجنحة ومضات قصيرة من مصابيح G4 LED من Vargov®Design، ولكل مصباح تعليق مستقل بين الأجنحة."
+    },
+    "where_it_works": {
+      "ru": "В зимнем саду или в гостиной у окна хорошо видна прозрачность крыльев. Вокруг стоит оставить место, чтобы их можно было обойти.",
+      "en": "A winter garden or a position by a living-room window brings out the transparency of the wings. Space to walk around them lets the changing outlines be seen.",
+      "de": "Im Wintergarten oder am Wohnzimmerfenster ist die Durchsichtigkeit der Flügel gut zu sehen. Etwas freier Platz lädt dazu ein, sie zu umrunden.",
+      "it": "Un giardino d’inverno o il punto vicino a una finestra del soggiorno mette in risalto la trasparenza delle ali. Un po’ di spazio intorno permette di osservarle camminando.",
+      "fr": "Un jardin d’hiver ou une fenêtre de salon révèle la transparence des ailes. Un peu d’espace autour permet d’en suivre les contours en marchant.",
+      "es": "Un jardín de invierno o una ventana del salón realza la transparencia de las alas. Dejar espacio alrededor permite seguir sus contornos al caminar.",
+      "vi": "Trong vườn kính hay cạnh cửa sổ phòng khách, độ trong của cánh hiện rõ. Nên chừa một khoảng để có thể đi vòng quanh ngắm chúng.",
+      "ar": "في حديقة شتوية أو بجانب نافذة غرفة الجلوس تظهر شفافية الأجنحة جيداً. ومساحة صغيرة حولها تتيح مراقبة تغير ملامحها أثناء السير."
+    },
+    "style": {
+      "ru": "Природный модерн. Мотив стрекозы возникает из пропорций и прозрачности крыла, как в небольшом ювелирном украшении.",
+      "en": "Art Nouveau drawn from nature. As in a small piece of jewellery, the dragonfly is suggested by the proportions and transparency of a wing.",
+      "de": "Jugendstil nach dem Vorbild der Natur. Wie bei einem kleinen Schmuckstück entsteht das Bild der Libelle aus den Proportionen und der Transparenz eines Flügels.",
+      "it": "Il Liberty si ispira alle forme naturali. Come in un piccolo gioiello, la libellula prende forma nelle proporzioni e nella trasparenza dell’ala.",
+      "fr": "Un Art nouveau puisé dans la nature. Comme dans un petit bijou, ce sont les proportions et la transparence de l’aile qui évoquent la libellule.",
+      "es": "Modernismo de inspiración natural. Como en una pequeña joya, la libélula se sugiere con las proporciones y la transparencia de un ala.",
+      "vi": "Art Nouveau lấy cảm hứng từ thiên nhiên. Như trên một món trang sức nhỏ, hình chuồn chuồn hiện lên từ tỉ lệ và độ trong của cánh.",
+      "ar": "فن جديد يستوحي الطبيعة. كما في قطعة حُلي صغيرة، تستحضر نسب الجناح وشفافيته صورة اليعسوب."
+    },
+    "made_to_order": {
+      "ru": "Число крыльев, высоты подвесов и расположение отдельных диодов подбираем для проекта.",
+      "en": "Wing count, suspension heights and positions of the individual LEDs are tailored to the project.",
+      "de": "Anzahl der Flügel, Abhängehöhen und Positionen der einzelnen LEDs werden auf das Projekt abgestimmt.",
+      "it": "Numero delle ali, altezze di sospensione e posizione dei singoli LED si scelgono per il progetto.",
+      "fr": "Le nombre d’ailes, les hauteurs de suspension et la position des LED sont choisis pour chaque projet.",
+      "es": "El número de alas, las alturas y la posición de los LED individuales se definen para el proyecto.",
+      "vi": "Số cánh, cao độ treo và vị trí từng đèn LED được lựa chọn theo dự án.",
+      "ar": "يُحدد عدد الأجنحة ومناسيب التعليق ومواضع المصابيح المنفردة وفق المشروع."
+    },
+    "snippet": {
+      "ru": "Стрекозу над водой порой выдаёт только блеск крыла. Длинные узкие элементы LC0628 пересекаются под разными углами.",
+      "en": "A dragonfly above water sometimes gives itself away only by the flash of a wing. The slender LC0628 elements cross at different angles.",
+      "de": "Eine Libelle über dem Wasser verrät sich manchmal nur durch das Aufblitzen eines Flügels. Die langen, schmalen Elemente von LC0628 kreuzen sich in verschiedenen…",
+      "it": "Sopra l’acqua a volte una libellula si rivela solo per il lampo di un’ala. Gli elementi lunghi e sottili di LC0628 si incrociano con angoli diversi.",
+      "fr": "Au-dessus de l’eau, une libellule se trahit parfois uniquement par l’éclat d’une aile. Les éléments longs et fins de LC0628 se croisent sous des angles différents.",
+      "es": "Sobre el agua, una libélula a veces solo se delata por el destello de un ala. Los elementos largos y finos de LC0628 se cruzan en distintos ángulos.",
+      "vi": "Trên mặt nước, đôi khi chỉ một ánh lóe từ cánh mới cho thấy có con chuồn chuồn. Các chi tiết dài mảnh của LC0628 đan chéo ở nhiều góc.",
+      "ar": "أحياناً لا يدل على اليعسوب فوق الماء سوى ومضة جناح. تتقاطع عناصر LC0628 الطويلة الرفيعة بزوايا مختلفة. وللحظة يظهر جناحان معاً قبل أن يتوارى أحدهما خلف الآخر."
+    }
+  },
+  {
+    "code": "LC0627",
+    "slug": "lc0627",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0627",
+      "en": "https://vargov.ru/en/catalog/lc0627",
+      "de": "https://vargov.ru/de/catalog/lc0627",
+      "it": "https://vargov.ru/it/catalog/lc0627",
+      "fr": "https://vargov.ru/fr/catalog/lc0627",
+      "es": "https://vargov.ru/es/catalog/lc0627",
+      "vi": "https://vargov.ru/vi/catalog/lc0627",
+      "ar": "https://vargov.ru/ar/catalog/lc0627"
+    },
+    "image": "https://vargov.ru/img/catalog/eb8d5de87c34934e.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/eb8d5de87c34934e.jpg",
+      "https://vargov.ru/img/catalog/a71c26c0e3eadde7.jpg",
+      "https://vargov.ru/img/catalog/336d7e30ac3a1272.jpg",
+      "https://vargov.ru/img/catalog/38d3f9670c87ee83.jpg",
+      "https://vargov.ru/img/catalog/d9d2a6bd1c6bb916.jpg",
+      "https://vargov.ru/img/catalog/ee7d4c48eb0a2100.jpg",
+      "https://vargov.ru/img/catalog/19e13628697bf6c6.jpg",
+      "https://vargov.ru/img/catalog/1b134ed22579a20c.jpg",
+      "https://vargov.ru/img/catalog/853f2f3af366e361.jpg",
+      "https://vargov.ru/img/catalog/e2305de2ba085385.jpg",
+      "https://vargov.ru/img/catalog/26eccd4810301f4d.jpg",
+      "https://vargov.ru/img/catalog/26266fc5c0ca1bb0.jpg",
+      "https://vargov.ru/img/catalog/5ee57899dd030b9b.jpg",
+      "https://vargov.ru/img/catalog/5531edfb3a5571c4.jpg",
+      "https://vargov.ru/img/catalog/84576df44207583d.jpg",
+      "https://vargov.ru/img/catalog/2eff811db43e0dde.jpg"
+    ],
+    "gallery_total": 16,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "На скальной стене взгляд сначала различает тёмные входы, а потом замечает округлые гнёзда, которым они принадлежат. Эти биоформы напоминают такую колонию. У каждой свой овал входа, обращённый чуть в сторону.\n\nКрай отверстия плавно переходит во внутреннюю стенку. Если смотреть прямо в него, видно углубление. При взгляде сбоку одна стенка закрывает другую, и от входа остаётся тонкий полумесяц.\n\nДнём в белых формах заметна тень под выступающим краем. Вечером свет появляется в глубине каждого гнезда. У дымчатых подвесок особенно ясно видно расстояние от тёплой сердцевины до края входа.",
+      "en": "On a cliff face the dark entrances catch the eye first. Only then do the rounded nests around them come into view. These organic forms recall such a colony. Each has an oval opening facing a slightly different way.\n\nThe rim of an opening curves smoothly into the inner wall. Look into it and you can see the hollow. Seen from the side, the nearer wall hides the farther one, reducing the entrance to a slender crescent.\n\nBy day a shadow sits beneath the projecting lip of the white forms. In the evening a light appears deep in each nest. In the smoky pendants the distance from the warm centre to the rim stands out especially well.",
+      "de": "An einer Felswand fallen zuerst die dunklen Eingänge auf. Erst dann erkennt man die gerundeten Nester ringsum. An eine solche Kolonie erinnern diese organischen Formen. Jede ovale Öffnung weist in eine etwas andere Richtung.\n\nDer Rand der Öffnung geht weich in die Innenwand über. Von vorn ist die Höhlung zu sehen. Von der Seite schiebt sich eine Wand vor die andere, bis vom Eingang nur eine schmale Sichel bleibt.\n\nBei Tag liegt unter der vorspringenden Kante der weißen Formen ein Schatten. Abends leuchtet es tief in jedem Nest. Bei den rauchfarbenen Anhängern ist der Abstand zwischen dem warmen Kern und dem Eingang besonders deutlich.",
+      "it": "Su una parete rocciosa si notano prima gli ingressi scuri, poi i nidi arrotondati a cui appartengono. Queste forme organiche ricordano una piccola colonia. Ogni apertura ovale guarda in una direzione appena diversa.\n\nIl bordo dell’apertura prosegue senza interruzioni nella parete interna. Di fronte si vede la cavità. Di lato un fianco copre l’altro e dell’ingresso resta una falce sottile.\n\nDi giorno sotto il bordo sporgente delle forme bianche si raccoglie un’ombra. Di sera in fondo a ogni nido compare una luce. Nei pendenti fumé risalta la distanza fra il centro caldo e l’orlo dell’ingresso.",
+      "fr": "Sur une paroi rocheuse, le regard repère d’abord les entrées sombres, puis les nids arrondis qui les entourent. Ces formes organiques rappellent une telle colonie. Chacune tourne son ouverture ovale dans une direction légèrement différente.\n\nLe bord de l’ouverture se prolonge dans la paroi intérieure. De face, on voit tout le creux. De côté, un flanc en recouvre un autre et il ne reste de l’entrée qu’un mince croissant.\n\nLe jour, une ombre se loge sous le rebord saillant des formes blanches. Le soir, une lumière apparaît au fond de chaque nid. Dans les suspensions fumées, on perçoit bien la distance du cœur chaud au bord de l’entrée.",
+      "es": "En un paredón rocoso se distinguen primero las entradas oscuras y después los nidos redondeados que las rodean. Estas formas orgánicas recuerdan una de esas colonias. Cada abertura oval mira en una dirección ligeramente distinta.\n\nEl borde de la abertura se prolonga en la pared interior. De frente se distingue la cavidad. Desde un lado una pared oculta la otra y de la entrada queda una fina media luna.\n\nDe día aparece una sombra bajo el borde saliente de las formas blancas. De noche surge una luz en el fondo de cada nido. En los colgantes ahumados destaca la distancia entre el centro cálido y el borde de la entrada.",
+      "vi": "Trên vách đá, ta thường thấy các cửa tổ sẫm màu trước rồi mới nhận ra những chiếc tổ tròn bao quanh. Các hình khối hữu cơ ở đây gợi một cụm tổ như vậy. Mỗi cửa tổ hình bầu dục quay theo một hướng hơi khác.\n\nMép cửa uốn liền vào vách bên trong. Nhìn thẳng có thể thấy lòng tổ. Từ bên cạnh, vách gần che khuất vách xa, cửa tổ thu lại như mảnh trăng lưỡi liềm.\n\nBan ngày, một dải bóng nằm dưới mép nhô của các khối trắng. Buổi tối, ánh sáng hiện ra trong lòng từng tổ. Với các chi tiết màu khói, khoảng cách từ tâm sáng ấm đến mép cửa càng dễ nhận ra.",
+      "ar": "على جدار صخري تلحظ العين أولاً المداخل الداكنة ثم تكتشف الأعشاش المستديرة من حولها. تذكّر الأشكال العضوية هنا بمستعمرة كهذه. لكل عش مدخل بيضوي يتجه إلى جانب مختلف قليلاً.\n\nتنساب حافة الفتحة إلى الجدار الداخلي. من الأمام يظهر التجويف، ومن الجانب يحجب الجدار القريب الجدار البعيد فلا يبقى من المدخل سوى هلال رفيع.\n\nنهاراً يستقر الظل تحت الحافة البارزة للأشكال البيضاء. ومساءً ينبثق ضوء من عمق كل عش. في القطع الدخانية اللون تتضح المسافة بين القلب الدافئ وحافة المدخل."
+    },
+    "where_it_works": {
+      "ru": "Над низким столом или на уровне лестничной площадки хорошо видно внутреннюю поверхность гнёзд. Издалека они читаются как небольшая колония.",
+      "en": "Above a low table or level with a stair landing, the inner surfaces are visible at close range. Viewed from a distance, the forms read as a small colony.",
+      "de": "Über einem niedrigen Tisch oder auf Höhe eines Treppenpodests ist die Innenseite der Nester gut zu sehen. Von Weitem wirken sie wie eine kleine Kolonie.",
+      "it": "Sopra un tavolo basso o alla quota di un pianerottolo si può osservare l’interno dei nidi. Da lontano si legge l’intera colonia.",
+      "fr": "Au-dessus d’une table basse ou à hauteur d’un palier, on peut regarder à l’intérieur des nids. À distance, ils évoquent une petite colonie.",
+      "es": "Sobre una mesa baja o a la altura de un rellano se puede observar el interior de los nidos. A distancia se leen como una pequeña colonia.",
+      "vi": "Phía trên bàn thấp hoặc ngang tầm một chiếu nghỉ, có thể quan sát bên trong từng tổ. Từ xa, các hình khối hiện thành cả một cụm tổ trên vách.",
+      "ar": "فوق طاولة منخفضة أو عند مستوى بسطة الدرج يسهل النظر إلى داخل الأعشاش. ومن بعيد تبدو كمستعمرة صغيرة."
+    },
+    "style": {
+      "ru": "Биоморфная скульптура. Округлая оболочка и полость внутри образуют одно целое, как гнездо, угадываемое в рельефе скалы.",
+      "en": "Biomorphic sculpture. The rounded shell and its inner hollow form a whole, like a nest seen in the relief of a cliff.",
+      "de": "Biomorphe Skulptur. Die gerundete Hülle und die Höhlung bilden eine Einheit, wie ein Nest, das sich im Relief eines Felsens abzeichnet.",
+      "it": "Scultura biomorfa. Il guscio arrotondato e la cavità formano un tutt’uno, come un nido che si distingue nel rilievo di una parete rocciosa.",
+      "fr": "Une sculpture biomorphique. L’enveloppe arrondie et la cavité forment un tout, comme un nid que l’on devine dans le relief d’une falaise.",
+      "es": "Escultura biomórfica. La envoltura redondeada y el hueco forman un todo, como un nido que se adivina en el relieve de una roca.",
+      "vi": "Điêu khắc mô phỏng hình dáng hữu cơ. Lớp vỏ tròn và khoảng rỗng bên trong tạo thành một thể, như chiếc tổ ẩn hiện trong địa hình vách đá.",
+      "ar": "نحت عضوي الشكل. يشكل الغلاف المستدير والتجويف الداخلي وحدة واحدة، مثل عش يمكن تمييزه في تضاريس جرف صخري."
+    },
+    "made_to_order": {
+      "ru": "Белую или дымчатую отделку, число элементов и уровни подвеса подбираем под проект.",
+      "en": "White or smoky finish, quantity and hanging levels are tailored to the project.",
+      "de": "Weiße oder rauchfarbene Ausführung, Anzahl und Abhängehöhen werden für das Projekt festgelegt.",
+      "it": "Finitura bianca o fumé, numero di elementi e altezze si definiscono per il progetto.",
+      "fr": "La finition blanche ou fumée, le nombre de pièces et leurs niveaux sont adaptés au projet.",
+      "es": "El acabado blanco o ahumado, el número de elementos y sus alturas se adaptan al proyecto.",
+      "vi": "Lớp hoàn thiện trắng hoặc màu khói, số lượng và cao độ treo được chọn theo công trình.",
+      "ar": "يُختار التشطيب الأبيض أو الدخاني وعدد العناصر ومناسيب تعليقها وفق المشروع."
+    },
+    "snippet": {
+      "ru": "На скальной стене взгляд сначала различает тёмные входы, а потом замечает округлые гнёзда, которым они принадлежат. Эти биоформы напоминают такую колонию.",
+      "en": "On a cliff face the dark entrances catch the eye first. Only then do the rounded nests around them come into view. These organic forms recall such a colony.",
+      "de": "An einer Felswand fallen zuerst die dunklen Eingänge auf. Erst dann erkennt man die gerundeten Nester ringsum.",
+      "it": "Su una parete rocciosa si notano prima gli ingressi scuri, poi i nidi arrotondati a cui appartengono. Queste forme organiche ricordano una piccola colonia.",
+      "fr": "Sur une paroi rocheuse, le regard repère d’abord les entrées sombres, puis les nids arrondis qui les entourent. Ces formes organiques rappellent une telle colonie.",
+      "es": "En un paredón rocoso se distinguen primero las entradas oscuras y después los nidos redondeados que las rodean.",
+      "vi": "Trên vách đá, ta thường thấy các cửa tổ sẫm màu trước rồi mới nhận ra những chiếc tổ tròn bao quanh. Các hình khối hữu cơ ở đây gợi một cụm tổ như vậy.",
+      "ar": "على جدار صخري تلحظ العين أولاً المداخل الداكنة ثم تكتشف الأعشاش المستديرة من حولها. تذكّر الأشكال العضوية هنا بمستعمرة كهذه."
+    }
+  },
+  {
+    "code": "LC0626",
+    "slug": "lc0626",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0626",
+      "en": "https://vargov.ru/en/catalog/lc0626",
+      "de": "https://vargov.ru/de/catalog/lc0626",
+      "it": "https://vargov.ru/it/catalog/lc0626",
+      "fr": "https://vargov.ru/fr/catalog/lc0626",
+      "es": "https://vargov.ru/es/catalog/lc0626",
+      "vi": "https://vargov.ru/vi/catalog/lc0626",
+      "ar": "https://vargov.ru/ar/catalog/lc0626"
+    },
+    "image": "https://vargov.ru/img/catalog/fe34b95fd9045bd7.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/fe34b95fd9045bd7.jpg",
+      "https://vargov.ru/img/catalog/921fa995abb7667f.jpg",
+      "https://vargov.ru/img/catalog/1ad0c683991f1867.jpg",
+      "https://vargov.ru/img/catalog/ec18a79a9a24b80e.jpg",
+      "https://vargov.ru/img/catalog/2485759694df6196.jpg",
+      "https://vargov.ru/img/catalog/49cee5b63e314257.jpg",
+      "https://vargov.ru/img/catalog/4162dbf53739f78c.jpg",
+      "https://vargov.ru/img/catalog/40e4b4da0ed06c36.jpg",
+      "https://vargov.ru/img/catalog/ae824bc45897872e.jpg",
+      "https://vargov.ru/img/catalog/84d10840ad4021cc.jpg",
+      "https://vargov.ru/img/catalog/dde0fb412c2405da.jpg",
+      "https://vargov.ru/img/catalog/d689a83f1c3f91df.jpg",
+      "https://vargov.ru/img/catalog/4fa7fa135176bbe3.jpg",
+      "https://vargov.ru/img/catalog/d9d5a06dd02470a8.jpg",
+      "https://vargov.ru/img/catalog/a03e4714eec86ad8.jpg",
+      "https://vargov.ru/img/catalog/28c03afd1e539787.jpg"
+    ],
+    "gallery_total": 16,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Архитектор вырезает в макете проём, и глухой объём сразу получает глубину. В каждом элементе LC0626 есть такая ниша. Её золотистый край позволяет разглядеть углубление даже снизу.\n\nДлинные прямоугольники можно развернуть в разных направлениях. У белого корпуса видна тень от внутренней стенки. У прозрачного взгляд проходит сквозь ближние плоскости к следующему объёму.\n\nДнём выступы и ниши читаются по собственным теням. Вечером глубину отмечает светлая полоска внутри проёма, и небольшой подвес напоминает освещённую лоджию.",
+      "en": "When an architect cuts an opening in a model, a solid block suddenly gains depth. Each LC0626 element contains just such a recess. Its gold-toned edge makes the hollow visible even from below.\n\nThe long rectangles can be turned in different directions. In a white body the inner wall casts a shadow. In a clear one the eye travels through the nearer planes towards the next volume.\n\nBy day the projections and recesses can be read by their shadows. In the evening a line of light reveals the depth of the opening, and a small pendant comes to resemble a lit loggia.",
+      "de": "Schneidet ein Architekt eine Öffnung in ein Modell, bekommt ein geschlossener Körper plötzlich Tiefe. Jedes Element von LC0626 hat eine solche Nische. Ihr goldfarbener Rand lässt die Vertiefung selbst von unten erkennen.\n\nDie langen Rechtecke lassen sich in verschiedene Richtungen drehen. Im weißen Körper wirft die innere Wand einen Schatten. Durch den klaren Körper reicht der Blick bis zum nächsten Volumen.\n\nTagsüber sind Vorsprünge und Nischen an ihren Schatten ablesbar. Abends zeigt eine helle Linie die Tiefe der Öffnung an. Der kleine Anhänger erinnert dann an eine beleuchtete Loggia.",
+      "it": "Quando l’architetto ritaglia un’apertura nel plastico, un volume pieno acquista profondità. Ogni elemento di LC0626 ha una nicchia analoga. Il bordo dorato permette di coglierne l’incavo anche dal basso.\n\nI lunghi rettangoli possono essere orientati in direzioni diverse. Nel corpo bianco si vede l’ombra della parete interna. In quello trasparente lo sguardo attraversa i piani più vicini e arriva al volume successivo.\n\nDi giorno sporgenze e nicchie si riconoscono dalle ombre. La sera una linea di luce segna la profondità dell’apertura e il pendente ricorda una piccola loggia illuminata.",
+      "fr": "L’architecte pratique une ouverture dans sa maquette et un bloc plein acquiert soudain une profondeur. Chaque élément de LC0626 présente une telle niche. Son bord doré signale le creux même vu de dessous.\n\nLes longs rectangles peuvent être orientés dans plusieurs directions. Dans un corps blanc, on distingue l’ombre de la paroi intérieure. Dans une pièce transparente, l’œil traverse les premiers plans jusqu’au volume suivant.\n\nLe jour, les saillies et les niches se lisent à leurs ombres. Le soir, une ligne lumineuse marque le fond de l’ouverture. La petite suspension ressemble alors à une loggia éclairée.",
+      "es": "Cuando un arquitecto recorta un hueco en la maqueta, un bloque macizo adquiere profundidad. Cada elemento de LC0626 tiene un nicho semejante. Su borde dorado permite distinguirlo incluso desde abajo.\n\nLos rectángulos alargados pueden orientarse en direcciones distintas. En el cuerpo blanco se ve la sombra de la pared interior. En el transparente, la mirada atraviesa los primeros planos hasta el volumen siguiente.\n\nDe día los salientes y los nichos se leen por sus sombras. De noche una línea de luz señala la profundidad del hueco y el colgante recuerda una pequeña galería iluminada.",
+      "vi": "Khi kiến trúc sư cắt một ô trống trên mô hình, khối đặc bỗng có chiều sâu. Mỗi chi tiết LC0626 cũng có một hốc như thế. Viền ánh vàng cho thấy chỗ lõm ngay cả khi nhìn từ dưới lên.\n\nCác khối chữ nhật dài có thể xoay về nhiều hướng. Trong khối trắng có thể thấy bóng của vách bên trong. Qua khối trong suốt, mắt nhìn xuyên các mặt gần đến khối tiếp theo.\n\nBan ngày, bóng đổ làm rõ phần nhô ra và các hốc. Buổi tối, một vệt sáng đánh dấu chiều sâu của ô mở, khiến chi tiết nhỏ gợi một lô gia đang sáng đèn.",
+      "ar": "حين يفتح المعماري فجوة في مجسّم، تكتسب الكتلة الصماء عمقاً. في كل عنصر من LC0626 تجويف كهذا. وتُظهره حافته الذهبية اللون حتى عند النظر من أسفل.\n\nيمكن توجيه المستطيلات الطويلة في اتجاهات مختلفة. في الجسم الأبيض يظهر ظل الجدار الداخلي، وفي الجسم الشفاف يمتد البصر عبر السطوح القريبة إلى الكتلة التالية.\n\nنهاراً تُقرأ النتوءات والتجاويف من ظلالها. ومساءً يشير خط مضيء إلى عمق الفتحة فتشبه القطعة الصغيرة شرفة غائرة مضاءة."
+    },
+    "where_it_works": {
+      "ru": "В кабинете с чистыми плоскостями или над лестничной площадкой хорошо видны пропорции объёмов и глубина ниш.",
+      "en": "A study with plain walls or an open stair landing gives a clear view of the proportions of the blocks and the depth of the recesses.",
+      "de": "In einem Arbeitszimmer mit ruhigen Wandflächen oder über einem Treppenabsatz sind die Proportionen der Körper und die Tiefe ihrer Nischen gut zu sehen.",
+      "it": "In uno studio dalle pareti sobrie o sopra un pianerottolo si leggono bene le proporzioni dei volumi e la profondità delle nicchie.",
+      "fr": "Dans un bureau aux murs sobres ou au-dessus d’un palier, on distingue les proportions des volumes et la profondeur des niches.",
+      "es": "En un despacho de paredes sobrias o sobre un rellano se aprecian las proporciones de los volúmenes y la profundidad de sus nichos.",
+      "vi": "Trong phòng làm việc có mảng tường phẳng hoặc trên chiếu nghỉ, tỉ lệ các khối và chiều sâu của hốc hiện rõ.",
+      "ar": "في مكتب بسيط الجدران أو فوق بسطة درج يسهل إدراك نسب الكتل وأعماق تجاويفها."
+    },
+    "style": {
+      "ru": "Архитектурный модернизм. Прямоугольный объём, вырез и тень составляют весь словарь этой миниатюры.",
+      "en": "Architectural modernism. A rectangular volume, a cut and a shadow form the vocabulary of this architectural miniature.",
+      "de": "Architektonische Moderne. Rechteck, Ausschnitt und Schatten bilden das Vokabular dieser Miniatur.",
+      "it": "Modernismo architettonico. Un rettangolo, un taglio e un’ombra compongono il lessico di questa miniatura.",
+      "fr": "Le modernisme architectural en miniature. Un volume rectangulaire, une découpe et une ombre en composent le vocabulaire.",
+      "es": "Arquitectura del movimiento moderno. Un volumen rectangular, un corte y una sombra forman el vocabulario de esta miniatura.",
+      "vi": "Kiến trúc hiện đại thu nhỏ. Khối chữ nhật, một đường cắt và bóng đổ tạo nên ngôn ngữ tạo hình của tác phẩm.",
+      "ar": "الحداثة المعمارية في مجسّم صغير. يكوّن المستطيل والفتحة والظل مفردات هذا العمل."
+    },
+    "made_to_order": {
+      "ru": "Отделку корпусов, их ориентацию и высоту подвеса выбирают для проекта.",
+      "en": "Body finish, orientation and hanging height are specified for each project.",
+      "de": "Oberfläche, Ausrichtung und Abhängehöhe der Körper werden für das Projekt gewählt.",
+      "it": "Finitura, orientamento e altezza dei corpi si scelgono per ogni progetto.",
+      "fr": "La finition des corps, leur orientation et leur hauteur sont choisies pour le projet.",
+      "es": "El acabado, la orientación y la altura de los cuerpos se eligen para cada proyecto.",
+      "vi": "Lớp hoàn thiện, hướng xoay và độ cao của các khối được chọn cho từng dự án.",
+      "ar": "يُختار تشطيب الكتل واتجاهها وارتفاع تعليقها لكل مشروع."
+    },
+    "snippet": {
+      "ru": "Архитектор вырезает в макете проём, и глухой объём сразу получает глубину. В каждом элементе LC0626 есть такая ниша.",
+      "en": "When an architect cuts an opening in a model, a solid block suddenly gains depth. Each LC0626 element contains just such a recess.",
+      "de": "Schneidet ein Architekt eine Öffnung in ein Modell, bekommt ein geschlossener Körper plötzlich Tiefe. Jedes Element von LC0626 hat eine solche Nische.",
+      "it": "Quando l’architetto ritaglia un’apertura nel plastico, un volume pieno acquista profondità. Ogni elemento di LC0626 ha una nicchia analoga.",
+      "fr": "L’architecte pratique une ouverture dans sa maquette et un bloc plein acquiert soudain une profondeur. Chaque élément de LC0626 présente une telle niche.",
+      "es": "Cuando un arquitecto recorta un hueco en la maqueta, un bloque macizo adquiere profundidad. Cada elemento de LC0626 tiene un nicho semejante.",
+      "vi": "Khi kiến trúc sư cắt một ô trống trên mô hình, khối đặc bỗng có chiều sâu. Mỗi chi tiết LC0626 cũng có một hốc như thế.",
+      "ar": "حين يفتح المعماري فجوة في مجسّم، تكتسب الكتلة الصماء عمقاً. في كل عنصر من LC0626 تجويف كهذا. وتُظهره حافته الذهبية اللون حتى عند النظر من أسفل."
+    }
+  },
+  {
+    "code": "LC0625",
+    "slug": "lc0625",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0625",
+      "en": "https://vargov.ru/en/catalog/lc0625",
+      "de": "https://vargov.ru/de/catalog/lc0625",
+      "it": "https://vargov.ru/it/catalog/lc0625",
+      "fr": "https://vargov.ru/fr/catalog/lc0625",
+      "es": "https://vargov.ru/es/catalog/lc0625",
+      "vi": "https://vargov.ru/vi/catalog/lc0625",
+      "ar": "https://vargov.ru/ar/catalog/lc0625"
+    },
+    "image": "https://vargov.ru/img/catalog/e192ab983d7e0386.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/e192ab983d7e0386.jpg",
+      "https://vargov.ru/img/catalog/e3036498a400640a.jpg",
+      "https://vargov.ru/img/catalog/78acd08feda6c89e.jpg",
+      "https://vargov.ru/img/catalog/ceab38dd19e88871.jpg",
+      "https://vargov.ru/img/catalog/3525b0b4d8e8d126.jpg",
+      "https://vargov.ru/img/catalog/8c5e2245b92b829f.jpg",
+      "https://vargov.ru/img/catalog/6b79d615392313fb.jpg",
+      "https://vargov.ru/img/catalog/49b659a86fcb5164.jpg",
+      "https://vargov.ru/img/catalog/4ae2f75a96ceac23.jpg",
+      "https://vargov.ru/img/catalog/7c180ce8ed997a61.jpg",
+      "https://vargov.ru/img/catalog/6c6389e42f105d4e.jpg",
+      "https://vargov.ru/img/catalog/e793c315de75dcd6.jpg"
+    ],
+    "gallery_total": 12,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "В коллекции минералов каждый образец поворачивают к свету своей гранью. Так же устроена LC0625. У подвесок неровные многогранные очертания, и даже соседние поверхности отражают комнату под разными углами.\n\nВ тёплом исполнении бесцветные грани перемежаются с медовыми. В другой палитре среди золотистых подвесок появляются белые и льдисто-голубые. Один и тот же излом особенно хорошо виден там, где встречаются два оттенка.\n\nДнём на гранях можно различить отражение окна. Вечером фирменные диоды G4 Vargov®Design светят между подвесками. Каждый диод подвешен отдельно, а одна его светлая точка повторяется сразу в нескольких гранях.",
+      "en": "In a mineral collection each specimen is turned to the light to show a particular face. LC0625 takes up the same idea. Its pendants have irregular facets, and even adjacent faces reflect the room at different angles.\n\nIn the warm finish, colourless facets alternate with honey tones. Another palette brings white and ice blue among the gold-toned pendants. The meeting of two colours makes a change of plane particularly clear.\n\nDaylight leaves the reflection of a window on the facets. In the evening Vargov®Design G4 LEDs shine between the pendants. Each LED hangs separately, its point of light repeated in several faces at once.",
+      "de": "In einer Mineraliensammlung dreht man jedes Stück mit einer bestimmten Fläche zum Licht. LC0625 greift diese Geste auf. Die Anhänger haben unregelmäßige Facetten, und selbst benachbarte Flächen spiegeln den Raum aus verschiedenen Winkeln.\n\nIn der warmen Ausführung wechseln farblose mit honigfarbenen Facetten. Eine zweite Palette setzt Weiß und Eisblau zwischen goldfarbene Anhänger. Wo zwei Farben zusammentreffen, ist der Knick besonders deutlich.\n\nTagsüber lässt sich das Fenster als Spiegelung auf einer Facette erkennen. Abends leuchten zwischen den Anhängern die G4-LEDs von Vargov®Design. Jede LED hängt einzeln, ihr Lichtpunkt erscheint auf mehreren Flächen zugleich.",
+      "it": "In una raccolta di minerali ogni campione viene rivolto alla luce per mostrare una faccia particolare. LC0625 riprende lo stesso gesto. I pendenti hanno sfaccettature irregolari che riflettono la stanza ognuna sotto un angolo diverso.\n\nNella finitura calda le facce incolori si alternano a toni di miele. Un’altra palette accosta bianco e azzurro ghiaccio ai pendenti dorati. Nel punto d’incontro di due colori si legge bene il cambio di piano.\n\nDi giorno nelle facce si riconosce il riflesso di una finestra. Di sera tra i pendenti si accendono i LED G4 Vargov®Design. Ogni LED è sospeso separatamente e il suo punto luminoso si ripete su più facce.",
+      "fr": "Dans une collection de minéraux, chaque spécimen est tourné vers la lumière pour montrer une face particulière. LC0625 reprend ce geste. Les facettes irrégulières des suspensions reflètent chacune la pièce sous un angle différent.\n\nDans la finition chaude, les facettes incolores côtoient des tons de miel. Une autre palette mêle le blanc et le bleu glacier aux éléments dorés. Le changement de plan se lit particulièrement bien à la rencontre de deux teintes.\n\nLe jour, une fenêtre se reconnaît à son reflet sur les facettes. Le soir, les LED G4 Vargov®Design brillent entre les éléments. Chaque LED est suspendue séparément et son point lumineux se répète sur plusieurs faces.",
+      "es": "En una colección de minerales se orienta cada muestra para que la luz revele una de sus caras. LC0625 retoma ese gesto. Sus colgantes tienen facetas irregulares y hasta dos caras contiguas reflejan la estancia desde ángulos distintos.\n\nEn el acabado cálido se alternan facetas incoloras y tonos de miel. Otra paleta intercala blanco y azul hielo entre colgantes dorados. El encuentro de dos tonos hace especialmente visible un cambio de plano.\n\nDe día se reconoce en las facetas el reflejo de la ventana. De noche los LED G4 Vargov®Design brillan entre los colgantes. Cada LED cuelga por separado y su punto de luz se repite en varias caras a la vez.",
+      "vi": "Trong bộ sưu tập khoáng vật, người ta xoay từng mẫu về phía ánh sáng để lộ một mặt riêng. LC0625 lấy ý từ cử chỉ ấy. Mỗi chi tiết treo có các mặt vát không đều, hai mặt liền kề cũng phản chiếu căn phòng theo hai góc khác nhau.\n\nỞ phương án tông ấm, những mặt không màu xen với màu mật ong. Bảng màu khác thêm trắng và xanh băng giữa các chi tiết ánh vàng. Nơi hai màu gặp nhau cũng là nơi dễ nhận rõ góc chuyển giữa hai mặt.\n\nBan ngày có thể nhận ra hình cửa sổ phản chiếu trên các mặt vát. Buổi tối, đèn LED G4 Vargov®Design sáng giữa các chi tiết. Mỗi đèn được treo riêng, một điểm sáng lặp lại đồng thời trên nhiều mặt.",
+      "ar": "في مجموعة المعادن يُدار كل نموذج نحو الضوء لإظهار أحد وجوهه. تستعيد LC0625 هذه الحركة. للقطع المعلّقة سطوح متعددة غير منتظمة، وحتى الوجهان المتجاوران يعكسان الغرفة من زاويتين مختلفتين.\n\nفي التشطيب الدافئ تتعاقب السطوح عديمة اللون والعسلية. وتجمع لوحة أخرى الأبيض والأزرق الجليدي مع القطع الذهبية اللون. ويظهر انتقال السطح من مستوى إلى آخر عند التقاء لونين.\n\nنهاراً يمكن تمييز انعكاس النافذة على السطوح. ومساءً تضيء مصابيح G4 LED من Vargov®Design بين القطع. كل مصباح معلّق على حدة وتتكرر نقطة ضوئه على عدة وجوه في الوقت نفسه."
+    },
+    "where_it_works": {
+      "ru": "Над столом или стойкой бара отдельные грани видны вблизи. В просторном лобби издалека читается сочетание холодных и тёплых оттенков.",
+      "en": "Individual facets can be seen close up above a table or bar. Across a spacious lobby the cool and warm colours read together.",
+      "de": "Über einem Tisch oder Tresen sind einzelne Facetten aus der Nähe zu sehen. In einer großen Lobby kommt aus der Ferne das Zusammenspiel kühler und warmer Farbtöne zur Geltung.",
+      "it": "Sopra un tavolo o un bancone si osservano le singole facce da vicino. In un ampio atrio le tonalità calde e fredde si leggono insieme anche da lontano.",
+      "fr": "Au-dessus d’une table ou d’un comptoir, on observe chaque facette de près. Dans un vaste hall, les teintes froides et chaudes se répondent à distance.",
+      "es": "Sobre una mesa o una barra se ve de cerca cada faceta. En un vestíbulo amplio se aprecia a distancia el diálogo entre tonos cálidos y fríos.",
+      "vi": "Trên bàn hoặc quầy bar có thể ngắm từng mặt ở cự ly gần. Từ xa trong sảnh lớn, người xem thấy rõ sự đan xen của tông nóng và lạnh.",
+      "ar": "فوق طاولة أو منضدة تُرى الوجوه المفردة من قرب. وفي بهو واسع يظهر من بعيد تآلف الدرجات الباردة والدافئة."
+    },
+    "style": {
+      "ru": "Кабинет минералогии в масштабе интерьера. Неровность каждой грани даёт собственный рисунок бликов.",
+      "en": "A mineral cabinet on the scale of a room. The irregular angle of each face gives it a pattern of highlights of its own.",
+      "de": "Ein Mineralienkabinett im Maßstab des Raums. Der unregelmäßige Winkel jeder Fläche erzeugt ein eigenes Bild aus Lichtreflexen.",
+      "it": "Un gabinetto di mineralogia alla scala di una stanza. L’inclinazione di ogni faccia genera un disegno di riflessi diverso.",
+      "fr": "Un cabinet de minéralogie à l’échelle d’une pièce. L’inclinaison irrégulière de chaque face compose son propre dessin de reflets.",
+      "es": "Un gabinete de mineralogía a escala de la habitación. La inclinación irregular de cada cara dibuja sus propios reflejos.",
+      "vi": "Một tủ mẫu khoáng vật mở rộng đến quy mô nội thất. Góc nghiêng riêng của mỗi mặt tạo nên những vệt phản chiếu khác nhau.",
+      "ar": "خزانة معادن اتسعت لتشغل حيزاً معمارياً. تصنع زاوية كل وجه رسماً مختلفاً من اللمعان."
+    },
+    "made_to_order": {
+      "ru": "Палитру, количество подвесок и положение отдельных диодов подбираем под пространство.",
+      "en": "The palette, number of pendants and positions of the separate LEDs are chosen for the space.",
+      "de": "Palette, Anzahl der Anhänger und Position der einzelnen LEDs werden auf den Raum abgestimmt.",
+      "it": "Palette, numero dei pendenti e posizione dei singoli LED si adattano allo spazio.",
+      "fr": "La palette, le nombre de suspensions et la position des LED individuelles sont adaptés au lieu.",
+      "es": "La paleta, el número de colgantes y las posiciones de los LED individuales se adaptan al espacio.",
+      "vi": "Bảng màu, số chi tiết treo và vị trí từng đèn LED được chọn theo không gian.",
+      "ar": "تُختار الألوان وأعداد القطع ومواضع المصابيح المنفردة بحسب المكان."
+    },
+    "snippet": {
+      "ru": "В коллекции минералов каждый образец поворачивают к свету своей гранью. Так же устроена LC0625. У подвесок неровные многогранные очертания, и даже соседние…",
+      "en": "In a mineral collection each specimen is turned to the light to show a particular face. LC0625 takes up the same idea.",
+      "de": "In einer Mineraliensammlung dreht man jedes Stück mit einer bestimmten Fläche zum Licht. LC0625 greift diese Geste auf.",
+      "it": "In una raccolta di minerali ogni campione viene rivolto alla luce per mostrare una faccia particolare. LC0625 riprende lo stesso gesto.",
+      "fr": "Dans une collection de minéraux, chaque spécimen est tourné vers la lumière pour montrer une face particulière. LC0625 reprend ce geste.",
+      "es": "En una colección de minerales se orienta cada muestra para que la luz revele una de sus caras. LC0625 retoma ese gesto.",
+      "vi": "Trong bộ sưu tập khoáng vật, người ta xoay từng mẫu về phía ánh sáng để lộ một mặt riêng. LC0625 lấy ý từ cử chỉ ấy.",
+      "ar": "في مجموعة المعادن يُدار كل نموذج نحو الضوء لإظهار أحد وجوهه. تستعيد LC0625 هذه الحركة. للقطع المعلّقة سطوح متعددة غير منتظمة، وحتى الوجهان المتجاوران يعكسان الغرفة…"
+    }
+  },
+  {
+    "code": "LC0624",
+    "slug": "lc0624",
+    "category": "decorative",
+    "category_label": {
+      "ru": "Декоративные композиции",
+      "en": "Decorative compositions"
+    },
+    "type": {
+      "ru": "Декоративная композиция",
+      "en": "Decorative composition",
+      "de": "Dekorative Komposition",
+      "it": "Composizione decorativa",
+      "fr": "Composition décorative",
+      "es": "Composición decorativa",
+      "vi": "Tác phẩm trang trí",
+      "ar": "تركيبة زخرفية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0624",
+      "en": "https://vargov.ru/en/catalog/lc0624",
+      "de": "https://vargov.ru/de/catalog/lc0624",
+      "it": "https://vargov.ru/it/catalog/lc0624",
+      "fr": "https://vargov.ru/fr/catalog/lc0624",
+      "es": "https://vargov.ru/es/catalog/lc0624",
+      "vi": "https://vargov.ru/vi/catalog/lc0624",
+      "ar": "https://vargov.ru/ar/catalog/lc0624"
+    },
+    "image": "https://vargov.ru/img/catalog/49dd93a1503c5820.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/49dd93a1503c5820.jpg",
+      "https://vargov.ru/img/catalog/570007c8448d9751.jpg",
+      "https://vargov.ru/img/catalog/2e47c9cd4a71f584.jpg",
+      "https://vargov.ru/img/catalog/58ea385ae375a36a.jpg",
+      "https://vargov.ru/img/catalog/eedee5c43531601f.jpg",
+      "https://vargov.ru/img/catalog/9a604c3548458ca6.jpg",
+      "https://vargov.ru/img/catalog/05681a6373a73565.jpg",
+      "https://vargov.ru/img/catalog/39db5f83a3984aee.jpg"
+    ],
+    "gallery_total": 8,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "Воздушный змей на миг зависает, меняет угол и снова натягивает нить. В LC0624 этот короткий поворот передан изгибом элемента. Его широкая середина ловит воображаемый ветер, а тонкий хвост указывает, куда он дует.\n\nУ одного змея видна вся спинка, у другого — только приподнятый край. Рядом висят прозрачные сферы. Их ровные окружности делают особенно заметным наклон соседних фигур.\n\nДнём на прозрачных и янтарных поверхностях видно отражение окна. Вечером декоративная композиция ловит свет комнаты. На изгибах тянутся узкие блики, на сферах они собираются в точки.",
+      "en": "A kite hangs in the air for an instant, changes angle and pulls its line taut again. The curve of an LC0624 element holds that brief turn. Its broad middle catches an imaginary wind and its fine tail shows which way the wind is blowing.\n\nOne kite shows its whole back, another only a raised edge. Clear spheres hang alongside them. Their perfect circles bring out the tilt of each neighbouring figure.\n\nIn daylight a window is reflected in the clear and amber surfaces. In the evening the decorative composition catches the room lighting. Reflections form narrow streaks on the curves and points on the spheres.",
+      "de": "Ein Flugdrachen steht einen Augenblick still, ändert den Winkel und spannt seine Leine wieder. Die Biegung eines Elements von LC0624 hält diese kurze Wendung fest. Seine breite Mitte fängt den gedachten Wind, der feine Schwanz weist in seine Richtung.\n\nEin Drachen zeigt den ganzen Rücken, ein anderer nur eine angehobene Kante. Daneben hängen klare Kugeln. Ihre runden Umrisse lassen die Neigung jeder Figur umso deutlicher hervortreten.\n\nTagsüber spiegeln die klaren und bernsteinfarbenen Flächen das Fenster. Abends fängt die dekorative Komposition das Raumlicht ein. Auf den Biegungen entstehen schmale Lichtstreifen, auf den Kugeln werden sie zu Punkten.",
+      "it": "Un aquilone resta sospeso per un attimo, cambia inclinazione e tende di nuovo il filo. La curva dell’elemento LC0624 conserva quella breve virata. La parte centrale, larga, prende un vento immaginario e la coda sottile ne indica la direzione.\n\nUn aquilone mostra tutto il dorso, un altro soltanto il bordo sollevato. Accanto pendono sfere trasparenti. I loro contorni circolari mettono in risalto l’inclinazione delle figure vicine.\n\nDi giorno sulle superfici trasparenti e ambrate si riflette la finestra. Di sera la composizione decorativa raccoglie la luce dell’ambiente. I riflessi si allungano sulle curve e si raccolgono in punti sulle sfere.",
+      "fr": "Un cerf-volant se suspend un instant dans l’air, change d’angle et retend sa ligne. LC0624 retient ce virage dans la courbe d’un élément. Son milieu large capte un vent imaginaire dont la fine queue indique la direction.\n\nUn cerf-volant présente tout son dos, un autre seulement un bord relevé. Des sphères transparentes pendent à côté. Leurs contours ronds font ressortir l’inclinaison des figures voisines.\n\nLe jour, les surfaces claires et ambrées reflètent la fenêtre. Le soir, cette composition décorative capte l’éclairage de la pièce. Les reflets s’étirent sur les courbes et se resserrent en points sur les sphères.",
+      "es": "Una cometa queda suspendida un instante, cambia de ángulo y vuelve a tensar el hilo. La curva de un elemento LC0624 conserva ese breve giro. Su centro ancho recoge un viento imaginario y la cola fina señala su dirección.\n\nUna cometa muestra todo el dorso, otra apenas un borde levantado. Al lado cuelgan esferas transparentes. Sus contornos circulares realzan la inclinación de las figuras próximas.\n\nDe día se refleja la ventana en las superficies claras y ambarinas. De noche la composición decorativa recoge la iluminación de la estancia. Los reflejos se estiran en las curvas y se reúnen en puntos sobre las esferas.",
+      "vi": "Một cánh diều lặng đi giữa không trung, đổi góc rồi lại kéo căng dây. Đường cong của chi tiết LC0624 giữ lại cú chuyển hướng ấy. Phần giữa rộng đón cơn gió tưởng tượng, chiếc đuôi mảnh chỉ hướng gió thổi.\n\nCánh diều này để lộ cả lưng, cánh khác chỉ cho thấy một mép hất lên. Bên cạnh là những quả cầu trong suốt. Đường tròn đều của chúng làm nổi độ nghiêng của từng cánh diều.\n\nBan ngày, ô cửa sổ in bóng lên các mặt trong và màu hổ phách. Buổi tối, tác phẩm trang trí hứng ánh sáng trong phòng. Vệt phản chiếu kéo dài trên đường cong và thu thành chấm nhỏ trên mặt cầu.",
+      "ar": "تستقر الطائرة الورقية لحظة في الهواء، ثم تغير زاويتها وتشد خيطها من جديد. يحفظ انحناء القطعة LC0624 تلك الاستدارة القصيرة. يلتقط وسطها العريض ريحاً متخيلة ويدل ذيلها الرفيع على اتجاهها.\n\nتُظهر إحدى الطائرات ظهرها كاملاً ولا يُرى من أخرى سوى حافة مرتفعة. وتتدلى بجوارها كرات شفافة تُبرز دوائرها المنتظمة مَيل الأشكال المجاورة.\n\nنهاراً تنعكس النافذة على السطوح الشفافة والعنبرية. ومساءً تلتقط هذه المنحوتة الزخرفية إنارة المكان. تطول اللمعات على الانحناءات وتجتمع في نقاط على الكرات."
+    },
+    "where_it_works": {
+      "ru": "В светлом холле или на лестнице воздушных змеев можно рассматривать и снизу, и сбоку. С каждой площадки у них меняется направление полёта.",
+      "en": "In a bright entrance hall or stairwell the kites can be seen from below and from the side. Each landing changes their apparent direction of flight.",
+      "de": "In einer hellen Eingangshalle oder an einer Treppe sind die Drachen von unten und von der Seite zu sehen. Von jedem Podest aus scheinen sie eine neue Flugrichtung einzuschlagen.",
+      "it": "In un atrio luminoso o in un vano scala gli aquiloni si osservano dal basso e di lato. A ogni pianerottolo sembrano cambiare direzione.",
+      "fr": "Dans un hall clair ou un escalier, on découvre les cerfs-volants par-dessous et de côté. D’un palier à l’autre, leur vol semble changer de direction.",
+      "es": "En un vestíbulo luminoso o una escalera, las cometas se observan desde abajo y de lado. Desde cada rellano parecen cambiar de rumbo.",
+      "vi": "Ở sảnh sáng hoặc cầu thang, có thể ngắm diều từ dưới lên và từ bên cạnh. Từ mỗi chiếu nghỉ, chúng như bay theo một hướng khác.",
+      "ar": "في بهو منير أو عند درج يمكن مشاهدة الطائرات الورقية من أسفل ومن الجانب. ومن كل بسطة يبدو أن مسار طيرانها يتغير."
+    },
+    "style": {
+      "ru": "Воздушная пластика. Угол крыла, натянутая нить и росчерк хвоста передают движение змея в неподвижной композиции.",
+      "en": "A study of flight in sculpture. The angle of a wing, a taut line and the sweep of a tail give a still composition the movement of a kite.",
+      "de": "Eine plastische Studie des Fliegens. Flügelwinkel, gespannte Leine und geschwungener Schwanz verleihen dem stillen Drachen Bewegung.",
+      "it": "Uno studio scultoreo del volo. L’angolo dell’ala, il filo teso e il tratto della coda danno movimento a una figura immobile.",
+      "fr": "Une étude sculptée du vol. L’angle d’une aile, une ligne tendue et le trait de la queue donnent du mouvement à une figure immobile.",
+      "es": "Un estudio escultórico del vuelo. El ángulo de un ala, el hilo tenso y el trazo de la cola dan movimiento a la figura suspendida.",
+      "vi": "Nghiên cứu dáng bay qua điêu khắc. Góc nghiêng của cánh, sợi dây căng và nét đuôi lướt tạo chuyển động cho hình diều đứng yên.",
+      "ar": "دراسة نحتية للطيران. زاوية الجناح والخيط المشدود وخط الذيل تمنح الشكل الساكن إحساساً بالحركة."
+    },
+    "made_to_order": {
+      "ru": "Оттенки змеев, количество сфер и расстояние между подвесами определяем для проекта.",
+      "en": "Kite colours, sphere count and spacing between pendants are chosen for the project.",
+      "de": "Farben der Drachen, Anzahl der Kugeln und Abstände der Anhänger werden für das Projekt gewählt.",
+      "it": "Tonalità degli aquiloni, numero di sfere e distanze tra i pendenti si definiscono per il progetto.",
+      "fr": "Les teintes des cerfs-volants, le nombre de sphères et l’espacement sont choisis pour le projet.",
+      "es": "Los tonos de las cometas, el número de esferas y las distancias entre colgantes se fijan para el proyecto.",
+      "vi": "Sắc độ của diều, số quả cầu và khoảng cách giữa các chi tiết được chọn theo dự án.",
+      "ar": "تُختار درجات ألوان الطائرات وعدد الكرات والمسافات بين القطع وفق المشروع."
+    },
+    "snippet": {
+      "ru": "Воздушный змей на миг зависает, меняет угол и снова натягивает нить. В LC0624 этот короткий поворот передан изгибом элемента.",
+      "en": "A kite hangs in the air for an instant, changes angle and pulls its line taut again. The curve of an LC0624 element holds that brief turn.",
+      "de": "Ein Flugdrachen steht einen Augenblick still, ändert den Winkel und spannt seine Leine wieder. Die Biegung eines Elements von LC0624 hält diese kurze Wendung fest.",
+      "it": "Un aquilone resta sospeso per un attimo, cambia inclinazione e tende di nuovo il filo. La curva dell’elemento LC0624 conserva quella breve virata.",
+      "fr": "Un cerf-volant se suspend un instant dans l’air, change d’angle et retend sa ligne. LC0624 retient ce virage dans la courbe d’un élément.",
+      "es": "Una cometa queda suspendida un instante, cambia de ángulo y vuelve a tensar el hilo. La curva de un elemento LC0624 conserva ese breve giro.",
+      "vi": "Một cánh diều lặng đi giữa không trung, đổi góc rồi lại kéo căng dây. Đường cong của chi tiết LC0624 giữ lại cú chuyển hướng ấy.",
+      "ar": "تستقر الطائرة الورقية لحظة في الهواء، ثم تغير زاويتها وتشد خيطها من جديد. يحفظ انحناء القطعة LC0624 تلك الاستدارة القصيرة."
+    }
+  },
+  {
+    "code": "LC0622",
+    "slug": "lc0622",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0622",
+      "en": "https://vargov.ru/en/catalog/lc0622",
+      "de": "https://vargov.ru/de/catalog/lc0622",
+      "it": "https://vargov.ru/it/catalog/lc0622",
+      "fr": "https://vargov.ru/fr/catalog/lc0622",
+      "es": "https://vargov.ru/es/catalog/lc0622",
+      "vi": "https://vargov.ru/vi/catalog/lc0622",
+      "ar": "https://vargov.ru/ar/catalog/lc0622"
+    },
+    "image": "https://vargov.ru/img/catalog/88447eff79ea9a18.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/88447eff79ea9a18.jpg",
+      "https://vargov.ru/img/catalog/1f5a5f65c0358c3c.jpg",
+      "https://vargov.ru/img/catalog/53aadcae404506cd.jpg",
+      "https://vargov.ru/img/catalog/4a60fd0d8a06f5fb.jpg",
+      "https://vargov.ru/img/catalog/c3218f52f34b1fab.jpg",
+      "https://vargov.ru/img/catalog/52ebd8220f69dfe0.jpg",
+      "https://vargov.ru/img/catalog/3ee0f8df4ab9c34a.jpg",
+      "https://vargov.ru/img/catalog/e1f8f5fd4e880e0c.jpg",
+      "https://vargov.ru/img/catalog/9c1e71dc48f38cbe.jpg",
+      "https://vargov.ru/img/catalog/e8f194232996518c.jpg"
+    ],
+    "gallery_total": 10,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "В одном листе угадываются живая ткань и её бионическое продолжение. В прозрачной половине тонкие жилки расходятся к неровному краю. Золотистая половина продолжает тот же контур прямыми гранями, словно утраченную часть листа восстановили бионическим протезом.\n\nУ стыка видны маленькие золотистые скобы. Отсюда взгляд может пойти по изгибу жилки или по прямому сгибу соседней пластины. Издали обе половины складываются в единый зубчатый силуэт.\n\nДнём свет окна проходит сквозь прозрачные лопасти и ложится широким бликом на золотистые грани. Вечером между листьями загораются фирменные диоды G4 Vargov®Design. Каждый диод висит на отдельном подвесе и освещает ближайшие листья.",
+      "en": "A single leaf suggests living tissue and its bionic extension. Fine veins run through the clear half towards an uneven edge. The gold-toned half continues the same outline in straight facets, as if a missing part of the leaf had been fitted with a bionic prosthesis.\n\nSmall gold-toned staples are visible at the join. From here the eye can follow the curve of a vein or the straight fold of the adjacent plate. Seen from a distance, the two halves form a single serrated silhouette.\n\nBy day window light passes through the clear lobes and casts a broad highlight over the gold-toned facets. In the evening Vargov®Design G4 LEDs light up between the leaves. Each LED hangs separately and lights the leaves closest to it.",
+      "de": "In einem Blatt begegnen sich lebendes Gewebe und seine bionische Ergänzung. In der durchsichtigen Hälfte laufen feine Adern zum unregelmäßigen Rand. Die goldfarbene Hälfte führt denselben Umriss mit geraden Facetten weiter, als hätte das Blatt für einen verlorenen Teil eine bionische Prothese erhalten.\n\nAn der Naht sitzen kleine goldfarbene Klammern. Von hier kann der Blick der Biegung einer Blattader oder der geraden Falte der benachbarten Platte folgen. Aus der Ferne ergeben beide Hälften eine einzige gezackte Silhouette.\n\nTagsüber fällt Fensterlicht durch die durchsichtigen Blattlappen und legt einen breiten Reflex auf die goldfarbenen Flächen. Abends leuchten G4-LEDs von Vargov®Design zwischen den Blättern. Jede LED hängt einzeln und beleuchtet die nächstgelegenen Blätter.",
+      "it": "In una sola foglia si riconoscono il tessuto vivo e il suo prolungamento bionico. Nella metà trasparente, sottili nervature corrono verso il bordo irregolare. La metà dorata prosegue lo stesso profilo con facce rettilinee, come se una protesi bionica avesse sostituito una parte mancante della foglia.\n\nPiccole graffe dorate segnano la giunzione. Da qui lo sguardo può seguire la curva di una nervatura oppure la piega diritta della piastra vicina. Da lontano le due metà formano un’unica sagoma dentellata.\n\nDi giorno la luce della finestra attraversa i lobi trasparenti e disegna un ampio riflesso sulle facce dorate. Di sera tra le foglie si accendono i LED G4 Vargov®Design. Ogni LED ha la propria sospensione e illumina le foglie vicine.",
+      "fr": "Dans une seule feuille se devinent un tissu vivant et son prolongement bionique. Dans la moitié transparente, de fines nervures rejoignent un bord irrégulier. La moitié dorée poursuit le même contour en facettes rectilignes, comme si une prothèse bionique avait remplacé une partie perdue de la feuille.\n\nDe petites agrafes dorées marquent la jonction. De là, l’œil suit la courbe d’une nervure ou le pli droit de la plaque voisine. À distance, les deux moitiés forment une seule silhouette dentelée.\n\nLe jour, la lumière de la fenêtre traverse les lobes transparents et dessine un large reflet sur les facettes dorées. Le soir s’allument entre les feuilles les LED G4 Vargov®Design. Chaque LED possède sa propre suspension et éclaire les feuilles voisines.",
+      "es": "En una sola hoja se reconocen el tejido vivo y su prolongación biónica. En la mitad transparente, finas nervaduras se abren hacia el borde irregular. La mitad dorada continúa el mismo contorno con facetas rectas, como si una prótesis biónica hubiera reemplazado una parte perdida de la hoja.\n\nPequeñas grapas doradas señalan la unión. Desde allí la mirada puede seguir la curva de un nervio o el pliegue recto de la placa contigua. A distancia, las dos mitades forman una única silueta dentada.\n\nDe día la luz de la ventana atraviesa los lóbulos transparentes y deja un reflejo ancho sobre las facetas doradas. De noche se encienden entre las hojas los LED G4 Vargov®Design. Cada LED cuelga por separado e ilumina las hojas más cercanas.",
+      "vi": "Trong cùng một chiếc lá có thể nhận ra mô sống và phần nối tiếp lấy cảm hứng từ kỹ thuật mô phỏng sinh học. Những đường gân mảnh trên nửa trong suốt chạy ra mép lá gồ ghề. Nửa ánh vàng tiếp nối đường viền ấy bằng các mặt gấp thẳng, như một bộ phận giả vừa khít vào phần lá đã mất.\n\nNhững chiếc ghim nhỏ ánh vàng hiện rõ ở mối nối. Từ đây, mắt có thể lần theo đường cong của gân lá hoặc nếp gấp thẳng của tấm bên cạnh. Nhìn từ xa, hai nửa hợp thành một đường viền răng cưa duy nhất.\n\nBan ngày, ánh cửa sổ xuyên qua thùy lá trong và in thành vệt rộng trên các mặt ánh vàng. Buổi tối, các đèn LED G4 Vargov®Design sáng lên giữa những chiếc lá. Mỗi đèn treo riêng và chiếu sáng các lá gần nó.",
+      "ar": "تجتمع في ورقة واحدة أنسجة حية وامتداد يحاكيها بتقنية الأطراف التعويضية. في نصفها الشفاف تتفرع عروق دقيقة نحو حافة غير منتظمة. ويتابع نصفها الذهبي المحيط نفسه بسطوح مستقيمة، كأن جزءاً مفقوداً من الورقة استُعيض عنه بطرف حيوي اصطناعي.\n\nتظهر عند موضع الوصل مشابك صغيرة ذهبية اللون. من هناك يمكن للعين أن تتبع انحناء عرق أو الطية المستقيمة في الصفيحة المجاورة. ومن بعيد يرسم النصفان محيطاً مسنناً واحداً.\n\nنهاراً يخترق ضوء النافذة الفصوص الشفافة ويترك لمعاناً عريضاً على السطوح الذهبية. ومساءً تضيء بين الأوراق مصابيح G4 LED من Vargov®Design. لكل مصباح تعليقه المستقل وهو ينير الأوراق الأقرب إليه."
+    },
+    "where_it_works": {
+      "ru": "Над столом или вдоль лестницы лист виден с обеих сторон. Вблизи можно рассмотреть скобы, а с нижней площадки — очертание целиком.",
+      "en": "Above a table or alongside a staircase the leaf can be seen from both sides. The staples are visible at close range, the whole outline from a lower landing.",
+      "de": "Über einem Tisch oder entlang einer Treppe sieht man das Blatt von beiden Seiten. Aus der Nähe sind die Klammern zu erkennen, vom unteren Podest der ganze Umriss.",
+      "it": "Sopra un tavolo o lungo una scala la foglia si osserva dai due lati. Le graffe si vedono da vicino, l’intero profilo dal pianerottolo inferiore.",
+      "fr": "Au-dessus d’une table ou le long d’un escalier, la feuille s’observe des deux côtés. On distingue les agrafes de près et le contour entier depuis le palier inférieur.",
+      "es": "Sobre una mesa o a lo largo de una escalera, la hoja se observa desde ambos lados. De cerca se distinguen las grapas y desde el rellano inferior se aprecia el contorno entero.",
+      "vi": "Phía trên bàn hoặc dọc cầu thang, có thể ngắm hai mặt lá. Đến gần để nhìn rõ từng chiếc ghim, còn từ chiếu nghỉ bên dưới có thể thấy toàn bộ dáng lá.",
+      "ar": "فوق طاولة أو بمحاذاة الدرج تُرى الورقة من الجانبين. ومن قرب تظهر المشابك، بينما يمكن رؤية المحيط كاملاً من البسطة السفلى."
+    },
+    "style": {
+      "ru": "Бионика и эстетика робототехники. Особенно выразительна линия соединения, где живая ткань листа словно переходит в точно подогнанную деталь.",
+      "en": "Bionics and the visual language of robotics. The eye is drawn to the join where living leaf tissue seems to meet a precisely fitted part.",
+      "de": "Bionik und die Formensprache der Robotik. Besonders fesselnd ist die Naht, an der lebendes Blattgewebe in ein genau eingepasstes Bauteil überzugehen scheint.",
+      "it": "Bionica ed estetica della robotica. L’occhio torna alla giunzione, dove il tessuto vivo della foglia sembra proseguire in una parte adattata con precisione.",
+      "fr": "La bionique et l’esthétique de la robotique. Le regard s’attarde sur la jonction où le tissu vivant de la feuille semble se prolonger en une pièce ajustée avec précision.",
+      "es": "Biónica y estética de la robótica. La atención se centra en la unión donde el tejido vivo de la hoja parece prolongarse en una pieza ajustada con precisión.",
+      "vi": "Mỹ học của mô phỏng sinh học và robot. Điểm thu hút là mối nối, nơi mô lá sống dường như chuyển thành một chi tiết được lắp vừa khít.",
+      "ar": "تلتقي محاكاة الطبيعة بجماليات الروبوتات. ينجذب النظر إلى خط الوصل حيث يبدو نسيج الورقة الحي وكأنه يمتد في جزء صُنع ليلائمه بدقة."
+    },
+    "made_to_order": {
+      "ru": "Количество и разворот листьев, высоты подвесов и положение отдельных диодов определяем под проект.",
+      "en": "Leaf count and orientation, suspension heights and the positions of the individual LEDs are chosen for the project.",
+      "de": "Anzahl und Ausrichtung der Blätter, Abhängehöhen und Positionen der einzelnen LEDs werden für das Projekt gewählt.",
+      "it": "Numero e orientamento delle foglie, altezze e posizione dei singoli LED si definiscono per il progetto.",
+      "fr": "Le nombre et l’orientation des feuilles, les hauteurs et la position de chaque LED sont définis pour le projet.",
+      "es": "El número y la orientación de las hojas, las alturas y la posición de cada LED se definen para el proyecto.",
+      "vi": "Số lượng và hướng xoay của lá, cao độ treo và vị trí từng đèn LED được xác định theo công trình.",
+      "ar": "يُحدد عدد الأوراق واتجاهها ومناسيب التعليق وموضع كل مصباح وفق المشروع."
+    },
+    "snippet": {
+      "ru": "В одном листе угадываются живая ткань и её бионическое продолжение. В прозрачной половине тонкие жилки расходятся к неровному краю.",
+      "en": "A single leaf suggests living tissue and its bionic extension. Fine veins run through the clear half towards an uneven edge.",
+      "de": "In einem Blatt begegnen sich lebendes Gewebe und seine bionische Ergänzung. In der durchsichtigen Hälfte laufen feine Adern zum unregelmäßigen Rand.",
+      "it": "In una sola foglia si riconoscono il tessuto vivo e il suo prolungamento bionico. Nella metà trasparente, sottili nervature corrono verso il bordo irregolare.",
+      "fr": "Dans une seule feuille se devinent un tissu vivant et son prolongement bionique. Dans la moitié transparente, de fines nervures rejoignent un bord irrégulier.",
+      "es": "En una sola hoja se reconocen el tejido vivo y su prolongación biónica. En la mitad transparente, finas nervaduras se abren hacia el borde irregular.",
+      "vi": "Trong cùng một chiếc lá có thể nhận ra mô sống và phần nối tiếp lấy cảm hứng từ kỹ thuật mô phỏng sinh học.",
+      "ar": "تجتمع في ورقة واحدة أنسجة حية وامتداد يحاكيها بتقنية الأطراف التعويضية. في نصفها الشفاف تتفرع عروق دقيقة نحو حافة غير منتظمة."
+    }
+  },
+  {
+    "code": "LC0612",
+    "slug": "lc0612",
+    "category": "lighting",
+    "category_label": {
+      "ru": "Световые композиции",
+      "en": "Lighting compositions"
+    },
+    "type": {
+      "ru": "Световая композиция",
+      "en": "Lighting composition",
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
+    },
+    "urls": {
+      "ru": "https://vargov.ru/catalog/lc0612",
+      "en": "https://vargov.ru/en/catalog/lc0612",
+      "de": "https://vargov.ru/de/catalog/lc0612",
+      "it": "https://vargov.ru/it/catalog/lc0612",
+      "fr": "https://vargov.ru/fr/catalog/lc0612",
+      "es": "https://vargov.ru/es/catalog/lc0612",
+      "vi": "https://vargov.ru/vi/catalog/lc0612",
+      "ar": "https://vargov.ru/ar/catalog/lc0612"
+    },
+    "image": "https://vargov.ru/img/catalog/767cfbb28c4bf9cb.jpg",
+    "gallery": [
+      "https://vargov.ru/img/catalog/767cfbb28c4bf9cb.jpg",
+      "https://vargov.ru/img/catalog/8aa1789703615466.jpg",
+      "https://vargov.ru/img/catalog/758619166d2a1cd0.jpg",
+      "https://vargov.ru/img/catalog/2746cd554ecb4b4e.jpg",
+      "https://vargov.ru/img/catalog/e276572f09269b34.jpg",
+      "https://vargov.ru/img/catalog/93461c66881a1c8c.jpg",
+      "https://vargov.ru/img/catalog/ae0711c8f016c7df.jpg",
+      "https://vargov.ru/img/catalog/246fdcb8af84ecf6.jpg"
+    ],
+    "gallery_total": 8,
+    "model3d": null,
+    "model3d_en": null,
+    "models_all": null,
+    "models_all_en": null,
+    "award_winning": false,
+    "cert": null,
+    "awards": [],
+    "in_stock_elements": [],
+    "description": {
+      "ru": "В маленькой галерее картины ушли, а рамы остались. Теперь каждая обрамляет то, что видно сквозь неё. Шаг в сторону — и в тот же прямоугольник попадает уже другой фрагмент комнаты.\n\nБелая рама даёт ровную полосу. На рубиновой край собран в мелкие складки, как на резном багете. Когда одна рама видна через другую, между двумя плоскостями появляется глубина.\n\nДнём просветы связывают рамы с окружающим интерьером. Вечером внутри возникают светлые прямоугольники, и взгляд задерживается на них, как на миниатюрах в отдельных рамах.",
+      "en": "The paintings have gone from a small gallery, leaving their frames behind. Each now frames whatever can be seen through it. Take a step to one side and the same rectangle holds another fragment of the room.\n\nA white frame makes an even band. The ruby frame has small ripples around its edge, like the moulding of a carved picture frame. One frame seen through another gives depth to the space between them.\n\nIn daylight the openings bring the room itself into the gallery. In the evening lit rectangles appear within them and draw the eye like a collection of framed miniatures.",
+      "de": "Die Bilder sind aus einer kleinen Galerie verschwunden, geblieben sind ihre Rahmen. Jeder fasst jetzt ein Stück des Raums ein. Ein Schritt zur Seite, und im selben Rechteck erscheint ein neuer Ausschnitt.\n\nEin weißer Rahmen bildet ein ebenes Band. Der rubinrote hat kleine Wellen am Rand, ähnlich dem Profil einer geschnitzten Bilderleiste. Sieht man einen Rahmen durch einen anderen, gewinnt der Zwischenraum Tiefe.\n\nBei Tageslicht verbinden die Öffnungen die Rahmen mit dem Raum. Abends leuchten kleine Rechtecke darin auf und ziehen den Blick wie einzeln gerahmte Miniaturen an.",
+      "it": "Da una piccola galleria sono scomparsi i quadri e sono rimaste le cornici. Ognuna inquadra ciò che si vede attraverso l’apertura. Basta un passo di lato e nello stesso rettangolo entra un altro frammento della stanza.\n\nLa cornice bianca disegna una fascia regolare. Quella color rubino ha piccole onde lungo il bordo, come il profilo di una cornice intagliata. Quando si vede una cornice attraverso l’altra, lo spazio tra i due piani acquista profondità.\n\nDi giorno le aperture portano la stanza dentro la galleria. Di sera si accendono piccoli rettangoli che trattengono lo sguardo come miniature incorniciate.",
+      "fr": "Dans une petite galerie, les tableaux ont disparu et les cadres sont restés. Chacun encadre désormais ce que l’on aperçoit au travers. Un pas de côté et le même rectangle contient un autre fragment de la pièce.\n\nUn cadre blanc dessine un bandeau régulier. Le pourtour rubis présente de petites ondulations, comme une moulure sculptée. Un cadre vu au travers d’un autre donne de la profondeur à l’intervalle qui les sépare.\n\nLe jour, les ouvertures font entrer la pièce dans la galerie. Le soir, de petits rectangles s’allument dans les cadres et retiennent le regard comme des miniatures.",
+      "es": "Los cuadros han desaparecido de una pequeña galería y quedan sus marcos. Cada uno enmarca ahora lo que se ve a través de él. Basta un paso hacia un lado para que el mismo rectángulo contenga otro fragmento de la habitación.\n\nEl marco blanco dibuja una banda lisa. El de color rubí presenta pequeñas ondas en el borde, como una moldura tallada. Cuando un marco se ve a través de otro, se percibe la profundidad entre los dos planos.\n\nDe día, los huecos incorporan el entorno a la galería. De noche aparecen pequeños rectángulos iluminados que atraen la mirada como miniaturas enmarcadas.",
+      "vi": "Tranh đã được dỡ xuống khỏi một phòng trưng bày nhỏ, chỉ còn lại những chiếc khung. Giờ đây, mỗi khung bao lấy một phần căn phòng nhìn thấy qua ô trống. Bước sang bên một chút, trong cùng ô chữ nhật đã hiện ra một góc nhìn khác.\n\nKhung trắng tạo thành một dải phẳng. Viền khung đỏ ruby gợn nhẹ, gợi đường chạm trên nẹp tranh. Khi nhìn xuyên khung này sang khung kia, khoảng cách giữa hai mặt phẳng bỗng hiện rõ.\n\nBan ngày, các ô trống đưa cảnh vật trong phòng vào bên trong khung. Buổi tối, những ô chữ nhật nhỏ sáng lên, hút mắt như các bức tiểu họa có khung riêng.",
+      "ar": "غادرت اللوحات قاعة عرض صغيرة وبقيت إطاراتها. صار كل إطار يحيط بما يُرى من خلاله. تكفي خطوة إلى الجانب ليظهر في المستطيل نفسه جزء آخر من الغرفة.\n\nيرسم الإطار الأبيض شريطاً مستوياً، أما حافة الإطار الياقوتي ففيها تموجات صغيرة تذكّر بزخرفة إطار منحوت. وحين يُرى إطار من خلال آخر يظهر العمق بين المستويين.\n\nنهاراً تدخل تفاصيل الغرفة في المشهد عبر الفتحات. ومساءً تضيء مستطيلات صغيرة داخل الإطارات فتجذب النظر مثل لوحات مصغرة، لكل واحدة إطارها."
+    },
+    "where_it_works": {
+      "ru": "Над столом эту маленькую галерею видно с двух сторон. В лестничном холле её можно рассматривать последовательно, переходя с площадки на площадку.",
+      "en": "Over a dining table this small gallery can be viewed from either side. In a stair hall it can be explored in sequence from one landing to the next.",
+      "de": "Über einem Esstisch lässt sich die kleine Galerie von beiden Seiten betrachten. Im Treppenhaus erschließt sie sich nach und nach von Podest zu Podest.",
+      "it": "Sopra un tavolo la piccola galleria si osserva da entrambi i lati. In un vano scala la si scopre poco a poco, da un pianerottolo all’altro.",
+      "fr": "Au-dessus d’une table, la galerie se découvre de deux côtés. Dans une cage d’escalier, on la parcourt du regard d’un palier à l’autre.",
+      "es": "Sobre una mesa, la pequeña galería se contempla desde ambos lados. En una escalera puede recorrerse con la vista de rellano en rellano.",
+      "vi": "Phía trên bàn ăn, có thể ngắm phòng tranh nhỏ này từ hai phía. Trong sảnh thang, mỗi chiếu nghỉ lại mở ra một góc nhìn mới.",
+      "ar": "فوق طاولة الطعام يمكن تأمل هذا المعرض الصغير من الجانبين. وفي الدرج يتكشف تباعاً من بسطة إلى أخرى."
+    },
+    "style": {
+      "ru": "Геометрическая абстракция с отсылкой к выставочному залу. Рама, обычно очерчивающая границу картины, сама становится предметом взгляда.",
+      "en": "Geometric abstraction with a reference to the exhibition room. The frame that usually marks the edge of a picture becomes the object of attention.",
+      "de": "Geometrische Abstraktion mit einem Verweis auf den Ausstellungsraum. Der Rahmen, der sonst die Grenze des Bildes markiert, wird selbst zum Gegenstand der Betrachtung.",
+      "it": "Astrazione geometrica con un rimando alla sala espositiva. La cornice che di solito delimita il quadro diventa essa stessa il soggetto.",
+      "fr": "Une abstraction géométrique empruntée à la salle d’exposition. Le cadre qui délimite habituellement le tableau devient lui-même le sujet.",
+      "es": "Abstracción geométrica con una referencia a la sala de exposiciones. El marco que suele delimitar el cuadro se convierte en el objeto de la mirada.",
+      "vi": "Trừu tượng hình học lấy cảm hứng từ phòng triển lãm. Chiếc khung vốn xác định ranh giới bức tranh nay trở thành đối tượng để ngắm nhìn.",
+      "ar": "تجريد هندسي يستعير فكرته من قاعة العرض. الإطار الذي يرسم عادة حدود اللوحة يصبح هو نفسه موضوع النظر."
+    },
+    "made_to_order": {
+      "ru": "Цвет рам, их количество и высоту подвеса подбираем для проекта.",
+      "en": "Frame colours, quantity and suspension heights are chosen for each project.",
+      "de": "Farben, Anzahl der Rahmen und Abhängehöhen werden für das Projekt festgelegt.",
+      "it": "Colori, numero delle cornici e altezze di sospensione si definiscono per ogni progetto.",
+      "fr": "Les teintes, le nombre de cadres et les hauteurs de suspension sont définis pour chaque projet.",
+      "es": "El color, el número de marcos y las alturas de suspensión se eligen para cada proyecto.",
+      "vi": "Màu sắc, số lượng khung và cao độ treo được chọn theo từng công trình.",
+      "ar": "تُختار ألوان الإطارات وأعدادها وارتفاعات تعليقها لكل مشروع."
+    },
+    "snippet": {
+      "ru": "В маленькой галерее картины ушли, а рамы остались. Теперь каждая обрамляет то, что видно сквозь неё.",
+      "en": "The paintings have gone from a small gallery, leaving their frames behind. Each now frames whatever can be seen through it.",
+      "de": "Die Bilder sind aus einer kleinen Galerie verschwunden, geblieben sind ihre Rahmen. Jeder fasst jetzt ein Stück des Raums ein.",
+      "it": "Da una piccola galleria sono scomparsi i quadri e sono rimaste le cornici. Ognuna inquadra ciò che si vede attraverso l’apertura.",
+      "fr": "Dans une petite galerie, les tableaux ont disparu et les cadres sont restés. Chacun encadre désormais ce que l’on aperçoit au travers.",
+      "es": "Los cuadros han desaparecido de una pequeña galería y quedan sus marcos. Cada uno enmarca ahora lo que se ve a través de él.",
+      "vi": "Tranh đã được dỡ xuống khỏi một phòng trưng bày nhỏ, chỉ còn lại những chiếc khung. Giờ đây, mỗi khung bao lấy một phần căn phòng nhìn thấy qua ô trống.",
+      "ar": "غادرت اللوحات قاعة عرض صغيرة وبقيت إطاراتها. صار كل إطار يحيط بما يُرى من خلاله. تكفي خطوة إلى الجانب ليظهر في المستطيل نفسه جزء آخر من الغرفة."
+    }
+  },
+  {
     "code": "LC0623",
     "slug": "lc0623",
     "category": "lighting",
@@ -10,12 +1135,12 @@
     "type": {
       "ru": "Световая композиция",
       "en": "Lighting composition",
-      "de": null,
-      "it": null,
-      "fr": null,
-      "es": null,
-      "vi": null,
-      "ar": null
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
     },
     "urls": {
       "ru": "https://vargov.ru/catalog/lc0623",
@@ -65,24 +1190,54 @@
     "awards": [],
     "in_stock_elements": [],
     "description": {
-      "ru": "Закрученные подвески меняют силуэт при повороте: широкая волнистая поверхность сужается до тонкой кромки. Элементы можно расположить вертикально либо развернуть вдоль горизонтальной волны.\n\nВ галерее представлены прозрачные композиции с янтарными и рубиновыми оттенками, а также бирюзовые варианты.",
-      "en": "The twisted pendants change profile as they turn, from a broad rippled face to a slender edge. They hang vertically in the cascading versions and lie along a horizontal wave in others.\n\nThe gallery includes clear arrangements with amber and ruby tones, alongside turquoise versions."
+      "ru": "У огня нет постоянного контура. Изгиб подвески LC0623 напоминает язык пламени в тот миг, когда верхушка уже отклонилась, а основание ещё держит прежнее направление.\n\nВдоль подвески проходит несколько складок. При повороте одна собирается в тонкую линию, другая раскрывается широкой полосой. В рубиновых и янтарных оттенках читается жар, в бирюзе тот же изгиб напоминает течение воды.\n\nДнём складки отражают всё, что находится рядом. В световом исполнении вечером их освещает вставка G4 внутри элемента. У декоративной версии тот же рисунок проявляется в свете комнаты.",
+      "en": "A flame never keeps its outline for long. The curve of an LC0623 pendant catches the moment when the tip has bent aside while the base still follows its original course.\n\nSeveral folds run along the pendant. Turn it and one fold narrows to a line while another opens into a ribbon. Ruby and amber suggest heat. In turquoise the same curve recalls a current of water.\n\nBy day the folds reflect their surroundings. In the lighting version a G4 insert lights them from inside the element in the evening. The decorative version reveals the same folds in the light of the room.",
+      "de": "Eine Flamme behält ihren Umriss nur einen Augenblick. Die Biegung eines LC0623-Anhängers hält den Moment fest, in dem die Spitze schon zur Seite weicht und der Ansatz noch der ursprünglichen Richtung folgt.\n\nMehrere Falten laufen längs über den Anhänger. Beim Drehen verengt sich eine zur Linie, während eine andere zum Band wird. Rubinrot und Bernstein erinnern an Glut, Türkis an eine Wasserströmung.\n\nTagsüber spiegeln die Falten ihre Umgebung. Bei der beleuchteten Ausführung erhellt sie abends ein G4-Einsatz im Element. In der dekorativen Ausführung zeigt sich dieselbe Faltung im Raumlicht.",
+      "it": "Il contorno di una fiamma dura appena un istante. La curva del pendente LC0623 coglie il momento in cui la punta si è già piegata di lato e la base segue ancora la direzione iniziale.\n\nPiù pieghe percorrono la lunghezza del pendente. Con una rotazione una si assottiglia in una linea, un’altra si apre a nastro. Rubino e ambra suggeriscono il calore della brace. In turchese la stessa curva ricorda una corrente d’acqua.\n\nDi giorno le pieghe riflettono l’ambiente circostante. Nella versione luminosa un inserto G4 le illumina la sera dall’interno dell’elemento. La versione decorativa mostra lo stesso disegno alla luce della stanza.",
+      "fr": "Une flamme ne conserve jamais longtemps son contour. La courbe de LC0623 retient l’instant où sa pointe s’incline déjà alors que sa base suit encore la direction initiale.\n\nPlusieurs plis parcourent la suspension. En la tournant, un pli se réduit à un trait tandis qu’un autre s’ouvre en ruban. Le rubis et l’ambre évoquent la braise. En turquoise, la même courbe suggère un courant d’eau.\n\nLe jour, les plis reflètent ce qui les entoure. Le soir, dans la version lumineuse, un insert G4 les éclaire depuis l’intérieur de l’élément. La version décorative révèle le même dessin sous la lumière ambiante.",
+      "es": "El contorno de una llama apenas dura un instante. La curva del colgante LC0623 recoge el momento en que la punta ya se ha inclinado y la base conserva su dirección inicial.\n\nVarios pliegues recorren el colgante. Al girarlo, uno se estrecha hasta formar una línea y otro se abre en una banda. El rubí y el ámbar sugieren el calor de las brasas. En turquesa, la misma curva recuerda una corriente de agua.\n\nDe día los pliegues reflejan el entorno. En la versión luminosa, un inserto G4 los ilumina de noche desde el interior del elemento. En la decorativa, el mismo dibujo aparece con la luz de la estancia.",
+      "vi": "Đường nét một ngọn lửa chỉ tồn tại trong chốc lát. Độ cong của chi tiết LC0623 giữ lại khoảnh khắc đầu lửa vừa nghiêng sang bên trong khi chân lửa còn theo hướng cũ.\n\nNhiều nếp gấp chạy dọc chi tiết. Xoay nhẹ, một nếp thu lại thành đường mảnh còn nếp bên cạnh mở rộng như dải ruy băng. Sắc ruby và hổ phách gợi hơi nóng. Trong màu ngọc lam, cùng đường cong ấy lại gợi dòng nước.\n\nBan ngày, các nếp phản chiếu cảnh vật xung quanh. Ở phiên bản chiếu sáng, cụm G4 đặt trong chi tiết rọi lên các nếp gấp khi đêm xuống. Ở phiên bản trang trí, những đường nét ấy hiện lên nhờ ánh sáng trong phòng.",
+      "ar": "لا يحتفظ اللهب بمحيط ثابت. يلتقط انحناء القطعة LC0623 اللحظة التي يميل فيها رأس اللسان جانباً فيما يظل أسفله على اتجاهه الأول.\n\nتمتد عدة طيات بطول القطعة. عند تدويرها تضيق إحداها إلى خط وتنبسط أخرى إلى شريط. يوحي الياقوتي والعنبري بحرارة الجمر، أما الانحناء نفسه بلون الفيروز فيذكّر بتيار الماء.\n\nنهاراً تعكس الطيات ما يحيط بها. وفي النسخة المضيئة تنيرها مساءً وحدة G4 مركبة داخل القطعة. أما النسخة الزخرفية فتُظهر الطيات نفسها بضوء الغرفة."
     },
     "where_it_works": {
-      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
-      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+      "ru": "В гостиной или баре для цветных подвесок стоит оставить в поле зрения и свободный фон, чтобы были видны отдельные изгибы.",
+      "en": "In a living room or bar a stretch of plain background gives the eye room to follow the bends in individual coloured pendants.",
+      "de": "In einem Wohnzimmer oder einer Bar gibt ein Stück ruhiger Hintergrund den einzelnen farbigen Windungen Raum.",
+      "it": "In un soggiorno o in un bar uno sfondo libero dietro i pendenti colorati aiuta a seguire le singole curve.",
+      "fr": "Dans un salon ou un bar, un pan de mur dégagé derrière les pièces colorées permet de suivre leurs courbes.",
+      "es": "En un salón o un bar, un espacio despejado detrás de las piezas de color permite seguir sus curvas una a una.",
+      "vi": "Trong phòng khách hoặc quầy bar, một khoảng nền thoáng phía sau các chi tiết màu giúp mắt theo được từng đường uốn.",
+      "ar": "في غرفة جلوس أو عند منضدة مشروبات، يتيح ترك خلفية هادئة وراء القطع الملونة تتبع انحناء كل قطعة."
     },
     "style": {
-      "ru": "Спиральные формы и цветные прозрачные поверхности.",
-      "en": "Twisting forms and translucent colour."
+      "ru": "Экспрессионистская пластика. Движение огня передаёт одна вытянутая форма, скрученная вокруг своей оси.",
+      "en": "An expressionist study of movement. A single elongated form twists about its axis to suggest a flame.",
+      "de": "Expressionistische Formgebung. Eine einzige lang gestreckte, um ihre Achse gedrehte Form deutet die Bewegung des Feuers an.",
+      "it": "Una ricerca plastica di carattere espressionista. Una forma allungata avvolta sul proprio asse suggerisce il movimento del fuoco.",
+      "fr": "Une recherche de mouvement proche de la sculpture expressionniste. Une seule forme allongée, enroulée autour de son axe, évoque le feu.",
+      "es": "Una escultura de sensibilidad expresionista. Una forma alargada que gira sobre su eje sugiere el movimiento del fuego.",
+      "vi": "Điêu khắc mang tinh thần biểu hiện. Một hình thuôn dài xoắn quanh trục gợi chuyển động của ngọn lửa.",
+      "ar": "تشكيل تعبيري. يوحي شكل ممدود يلتف حول محوره بحركة النار."
     },
     "made_to_order": {
-      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
-      "en": "The overall dimensions and suspension heights are specified for each project."
+      "ru": "Оттенки, поворот подвесок и исполнение со вставкой G4 или без неё выбирают под проект.",
+      "en": "Colours, pendant angles and versions with or without G4 inserts are selected for the project.",
+      "de": "Farben, Drehwinkel und die Ausführung mit oder ohne G4-Einsatz werden für das Projekt festgelegt.",
+      "it": "Tonalità, rotazione dei pendenti e versione con o senza inserto G4 sono definite per il progetto.",
+      "fr": "Les teintes, la rotation des éléments et l’exécution avec ou sans insert G4 sont choisies pour le projet.",
+      "es": "Los tonos, el giro de los colgantes y la versión con o sin inserto G4 se eligen para el proyecto.",
+      "vi": "Sắc độ, góc xoay và phiên bản có hoặc không có cụm G4 được lựa chọn cho dự án.",
+      "ar": "تُختار الدرجات اللونية وزوايا القطع والتنفيذ بوحدة G4 أو من دونها لكل مشروع."
     },
     "snippet": {
-      "ru": "Закрученные подвески меняют силуэт при повороте: широкая волнистая поверхность сужается до тонкой кромки.",
-      "en": "The twisted pendants change profile as they turn, from a broad rippled face to a slender edge. They hang vertically in the cascading versions and lie along a…"
+      "ru": "У огня нет постоянного контура. Изгиб подвески LC0623 напоминает язык пламени в тот миг, когда верхушка уже отклонилась, а основание ещё держит прежнее направление.",
+      "en": "A flame never keeps its outline for long. The curve of an LC0623 pendant catches the moment when the tip has bent aside while the base still follows its original…",
+      "de": "Eine Flamme behält ihren Umriss nur einen Augenblick. Die Biegung eines LC0623-Anhängers hält den Moment fest, in dem die Spitze schon zur Seite weicht und der…",
+      "it": "Il contorno di una fiamma dura appena un istante. La curva del pendente LC0623 coglie il momento in cui la punta si è già piegata di lato e la base segue ancora la…",
+      "fr": "Une flamme ne conserve jamais longtemps son contour. La courbe de LC0623 retient l’instant où sa pointe s’incline déjà alors que sa base suit encore la direction…",
+      "es": "El contorno de una llama apenas dura un instante. La curva del colgante LC0623 recoge el momento en que la punta ya se ha inclinado y la base conserva su dirección…",
+      "vi": "Đường nét một ngọn lửa chỉ tồn tại trong chốc lát. Độ cong của chi tiết LC0623 giữ lại khoảnh khắc đầu lửa vừa nghiêng sang bên trong khi chân lửa còn theo hướng cũ.",
+      "ar": "لا يحتفظ اللهب بمحيط ثابت. يلتقط انحناء القطعة LC0623 اللحظة التي يميل فيها رأس اللسان جانباً فيما يظل أسفله على اتجاهه الأول. تمتد عدة طيات بطول القطعة."
     }
   },
   {
@@ -96,12 +1251,12 @@
     "type": {
       "ru": "Световая композиция",
       "en": "Lighting composition",
-      "de": null,
-      "it": null,
-      "fr": null,
-      "es": null,
-      "vi": null,
-      "ar": null
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
     },
     "urls": {
       "ru": "https://vargov.ru/catalog/lc0621",
@@ -135,24 +1290,54 @@
     "awards": [],
     "in_stock_elements": [],
     "description": {
-      "ru": "Свет проходит через продольные прорези в белом керамическом корпусе каждой подвески. Золотистая фурнитура выполнена из металла. Между ними на тонких подвесах расположены небольшие сферы.\n\nВ широких композициях овалы выстраиваются плавной дугой. В каскадных вариантах нижние элементы сходятся к центру.",
-      "en": "Light shines through long openings in the white ceramic body of each pendant. The gold-coloured fittings are metal. Small spheres hang in the gaps between them.\n\nIn the wider arrangements the ovals trace a gentle arc. In the cascading versions the lowest pendants draw together towards the centre."
+      "ru": "Маленький фонарь узнаётся по чередованию стенки и светлого проёма. У LC0621 белые керамические рёбра огибают вытянутую сердцевину. Между ними остаются длинные окна, через которые виден свет.\n\nЗолотистая металлическая фурнитура и небольшие сферы перекликаются округлой формой. Рядом с ними особенно хорошо видны сужения белого корпуса и выемки по краям окон.\n\nДнём глаз следует за очертанием белых рёбер. Вечером лента внутри подсвечивает края проёмов. Когда смотришь сбоку, одно окно скрывается за ребром и открывается соседнее.",
+      "en": "A lantern can be recognised by the way a wall alternates with a lighted opening. On LC0621, white ceramic ribs curve around an elongated centre, leaving tall windows through which the light is visible.\n\nGold-toned metal fittings echo the small spheres. These rounded details draw attention to the narrowing of the white body and the notches along its windows.\n\nIn daylight the eye follows the ceramic ribs. In the evening a strip inside lights the edges of each opening. As you move to the side, one window disappears behind a rib and another comes into view.",
+      "de": "Eine Laterne erkennt man am Wechsel von Wand und lichter Öffnung. Bei LC0621 umschließen weiße Keramikrippen eine längliche Mitte. Dazwischen bleiben hohe Fenster, durch die Licht fällt.\n\nDie goldfarbenen Metallbeschläge greifen die Rundung der kleinen Kugeln auf. Neben ihnen fallen die Verjüngung des weißen Körpers und die Aussparungen an den Fensterrändern auf.\n\nTagsüber folgt der Blick dem Umriss der Rippen. Abends beleuchtet ein Lichtband im Inneren die Kanten der Öffnungen. Von der Seite verschwindet ein Fenster hinter einer Rippe, und das nächste kommt zum Vorschein.",
+      "it": "Una lanterna si riconosce dall’alternanza di parete e apertura luminosa. In LC0621 nervature di ceramica bianca avvolgono un centro allungato. Fra di esse restano alte finestre da cui passa la luce.\n\nGli elementi di metallo dorato riprendono la rotondità delle piccole sfere. Accanto a queste forme si notano il restringimento del corpo bianco e gli incavi lungo i bordi delle finestre.\n\nDi giorno lo sguardo segue il contorno delle nervature. Di sera una striscia luminosa interna accende i bordi delle aperture. Spostandosi di lato, una finestra scompare dietro una nervatura e si apre la successiva.",
+      "fr": "Une lanterne se reconnaît à l’alternance d’une paroi et d’une ouverture éclairée. Sur LC0621, des nervures en céramique blanche enveloppent un centre allongé. De hautes fenêtres laissent passer la lumière entre elles.\n\nLes pièces de métal doré répondent aux petites sphères par leurs courbes. À côté de ces rondeurs se dessinent le resserrement du corps blanc et les encoches au bord des fenêtres.\n\nLe jour, l’œil suit la ligne des nervures. Le soir, un ruban lumineux intérieur éclaire le bord des ouvertures. De côté, une fenêtre passe derrière une nervure et la suivante se découvre.",
+      "es": "Un farol se reconoce por la alternancia de pared y abertura iluminada. En LC0621 unas nervaduras de cerámica blanca rodean un centro alargado. Entre ellas quedan ventanas altas por las que asoma la luz.\n\nLos herrajes de metal dorado repiten la redondez de las pequeñas esferas. A su lado destacan el estrechamiento del cuerpo blanco y las muescas en los bordes de las ventanas.\n\nDe día la mirada sigue la línea de las nervaduras. De noche una tira luminosa interior perfila los huecos. Al moverse hacia un lado, una ventana queda tras una nervadura y se descubre la siguiente.",
+      "vi": "Một chiếc đèn lồng dễ nhận ra nhờ các mảng vỏ xen với những ô sáng. Ở LC0621, những gân gốm trắng ôm lấy phần giữa thuôn dài. Ánh sáng hiện qua các ô cửa cao nằm giữa những gân ấy.\n\nPhụ kiện kim loại sắc vàng có đường cong tương ứng với các quả cầu nhỏ. Cạnh những nét tròn đó, phần thắt của thân trắng và các khía trên mép ô cửa hiện lên rõ hơn.\n\nBan ngày, mắt lần theo đường viền của các gân gốm. Buổi tối, dải đèn bên trong chiếu sáng mép các ô. Bước sang bên, một ô khuất sau gân và ô bên cạnh lại lộ ra.",
+      "ar": "يُعرف الفانوس من تعاقب الجدار والفتحة المضيئة. في LC0621 تحيط أضلاع من الخزف الأبيض بقلب مستطيل، وتبقى بينها نوافذ طويلة يمر عبرها الضوء.\n\nتردد القطع المعدنية الذهبية اللون استدارة الكرات الصغيرة. ويبرز بجوارها تضيق الجسم الأبيض والتجاويف على حواف النوافذ.\n\nنهاراً تتبع العين محيط الأضلاع. ومساءً يضيء شريط داخلي حواف الفتحات. ومع التحرك جانباً تختفي نافذة خلف ضلع وتظهر النافذة التي تليها."
     },
     "where_it_works": {
-      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
-      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+      "ru": "В столовой фонари хорошо видны с любой стороны стола. В высоком холле ритм светлых окон читается с нижнего этажа.",
+      "en": "In a dining room the lanterns can be seen from every side of the table. In a tall entrance hall the rhythm of their windows can be read from the floor below.",
+      "de": "Im Esszimmer sind die Laternen von allen Tischseiten sichtbar. In einer hohen Eingangshalle lässt sich der Rhythmus ihrer Fenster vom Geschoss darunter ablesen.",
+      "it": "In una sala da pranzo le lanterne sono visibili da ogni lato del tavolo. In un atrio alto le loro finestre si leggono anche dal piano inferiore.",
+      "fr": "Dans une salle à manger, les lanternes se voient de tous les côtés de la table. Dans un hall élevé, leurs fenêtres se lisent depuis le niveau inférieur.",
+      "es": "En un comedor los faroles se ven desde cualquier lado de la mesa. En un vestíbulo alto se aprecia el ritmo de sus ventanas desde la planta inferior.",
+      "vi": "Trong phòng ăn có thể ngắm đèn từ mọi phía quanh bàn. Ở sảnh cao, nhịp các ô sáng vẫn nhìn rõ từ tầng dưới.",
+      "ar": "في غرفة الطعام تُرى الفوانيس من جوانب الطاولة كلها. وفي بهو مرتفع يمكن تبيّن إيقاع نوافذها من الطابق الأسفل."
     },
     "style": {
-      "ru": "Овальные контуры, продольные прорези и контрастные округлые детали.",
-      "en": "Oval outlines, long openings and contrasting rounded details."
+      "ru": "Архитектурная миниатюра. Корпус фонаря устроен как маленькая галерея с простенками и проёмами, сквозь которые видно внутрь.",
+      "en": "Architecture in miniature. The lantern body resembles a small gallery whose piers frame glimpses of the interior.",
+      "de": "Architektur im Kleinen. Mit ihren Pfeilern und Durchblicken erinnert die Laterne an einen kleinen Laubengang.",
+      "it": "Architettura in miniatura. Il corpo della lanterna forma una piccola galleria di pilastri e aperture che lasciano intravedere l’interno.",
+      "fr": "Une architecture en miniature. Les parois et les ouvertures de la lanterne forment une petite galerie qui laisse entrevoir son intérieur.",
+      "es": "Arquitectura en miniatura. El cuerpo del farol forma una pequeña galería de pilares y vanos que dejan ver su interior.",
+      "vi": "Kiến trúc thu nhỏ. Thân đèn như một hành lang nhỏ với trụ và khoảng mở để nhìn vào bên trong.",
+      "ar": "عمارة مصغرة. يشبه جسم الفانوس رواقاً صغيراً له أكتاف وفتحات تسمح بالنظر إلى الداخل."
     },
     "made_to_order": {
-      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
-      "en": "The overall dimensions and suspension heights are specified for each project."
+      "ru": "Количество фонарей, интервалы между ними и высоту подвеса подбираем под помещение.",
+      "en": "The number of lanterns, their spacing and suspension heights are tailored to the room.",
+      "de": "Anzahl, Abstände und Abhängehöhen der Laternen werden auf den Raum abgestimmt.",
+      "it": "Numero delle lanterne, distanze e altezze di sospensione si adattano all’ambiente.",
+      "fr": "Le nombre de lanternes, leurs intervalles et leurs hauteurs sont adaptés au lieu.",
+      "es": "El número de faroles, los intervalos y las alturas de suspensión se adaptan a la estancia.",
+      "vi": "Số lượng đèn, khoảng cách và cao độ treo được điều chỉnh theo căn phòng.",
+      "ar": "يُحدد عدد الفوانيس والمسافات بينها وارتفاعاتها بحسب المكان."
     },
     "snippet": {
-      "ru": "Свет проходит через продольные прорези в белом керамическом корпусе каждой подвески. Золотистая фурнитура выполнена из металла.",
-      "en": "Light shines through long openings in the white ceramic body of each pendant. The gold-coloured fittings are metal. Small spheres hang in the gaps between them."
+      "ru": "Маленький фонарь узнаётся по чередованию стенки и светлого проёма. У LC0621 белые керамические рёбра огибают вытянутую сердцевину.",
+      "en": "A lantern can be recognised by the way a wall alternates with a lighted opening. On LC0621, white ceramic ribs curve around an elongated centre, leaving tall…",
+      "de": "Eine Laterne erkennt man am Wechsel von Wand und lichter Öffnung. Bei LC0621 umschließen weiße Keramikrippen eine längliche Mitte.",
+      "it": "Una lanterna si riconosce dall’alternanza di parete e apertura luminosa. In LC0621 nervature di ceramica bianca avvolgono un centro allungato.",
+      "fr": "Une lanterne se reconnaît à l’alternance d’une paroi et d’une ouverture éclairée. Sur LC0621, des nervures en céramique blanche enveloppent un centre allongé.",
+      "es": "Un farol se reconoce por la alternancia de pared y abertura iluminada. En LC0621 unas nervaduras de cerámica blanca rodean un centro alargado.",
+      "vi": "Một chiếc đèn lồng dễ nhận ra nhờ các mảng vỏ xen với những ô sáng. Ở LC0621, những gân gốm trắng ôm lấy phần giữa thuôn dài.",
+      "ar": "يُعرف الفانوس من تعاقب الجدار والفتحة المضيئة. في LC0621 تحيط أضلاع من الخزف الأبيض بقلب مستطيل، وتبقى بينها نوافذ طويلة يمر عبرها الضوء."
     }
   },
   {
@@ -166,12 +1351,12 @@
     "type": {
       "ru": "Световая композиция",
       "en": "Lighting composition",
-      "de": null,
-      "it": null,
-      "fr": null,
-      "es": null,
-      "vi": null,
-      "ar": null
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
     },
     "urls": {
       "ru": "https://vargov.ru/catalog/lc0620",
@@ -241,24 +1426,54 @@
     "awards": [],
     "in_stock_elements": [],
     "description": {
-      "ru": "У каждого подвесного листа резной контур с острыми лопастями, как у клёна. В декоративных вариантах листья подвешены без источников света. В световых исполнениях между листьями видны светящиеся точки.\n\nСреди вариантов есть сочетания прозрачных и золотистых листьев, белые композиции и цветные с зелёными и красными листьями.",
-      "en": "The pointed lobes of each pendant trace the outline of a maple leaf. In the decorative versions, the leaves hang without light sources. In the illuminated versions, points of light appear between the leaves.\n\nFinishes shown include clear and gold-toned leaves, white arrangements, and a combination of green and red."
+      "ru": "У кленового листа узнаваемый силуэт даже в тот миг, когда ветер поворачивает его боком. У листьев LC0620 острые лопасти отходят от середины в разные стороны. Вблизи заметен изгиб каждой из них.\n\nБелые листья дают плотный силуэт. Сквозь прозрачные видны кончики соседних листьев. В цветном исполнении зелёные и красные листья напоминают крону в тот короткий срок, когда осень только началась.\n\nДнём свет из окна очерчивает резные края. Декоративное исполнение собирает свет комнаты. В световом между листьями отдельно подвешены диоды G4, и вечером каждая такая точка освещает листья вокруг себя.",
+      "en": "A maple leaf keeps its distinctive outline even as the wind turns it edge-on. The pointed lobes of each LC0620 leaf spread from its centre. Close up, each has a curve of its own.\n\nWhite leaves form solid silhouettes. Through the clear ones you can see the tips of leaves beyond. Red and green together recall a tree in the first days of autumn.\n\nWindow light traces the cut edges by day. The decorative version catches the light of the room. In the lighting version, G4 LEDs hang separately among the leaves, each picking out the ones closest to it in the evening.",
+      "de": "Ein Ahornblatt behält seinen unverkennbaren Umriss, selbst wenn der Wind es seitlich dreht. Bei LC0620 spreizen sich die spitzen Blattlappen von der Mitte aus. Aus der Nähe sieht man, wie sich jeder einzeln biegt.\n\nWeiße Blätter ergeben eine geschlossene Silhouette. Durch klare Blätter scheinen die Spitzen dahinter hindurch. Rot und Grün zusammen erinnern an eine Baumkrone zu Herbstbeginn.\n\nTagsüber zeichnet das Fensterlicht die eingeschnittenen Ränder nach. Die dekorative Ausführung fängt das Licht des Raums ein. Bei der beleuchteten Variante hängen G4-LEDs einzeln zwischen den Blättern und erhellen abends jeweils die Blätter in ihrer Nähe.",
+      "it": "Una foglia d’acero conserva il proprio profilo anche quando il vento la gira di taglio. In LC0620 i lobi appuntiti si aprono dal centro. Da vicino si distingue la curvatura di ciascuno.\n\nLe foglie bianche danno sagome piene. Attraverso quelle trasparenti si vedono le punte delle foglie vicine. Insieme, il rosso e il verde ricordano la chioma di un albero all’inizio dell’autunno.\n\nDi giorno la luce della finestra disegna i bordi incisi. La versione decorativa raccoglie la luce della stanza. In quella luminosa, LED G4 sospesi singolarmente tra le foglie illuminano la sera quelle più vicine.",
+      "fr": "Une feuille d’érable garde sa silhouette reconnaissable même lorsque le vent la tourne de profil. Sur LC0620, les lobes pointus s’écartent du centre. De près, chacun présente sa courbure propre.\n\nLes feuilles blanches forment des silhouettes pleines. Au travers des feuilles claires apparaissent les pointes de leurs voisines. Les rouges et les vertes réunies évoquent la ramure d’un arbre au début de l’automne.\n\nLe jour, la lumière de la fenêtre suit les découpes. La version décorative capte l’éclairage de la pièce. Dans la version lumineuse, des LED G4 suspendues séparément parmi les feuilles éclairent le soir celles qui les entourent.",
+      "es": "Una hoja de arce conserva su silueta incluso cuando el viento la pone de canto. En LC0620 los lóbulos puntiagudos se abren desde el centro de la hoja. De cerca se distingue la curva de cada uno.\n\nLas hojas blancas dibujan siluetas compactas. A través de las transparentes asoman las puntas de las hojas vecinas. Rojas y verdes reunidas recuerdan la copa de un árbol al comienzo del otoño.\n\nDe día la luz de la ventana perfila los bordes recortados. La versión decorativa recoge la luz de la estancia. En la luminosa, los LED G4 cuelgan por separado entre las hojas e iluminan de noche las que tienen más cerca.",
+      "vi": "Chiếc lá phong vẫn giữ nét riêng ngay cả khi gió xoay nó nghiêng đi. Ở LC0620, các thùy nhọn tỏa từ giữa lá. Nhìn gần sẽ thấy mỗi thùy uốn theo một đường cong riêng.\n\nLá trắng tạo bóng hình đặc. Qua lá trong có thể thấy đầu nhọn của những lá phía sau. Các lá đỏ và xanh đứng cạnh nhau gợi một tán cây vừa chớm vào thu.\n\nBan ngày, ánh cửa sổ viền theo các mép xẻ. Phiên bản trang trí đón ánh sáng sẵn có trong phòng. Ở phiên bản chiếu sáng, các đèn LED G4 treo riêng giữa tán lá và rọi sáng những lá gần nhất khi trời tối.",
+      "ar": "تظل ورقة القيقب معروفة من محيطها حتى حين تديرها الريح على جانبها. وفي LC0620 تتشعب الفصوص المدببة من وسط الورقة. وعن قرب يظهر انحناء كل فص على حدة.\n\nللأوراق البيضاء ظلال محددة ومصمتة. ومن خلال الأوراق الشفافة تلوح أطراف الأوراق المجاورة. ويستحضر اجتماع الأخضر والأحمر تاج شجرة في مطلع الخريف.\n\nنهاراً يتتبع ضوء النافذة الحواف المفصصة. تلتقط النسخة الزخرفية ضوء الغرفة. وفي النسخة المضيئة تتدلى مصابيح G4 LED منفردة بين الأوراق، فيضيء كل منها أقرب الأوراق إليه مساءً."
     },
     "where_it_works": {
-      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
-      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+      "ru": "У окна в гостиной листья хорошо рассматривать на просвет. В лестничном холле их резной контур виден и снизу, и почти в профиль.",
+      "en": "By a living-room window the leaves can be viewed against the light. In a stair hall their outlines can be seen from below and almost in profile.",
+      "de": "Am Wohnzimmerfenster lassen sich die Blätter im Gegenlicht betrachten. Im Treppenhaus sind ihre Umrisse von unten und fast im Profil sichtbar.",
+      "it": "Accanto a una finestra del soggiorno le foglie si osservano in controluce. In un vano scala i loro contorni si vedono dal basso e quasi di profilo.",
+      "fr": "Près d’une fenêtre de salon, on observe les feuilles à contre-jour. Dans un escalier, on distingue leurs découpes par-dessous et presque de profil.",
+      "es": "Junto a la ventana de un salón las hojas se observan a contraluz. En una escalera se aprecian sus contornos desde abajo y casi de perfil.",
+      "vi": "Bên cửa sổ phòng khách, có thể ngắm lá trong ánh sáng xuyên qua. Trong sảnh thang, các mép xẻ hiện rõ cả từ phía dưới lẫn khi nhìn gần như ngang cạnh.",
+      "ar": "قرب نافذة غرفة الجلوس يمكن النظر إلى الأوراق والضوء يمر خلالها. وفي الدرج تُرى حوافها من أسفل ومن زاوية جانبية."
     },
     "style": {
-      "ru": "Ботанические формы с чётко очерченными лопастями листьев.",
-      "en": "Botanical forms with sharply defined leaf lobes."
+      "ru": "Ботаническая скульптура в традиции модерна. Для узнавания клёна здесь достаточно одного листа и характерного разреза между лопастями.",
+      "en": "Botanical sculpture in the Art Nouveau tradition. One leaf and the distinctive cuts between its lobes suffice to suggest a maple.",
+      "de": "Botanische Skulptur in der Tradition des Jugendstils. Ein einzelnes Blatt und die charakteristischen Einschnitte genügen, um den Ahorn zu erkennen.",
+      "it": "Scultura botanica nella tradizione del Liberty. Bastano una foglia e le incisioni fra i suoi lobi per richiamare l’acero.",
+      "fr": "Une sculpture botanique dans la tradition de l’Art nouveau. Une seule feuille et ses échancrures caractéristiques suffisent à évoquer l’érable.",
+      "es": "Escultura botánica en la tradición del modernismo. Una sola hoja y los cortes entre sus lóbulos bastan para evocar el arce.",
+      "vi": "Điêu khắc thực vật theo tinh thần Art Nouveau. Chỉ một chiếc lá cùng những khe xẻ đặc trưng cũng đủ gợi ra cây phong.",
+      "ar": "نحت نباتي على نهج الفن الجديد. تكفي ورقة واحدة وشقوقها المميزة بين الفصوص لاستحضار شجرة القيقب."
     },
     "made_to_order": {
-      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
-      "en": "The overall dimensions and suspension heights are specified for each project."
+      "ru": "Цвет листьев, их расположение и исполнение со светом или без него выбирают под проект.",
+      "en": "Leaf colours, arrangement and the choice of a lit or decorative version are made for each project.",
+      "de": "Blattfarben, Anordnung und beleuchtete oder dekorative Ausführung werden für das Projekt gewählt.",
+      "it": "Colori, disposizione e versione luminosa o decorativa si scelgono per il progetto.",
+      "fr": "Les couleurs, la disposition et le choix d’une version décorative ou lumineuse se définissent pour le projet.",
+      "es": "Los colores, la disposición y la versión decorativa o luminosa se eligen para el proyecto.",
+      "vi": "Màu lá, cách sắp xếp và lựa chọn phiên bản chiếu sáng hay trang trí được xác định theo công trình.",
+      "ar": "تُختار ألوان الأوراق وتوزيعها والنسخة الزخرفية أو المضيئة وفق المشروع."
     },
     "snippet": {
-      "ru": "У каждого подвесного листа резной контур с острыми лопастями, как у клёна. В декоративных вариантах листья подвешены без источников света.",
-      "en": "The pointed lobes of each pendant trace the outline of a maple leaf. In the decorative versions, the leaves hang without light sources."
+      "ru": "У кленового листа узнаваемый силуэт даже в тот миг, когда ветер поворачивает его боком. У листьев LC0620 острые лопасти отходят от середины в разные стороны.",
+      "en": "A maple leaf keeps its distinctive outline even as the wind turns it edge-on. The pointed lobes of each LC0620 leaf spread from its centre.",
+      "de": "Ein Ahornblatt behält seinen unverkennbaren Umriss, selbst wenn der Wind es seitlich dreht. Bei LC0620 spreizen sich die spitzen Blattlappen von der Mitte aus.",
+      "it": "Una foglia d’acero conserva il proprio profilo anche quando il vento la gira di taglio. In LC0620 i lobi appuntiti si aprono dal centro.",
+      "fr": "Une feuille d’érable garde sa silhouette reconnaissable même lorsque le vent la tourne de profil. Sur LC0620, les lobes pointus s’écartent du centre.",
+      "es": "Una hoja de arce conserva su silueta incluso cuando el viento la pone de canto. En LC0620 los lóbulos puntiagudos se abren desde el centro de la hoja.",
+      "vi": "Chiếc lá phong vẫn giữ nét riêng ngay cả khi gió xoay nó nghiêng đi. Ở LC0620, các thùy nhọn tỏa từ giữa lá. Nhìn gần sẽ thấy mỗi thùy uốn theo một đường cong riêng.",
+      "ar": "تظل ورقة القيقب معروفة من محيطها حتى حين تديرها الريح على جانبها. وفي LC0620 تتشعب الفصوص المدببة من وسط الورقة. وعن قرب يظهر انحناء كل فص على حدة."
     }
   },
   {
@@ -272,12 +1487,12 @@
     "type": {
       "ru": "Световая композиция",
       "en": "Lighting composition",
-      "de": null,
-      "it": null,
-      "fr": null,
-      "es": null,
-      "vi": null,
-      "ar": null
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
     },
     "urls": {
       "ru": "https://vargov.ru/catalog/lc0619",
@@ -311,24 +1526,54 @@
     "awards": [],
     "in_stock_elements": [],
     "description": {
-      "ru": "На каждом подвесе несколько гранёных деталей собраны в вертикальную цепочку. Между широкими гранями видны узкие золотистые перемычки.\n\nКремовые, светло-зелёные и охристые оттенки повторяются на разных высотах. В галерее есть вытянутые по горизонтали композиции и каскады, сходящиеся книзу.",
-      "en": "Each pendant is a vertical stack of faceted pieces with narrow gold-toned joins between the wider faces.\n\nCream, pale green and ochre repeat at different heights. The gallery includes wide arrangements and cascades that taper towards a low point."
+      "ru": "В Японии под карнизами домов можно увидеть дождевые цепи кусари-дои. Вода с крыши стекает по ним из чашечки в чашечку. Именно такую цепь увидел в Японии автор LC0619. В подвеске он сохранил ритм чашечек, по которым глаз следует сверху вниз.\n\nЧашечки с волнистыми краями соединены золотистыми дужками. По складчатым бокам проходят полосы тени. Кремовый, бледно-зелёный и охристый оттенки помогают различить каждое звено.\n\nДнём хорошо видны дужки и отдельные складки. Вечером свет собирается у донышка каждой чашечки. Взгляд переходит от одного светлого донышка к другому, повторяя путь дождевой воды.",
+      "en": "In Japan rain chains known as kusari-doi hang from the eaves, guiding water from the roof down a succession of cups. The designer of LC0619 saw one in Japan. Its rhythm survives in the pendant, where the eye follows the cups from top to bottom.\n\nCups with scalloped rims are joined by little gold-toned loops. The folds in their sides hold narrow bands of shade. Cream, pale green and ochre distinguish one link from the next.\n\nDaylight brings out the loops and folds. In the evening light gathers at the bottom of each cup. The eye travels from one lit base to the next, tracing the path of rainwater.",
+      "de": "In Japan hängen Regenketten, sogenannte Kusari-doi, unter den Dachtraufen. Sie leiten das Wasser vom Dach von Schälchen zu Schälchen. Eine solche Kette sah der Entwerfer von LC0619 in Japan. Ihr Rhythmus lebt in den Anhängern weiter, denen das Auge von oben nach unten folgt.\n\nKleine goldfarbene Bügel verbinden die Schälchen mit ihren gewellten Rändern. In den Falten der Seitenwände liegen schmale Schatten. Creme, blasses Grün und Ocker heben jedes Glied hervor.\n\nTagsüber sind die Bügel und Falten gut zu sehen. Abends sammelt sich Licht am Boden jedes Schälchens. Der Blick wandert von einem hellen Boden zum nächsten und folgt so dem Weg des Regenwassers.",
+      "it": "In Giappone sotto le gronde si appendono catene per la pioggia chiamate kusari-doi. L’acqua del tetto vi scende da una coppetta all’altra. L’autore di LC0619 ne ha vista una in Giappone e ne ha ripreso il ritmo che accompagna lo sguardo dall’alto in basso.\n\nPiccoli archetti dorati collegano le coppette dai bordi ondulati. Le pieghe dei fianchi trattengono sottili strisce d’ombra. Il crema, il verde pallido e l’ocra aiutano a distinguere ogni anello della catena.\n\nDi giorno si leggono bene gli archetti e le pieghe. Di sera la luce si raccoglie sul fondo di ciascuna coppetta. L’occhio passa da un fondo luminoso all’altro lungo il percorso della pioggia.",
+      "fr": "Au Japon, des chaînes de pluie appelées kusari-doi pendent sous les avant-toits. L’eau du toit y descend de coupelle en coupelle. L’auteur de LC0619 en a vu une au Japon et a repris ce rythme qui conduit le regard de haut en bas.\n\nDe petites anses dorées relient les coupelles aux bords festonnés. Les plis de leurs flancs retiennent de minces bandes d’ombre. Le crème, le vert pâle et l’ocre distinguent chaque maillon.\n\nLe jour, les anses et les plis se dessinent nettement. Le soir, la lumière se concentre au fond de chaque coupelle. L’œil passe d’un fond lumineux à l’autre, suivant le chemin de la pluie.",
+      "es": "En Japón cuelgan de los aleros unas cadenas de lluvia llamadas kusari-doi. Por ellas baja el agua del tejado de una cazoleta a la siguiente. El autor de LC0619 vio una en Japón y trasladó al colgante ese ritmo que lleva la mirada de arriba abajo.\n\nPequeñas asas doradas unen las cazoletas de bordes ondulados. Los pliegues de sus costados retienen franjas de sombra. El crema, el verde pálido y el ocre distinguen cada eslabón.\n\nDe día se aprecian las asas y los pliegues. De noche la luz se reúne en el fondo de cada cazoleta. La mirada pasa de un fondo iluminado a otro y recorre el camino de la lluvia.",
+      "vi": "Ở Nhật Bản, dưới mái hiên có những dây dẫn nước mưa gọi là kusari-doi. Nước từ mái chảy qua từng chiếc chén nhỏ nối tiếp nhau. Tác giả LC0619 đã thấy một dây như thế tại Nhật và giữ lại nhịp chén dẫn mắt nhìn từ trên xuống.\n\nNhững quai nhỏ ánh vàng nối các chén có vành lượn sóng. Thành chén gấp nếp giữ lại những dải bóng mảnh. Sắc kem, xanh lục nhạt và vàng đất giúp phân biệt từng mắt xích.\n\nBan ngày có thể thấy rõ các quai và nếp gấp. Buổi tối, ánh sáng đọng ở đáy từng chén. Ánh mắt đi từ đáy chén sáng này sang đáy chén kế tiếp, theo đúng đường nước mưa chảy.",
+      "ar": "تتدلى تحت حواف الأسقف في اليابان سلاسل للمطر تُعرف باسم «كوساري دوي» (kusari-doi). ينزل فيها ماء السقف من كأس صغيرة إلى التي تليها. رأى مصمم LC0619 إحدى هذه السلاسل في اليابان، واستعاد في القطعة إيقاع الكؤوس الذي تتبعه العين من أعلى إلى أسفل.\n\nتصل عرى صغيرة ذهبية اللون بين الكؤوس ذات الحواف المتموجة. تحتفظ ثنيات الجوانب بخطوط ضيقة من الظل، وتساعد الألوان الكريمية والخضراء الباهتة والمغرة على تمييز كل حلقة.\n\nنهاراً تظهر العرى والثنيات بوضوح. ومساءً يتجمع الضوء أسفل كل كأس. ينتقل البصر من قاع مضيء إلى آخر مقتفياً مسار ماء المطر."
     },
     "where_it_works": {
-      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
-      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+      "ru": "На лестнице чашечки можно рассматривать вблизи с разных площадок. В столовой вертикаль подвеса хорошо читается на фоне ровной стены.",
+      "en": "Stair landings bring the cups close to eye level. In a dining room a plain wall gives a clear view of each vertical chain.",
+      "de": "Auf einer Treppe lassen sich die Schälchen von verschiedenen Podesten aus der Nähe betrachten. Im Esszimmer zeichnet sich die senkrechte Kette vor einer ruhigen Wand gut ab.",
+      "it": "Dai pianerottoli di una scala le coppette si osservano da vicino. In una sala da pranzo la loro verticale risalta su una parete uniforme.",
+      "fr": "Les paliers d’un escalier permettent de voir les coupelles de près. Dans une salle à manger, un mur uni souligne la verticale d’une suspension.",
+      "es": "Desde los rellanos de una escalera pueden verse las cazoletas de cerca. En un comedor, una pared lisa destaca la vertical de cada colgante.",
+      "vi": "Từ các chiếu nghỉ cầu thang có thể ngắm chén ở cự ly gần. Trong phòng ăn, mảng tường phẳng làm nổi đường thẳng đứng của dây treo.",
+      "ar": "يمكن تأمل الكؤوس عن قرب من بسطات الدرج. وفي غرفة الطعام يظهر امتداد القطعة الرأسي أمام جدار بسيط."
     },
     "style": {
-      "ru": "Гранёные силуэты и чередование тёплых и холодных оттенков.",
-      "en": "Faceted silhouettes with alternating warm and cool tones."
+      "ru": "Мотив японской архитектуры перешёл в световую скульптуру. Открытая цепочка чашечек делает видимым то, что обычно скрыто в водостоке.",
+      "en": "A detail of Japanese architecture becomes light sculpture. The open chain of cups reveals the path usually concealed inside a downpipe.",
+      "de": "Ein Motiv japanischer Architektur wird zur Lichtskulptur. Die offene Kette macht den Weg sichtbar, den das Wasser sonst im Fallrohr nimmt.",
+      "it": "Un dettaglio dell’architettura giapponese diventa scultura luminosa. La catena aperta rende visibile il cammino che un pluviale normalmente nasconde.",
+      "fr": "Un détail de l’architecture japonaise devient sculpture lumineuse. La chaîne ouverte donne à voir le trajet que cache habituellement une descente d’eau.",
+      "es": "Un detalle de la arquitectura japonesa se convierte en escultura de luz. La cadena abierta muestra el recorrido que suele ocultar una bajante.",
+      "vi": "Một chi tiết kiến trúc Nhật Bản đi vào điêu khắc ánh sáng. Chuỗi chén để lộ đường đi của nước vốn thường ẩn bên trong ống thoát.",
+      "ar": "تفصيل من العمارة اليابانية يتحول إلى منحوتة ضوئية. تكشف سلسلة الكؤوس المفتوحة مسار الماء الذي يخفيه أنبوب التصريف عادة."
     },
     "made_to_order": {
-      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
-      "en": "The overall dimensions and suspension heights are specified for each project."
+      "ru": "Палитру, длину подвесок и их расположение определяем для каждого проекта.",
+      "en": "The palette, length of the pendants and their arrangement are chosen for the project.",
+      "de": "Palette, Länge der Anhänger und Anordnung werden für das Projekt gewählt.",
+      "it": "Palette, lunghezza dei pendenti e disposizione si definiscono per ciascun progetto.",
+      "fr": "La palette, la longueur des suspensions et leur disposition sont définies pour chaque projet.",
+      "es": "La paleta, la longitud de los colgantes y su disposición se definen para cada proyecto.",
+      "vi": "Bảng màu, chiều dài dây treo và cách bố trí được xác định cho từng công trình.",
+      "ar": "تُختار الألوان وأطوال القطع المعلّقة وتوزيعها لكل مشروع."
     },
     "snippet": {
-      "ru": "На каждом подвесе несколько гранёных деталей собраны в вертикальную цепочку. Между широкими гранями видны узкие золотистые перемычки.",
-      "en": "Each pendant is a vertical stack of faceted pieces with narrow gold-toned joins between the wider faces. Cream, pale green and ochre repeat at different heights."
+      "ru": "В Японии под карнизами домов можно увидеть дождевые цепи кусари-дои. Вода с крыши стекает по ним из чашечки в чашечку.",
+      "en": "In Japan rain chains known as kusari-doi hang from the eaves, guiding water from the roof down a succession of cups. The designer of LC0619 saw one in Japan.",
+      "de": "In Japan hängen Regenketten, sogenannte Kusari-doi, unter den Dachtraufen. Sie leiten das Wasser vom Dach von Schälchen zu Schälchen.",
+      "it": "In Giappone sotto le gronde si appendono catene per la pioggia chiamate kusari-doi. L’acqua del tetto vi scende da una coppetta all’altra.",
+      "fr": "Au Japon, des chaînes de pluie appelées kusari-doi pendent sous les avant-toits. L’eau du toit y descend de coupelle en coupelle.",
+      "es": "En Japón cuelgan de los aleros unas cadenas de lluvia llamadas kusari-doi. Por ellas baja el agua del tejado de una cazoleta a la siguiente.",
+      "vi": "Ở Nhật Bản, dưới mái hiên có những dây dẫn nước mưa gọi là kusari-doi. Nước từ mái chảy qua từng chiếc chén nhỏ nối tiếp nhau.",
+      "ar": "تتدلى تحت حواف الأسقف في اليابان سلاسل للمطر تُعرف باسم «كوساري دوي» (kusari-doi). ينزل فيها ماء السقف من كأس صغيرة إلى التي تليها."
     }
   },
   {
@@ -342,12 +1587,12 @@
     "type": {
       "ru": "Световая композиция",
       "en": "Lighting composition",
-      "de": null,
-      "it": null,
-      "fr": null,
-      "es": null,
-      "vi": null,
-      "ar": null
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
     },
     "urls": {
       "ru": "https://vargov.ru/catalog/lc0617",
@@ -382,24 +1627,54 @@
     "awards": [],
     "in_stock_elements": [],
     "description": {
-      "ru": "Кольца неправильной формы повёрнуты под разными углами. В одних ракурсах видны просветы между их краями, в других кольца выглядят узкими и вытянутыми.\n\nМежду прозрачными и янтарными кольцами висят небольшие отдельные светильники. Подвесы разной длины задают силуэт композиции.",
-      "en": "Irregular rings hang at different angles. Some face the viewer and reveal their open centres, while others turn edge-on.\n\nSmall individual lights hang between the clear and amber rings. The suspension lengths define the outline of each arrangement."
+      "ru": "Капля на воде оставляет круг. Здесь он будто успел застыть до того, как поверхность разгладилась. У каждого кольца неровный ободок, а в просвете остаётся виден фон.\n\nМежду кольцами висят гладкие шары. Рядом с ними особенно заметны складки на ободках. При взгляде сбоку круглое отверстие сужается, и кольцо кажется коротким росчерком.\n\nДнём складки дробят отражения на светлые и тёмные полосы. Вечером шары Ø85 мм светятся изнутри. Их свет отражается сразу в нескольких кольцах, как одна лампа в подвижной воде.",
+      "en": "A drop leaves a ring on water. Here the ripples seem to have set before the water could settle. Each ring has an uneven rim and a clear view through to the background.\n\nSmooth spheres hang between the rings and bring the folds in their rims into relief. Seen from the side, a round opening narrows until the ring looks like a short brushstroke.\n\nIn daylight the folds break reflections into light and dark bands. In the evening the Ø85 mm spheres glow from within. The same light can be seen in several rings, like a lamp reflected in moving water.",
+      "de": "Ein Tropfen hinterlässt einen Kreis auf dem Wasser. Hier scheinen die Wellen erstarrt zu sein, ehe sich das Wasser glätten konnte. Jeder Ring hat einen unregelmäßigen Rand und gibt den Blick auf den Hintergrund frei.\n\nZwischen den Ringen hängen glatte Kugeln. Neben ihnen treten die Falten der Ringränder deutlich hervor. Von der Seite verengt sich die runde Öffnung, bis der Ring wie ein kurzer Pinselstrich aussieht.\n\nTagsüber zerlegen die Falten Spiegelungen in helle und dunkle Streifen. Abends leuchten die Kugeln mit 85 mm Durchmesser von innen. Ihr Licht spiegelt sich in mehreren Ringen wie eine Lampe in bewegtem Wasser.",
+      "it": "Una goccia lascia un cerchio sull’acqua. Qui l’onda sembra essersi fermata prima che la superficie tornasse liscia. Ogni anello ha un orlo irregolare e lascia vedere lo sfondo.\n\nFra gli anelli pendono sfere lisce, accanto alle quali risaltano le pieghe degli orli. Guardandola di lato, l’apertura rotonda si stringe e l’anello sembra un breve segno di pennello.\n\nDi giorno le pieghe scompongono i riflessi in fasce chiare e scure. La sera le sfere di 85 mm di diametro si illuminano dall’interno. La loro luce si ritrova in più anelli, come quella di una lampada sull’acqua mossa.",
+      "fr": "Une goutte laisse un cercle sur l’eau. Ici, l’onde semble s’être figée avant que l’eau ne retrouve son calme. Chaque anneau présente un bord irrégulier et ménage une vue sur l’arrière-plan.\n\nDes sphères lisses sont suspendues entre les anneaux. À leur contact visuel, les plis des bords ressortent davantage. De côté, l’ouverture se resserre et l’anneau devient un trait de pinceau.\n\nLe jour, les plis divisent les reflets en bandes claires et sombres. Le soir, les sphères de 85 mm de diamètre s’éclairent de l’intérieur. Leur lumière se répète dans plusieurs anneaux comme celle d’une lampe sur l’eau mouvante.",
+      "es": "Una gota deja un círculo en el agua. Aquí la onda parece haberse detenido antes de que la superficie recobrara la calma. Cada anillo tiene un borde irregular y deja ver el fondo a través de su abertura.\n\nEntre los anillos cuelgan esferas lisas que hacen más visibles los pliegues de los bordes. De lado, la abertura redonda se estrecha hasta que el anillo parece una breve pincelada.\n\nDe día los pliegues dividen los reflejos en franjas claras y oscuras. De noche, las esferas de 85 mm de diámetro se iluminan por dentro. Su luz aparece a la vez en varios anillos, como la de una lámpara sobre agua en movimiento.",
+      "vi": "Một giọt nước để lại vòng tròn trên mặt nước. Ở đây, gợn sóng như dừng lại trước khi mặt nước kịp phẳng. Mỗi vòng có một vành nhấp nhô và một khoảng trống để nhìn xuyên ra phía sau.\n\nNhững quả cầu nhẵn treo xen giữa các vòng, làm nổi rõ nếp gấp trên vành. Nhìn từ cạnh bên, lỗ tròn hẹp dần cho đến khi cả vòng chỉ còn như một nét cọ ngắn.\n\nBan ngày, các nếp gấp chia hình phản chiếu thành dải sáng và tối. Buổi tối, những quả cầu đường kính 85 mm phát sáng từ bên trong. Ánh sáng ấy lặp lại trên nhiều vòng, như một ngọn đèn in trên mặt nước đang lay động.",
+      "ar": "تترك القطرة دائرة على الماء. هنا تبدو التموجات كأنها توقفت قبل أن يستوي السطح. لكل حلقة حافة غير منتظمة وفتحة تكشف ما وراءها.\n\nتتدلى كرات ملساء بين الحلقات، فتزداد طيات الحواف وضوحاً بجوارها. ومن الجانب تضيق الفتحة المستديرة حتى تبدو الحلقة مثل ضربة فرشاة قصيرة.\n\nنهاراً تقسم الطيات الانعكاسات إلى شرائط مضيئة وأخرى معتمة. ومساءً تتوهج من الداخل الكرات التي يبلغ قطرها 85 مم. يتكرر ضوؤها في حلقات عدة كضوء مصباح على ماء متحرك."
     },
     "where_it_works": {
-      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
-      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+      "ru": "В центре гостиной или в лобби кольца можно обойти. Спокойный фон за ними делает неровные внутренние контуры заметнее.",
+      "en": "In the middle of a living room or lobby the rings can be walked around. A quiet background makes their irregular inner edges easy to see.",
+      "de": "Mitten im Wohnzimmer oder in einer Lobby kann man die Ringe umschreiten. Vor einem ruhigen Hintergrund kommen ihre unregelmäßigen Innenkanten zur Geltung.",
+      "it": "Al centro di un soggiorno o di un atrio si può girare intorno agli anelli. Uno sfondo uniforme mette in evidenza i contorni interni.",
+      "fr": "Au milieu d’un salon ou d’un hall, on peut tourner autour des anneaux. Un fond calme fait ressortir leurs contours intérieurs.",
+      "es": "En el centro de un salón o un vestíbulo se puede caminar alrededor de los anillos. Un fondo sereno resalta sus contornos interiores.",
+      "vi": "Ở giữa phòng khách hoặc sảnh, người xem có thể đi vòng quanh tác phẩm. Một phông nền đơn giản giúp thấy rõ đường viền trong của các vòng.",
+      "ar": "في وسط غرفة الجلوس أو البهو يمكن التجول حول الحلقات. وتُبرز الخلفية الهادئة تعرجات حوافها الداخلية."
     },
     "style": {
-      "ru": "Неровные кольца и точечные источники света.",
-      "en": "Irregular rings punctuated by points of light."
+      "ru": "Скульптура воды. Гладкая сфера и смятый круг передают два состояния поверхности — перед падением капли и сразу после.",
+      "en": "Water in sculpture. A smooth sphere and a crumpled circle evoke the surface just before a drop falls and just after it lands.",
+      "de": "Wasser als skulpturales Motiv. Die glatte Kugel und der gekräuselte Kreis zeigen zwei Augenblicke rund um den Fall eines Tropfens.",
+      "it": "L’acqua come motivo scultoreo. Una sfera liscia e un cerchio increspato suggeriscono la superficie prima e dopo la caduta della goccia.",
+      "fr": "L’eau comme motif sculptural. La sphère lisse et le cercle froissé évoquent l’instant qui précède la chute d’une goutte et celui qui la suit.",
+      "es": "El agua como motivo escultórico. Una esfera lisa y un círculo arrugado sugieren los instantes anterior y posterior a la caída de una gota.",
+      "vi": "Điêu khắc lấy nước làm đề tài. Quả cầu nhẵn và vòng tròn gợn nếp gợi hai khoảnh khắc trước và sau khi giọt nước chạm mặt hồ.",
+      "ar": "الماء موضوعاً للنحت. تستحضر الكرة الملساء والدائرة المجعدة لحظتي السطح قبل سقوط قطرة وبعد وصولها إليه."
     },
     "made_to_order": {
-      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
-      "en": "The overall dimensions and suspension heights are specified for each project."
+      "ru": "Число колец и шаров, их отделку и уровни подвеса подбираем для пространства.",
+      "en": "The number, finishes and hanging levels of the rings and spheres are chosen for the space.",
+      "de": "Anzahl, Ausführung und Abhängehöhen der Ringe und Kugeln werden auf den Raum abgestimmt.",
+      "it": "Numero, finiture e quote di anelli e sfere si definiscono in funzione dello spazio.",
+      "fr": "Le nombre, la finition et les niveaux des anneaux et des sphères sont adaptés au lieu.",
+      "es": "El número, el acabado y las alturas de los anillos y las esferas se adaptan al espacio.",
+      "vi": "Số lượng, lớp hoàn thiện và cao độ treo của vòng và cầu được chọn theo không gian.",
+      "ar": "تُحدد أعداد الحلقات والكرات وتشطيباتها ومناسيب تعليقها بحسب المكان."
     },
     "snippet": {
-      "ru": "Кольца неправильной формы повёрнуты под разными углами. В одних ракурсах видны просветы между их краями, в других кольца выглядят узкими и вытянутыми.",
-      "en": "Irregular rings hang at different angles. Some face the viewer and reveal their open centres, while others turn edge-on."
+      "ru": "Капля на воде оставляет круг. Здесь он будто успел застыть до того, как поверхность разгладилась. У каждого кольца неровный ободок, а в просвете остаётся виден фон.",
+      "en": "A drop leaves a ring on water. Here the ripples seem to have set before the water could settle. Each ring has an uneven rim and a clear view through to the…",
+      "de": "Ein Tropfen hinterlässt einen Kreis auf dem Wasser. Hier scheinen die Wellen erstarrt zu sein, ehe sich das Wasser glätten konnte.",
+      "it": "Una goccia lascia un cerchio sull’acqua. Qui l’onda sembra essersi fermata prima che la superficie tornasse liscia.",
+      "fr": "Une goutte laisse un cercle sur l’eau. Ici, l’onde semble s’être figée avant que l’eau ne retrouve son calme.",
+      "es": "Una gota deja un círculo en el agua. Aquí la onda parece haberse detenido antes de que la superficie recobrara la calma.",
+      "vi": "Một giọt nước để lại vòng tròn trên mặt nước. Ở đây, gợn sóng như dừng lại trước khi mặt nước kịp phẳng.",
+      "ar": "تترك القطرة دائرة على الماء. هنا تبدو التموجات كأنها توقفت قبل أن يستوي السطح. لكل حلقة حافة غير منتظمة وفتحة تكشف ما وراءها."
     }
   },
   {
@@ -413,12 +1688,12 @@
     "type": {
       "ru": "Световая композиция",
       "en": "Lighting composition",
-      "de": null,
-      "it": null,
-      "fr": null,
-      "es": null,
-      "vi": null,
-      "ar": null
+      "de": "Lichtkomposition",
+      "it": "Composizione luminosa",
+      "fr": "Composition lumineuse",
+      "es": "Composición luminosa",
+      "vi": "Tác phẩm ánh sáng",
+      "ar": "تركيبة ضوئية"
     },
     "urls": {
       "ru": "https://vargov.ru/catalog/lc0613",
@@ -477,24 +1752,54 @@
     "awards": [],
     "in_stock_elements": [],
     "description": {
-      "ru": "Вытянутые подвески с заострёнными концами можно расположить плашмя или вертикально. В первом случае они образуют лёгкую волну, во втором — каскад с заметной нижней вершиной.\n\nВ галерее показаны сочетания белых и прозрачных элементов, а также варианты с розово-красными акцентами.",
-      "en": "The elongated pendants taper at the ends. Hung flat, they trace a shallow wave. Hung vertically at different heights, they form a cascade with a distinct low point.\n\nThe gallery shows white and clear arrangements as well as versions with rose-red accents."
+      "ru": "У крылатки ясеня один конец тяжёлый, а другой вытянут в тонкое крыло. У подвески LC0613 похожая форма. От золотистого крепления расходятся тонкие линии, хорошо заметные на широкой плоскости.\n\nРазвёрнутые плашмя элементы словно держатся на воздухе. При повороте на ребро вместо рисунка жилок виден острый кончик. Обе стороны одного и того же крыла дают разный силуэт.\n\nДнём белые и прозрачные крылья видны на просвет. Вечером у крепления появляется светлая точка, а вдоль крыла тянется тонкий блик. У розовых элементов он приобретает малиновый оттенок.",
+      "en": "An ash seed has a weighted end and a slender wing. The LC0613 pendant has a similar outline. Fine lines fan across its broad face from a gold-toned fitting.\n\nSeen flat, the wings seem to rest on the air. Turn one edge-on and the pattern of veins gives way to a sharp tip. The same wing has two quite different silhouettes.\n\nDaylight passes through the clear wings and picks out the white ones. In the evening a point of light appears at the fitting and a highlight runs along the wing. On the pink pieces it takes on a raspberry tint.",
+      "de": "Die Flügelfrucht der Esche hat ein schweres Ende und einen schlanken Flügel. Der Anhänger LC0613 besitzt einen ähnlichen Umriss. Von der goldfarbenen Fassung fächern sich feine Linien über die breite Fläche auf.\n\nFlach gedreht scheinen die Flügel auf der Luft zu ruhen. Von der Schmalseite sieht man die scharfe Spitze. So zeigt derselbe Flügel zwei ganz verschiedene Silhouetten.\n\nBei Tageslicht zeichnen sich die weißen und die durchsichtigen Flügel gegen das Fenster ab. Abends sitzt ein Lichtpunkt an der Fassung, ein Reflex zieht sich am Flügel entlang. Auf den rosafarbenen Stücken wirkt er himbeerrot.",
+      "it": "La samara del frassino ha il peso del seme a un’estremità e un’ala sottile all’altra. Il pendente LC0613 ne riprende il profilo. Dall’attacco dorato si aprono a ventaglio linee sottili sulla faccia più ampia.\n\nDisposte in piano, le ali sembrano poggiare sull’aria. Viste di taglio mostrano una punta affilata. Lo stesso elemento offre così due sagome molto diverse.\n\nDi giorno le ali bianche e quelle trasparenti si distinguono in controluce. Di sera all’attacco appare un punto luminoso e un riflesso percorre l’ala. Sui pezzi rosa prende una sfumatura lampone.",
+      "fr": "La samare du frêne porte, à une extrémité, le poids de la graine et, à l’autre, une aile effilée. L’élément LC0613 en reprend le profil. De fines lignes s’ouvrent en éventail sur sa face large à partir d’une attache dorée.\n\nÀ plat, les ailes semblent tenir sur l’air. Vues sur la tranche, elles se réduisent à une pointe. Les deux angles de vue donnent au même élément des silhouettes bien distinctes.\n\nLe jour, les ailes blanches et transparentes se découpent à contre-jour. Le soir, un point lumineux apparaît près de l’attache et un reflet court sur l’aile. Sur les pièces roses, il prend une teinte framboise.",
+      "es": "La sámara del fresno lleva el peso de la semilla en un extremo y un ala estrecha en el otro. El colgante LC0613 tiene un perfil parecido. Desde la sujeción dorada se abren en abanico líneas finas sobre su cara ancha.\n\nEn horizontal, las alas parecen apoyarse en el aire. De canto se aprecia su punta afilada. Una misma ala ofrece así dos siluetas distintas.\n\nDe día, las alas blancas y transparentes se distinguen a contraluz. De noche aparece un punto de luz junto a la sujeción y un reflejo recorre el ala. En las piezas rosas adquiere un tono frambuesa.",
+      "vi": "Quả có cánh của cây tần bì có một đầu nặng mang hạt, đầu kia vươn thành cánh mảnh. Chi tiết treo LC0613 mang dáng tương tự. Từ đầu nối ánh vàng, những đường gân mảnh xòe ra trên mặt cánh rộng.\n\nKhi xoay ngang, các cánh như tựa trên không khí. Nhìn nghiêng theo mép, chỉ còn rõ chiếc đầu nhọn. Cùng một cánh cho hai dáng rất khác nhau.\n\nBan ngày, cánh trắng và cánh trong hiện rõ khi nhìn ngược sáng. Buổi tối, một điểm sáng xuất hiện ở đầu nối và một vệt sáng chạy dọc cánh. Trên chi tiết màu hồng, vệt ấy ánh lên sắc đỏ mâm xôi.",
+      "ar": "لثمرة شجرة المُران المجنّحة طرف ثقيل يحمل البذرة وطرف آخر يمتد جناحاً رفيعاً. للقطعة المعلّقة LC0613 هيئة قريبة منها. ومن الوصلة الذهبية اللون تتفرع خطوط دقيقة على الوجه العريض.\n\nحين تنبسط الأجنحة تبدو كأنها تستند إلى الهواء. ومن الجانب يظهر طرف الجناح المدبب. هكذا ترسم القطعة الواحدة هيئتين مختلفتين بحسب زاوية النظر.\n\nنهاراً تتضح الأجنحة البيضاء والشفافة أمام ضوء النافذة. ومساءً تظهر عند الوصلة نقطة ضوء ويمتد على الجناح خط لامع يأخذ لون توت العليق على القطع الوردية."
     },
     "where_it_works": {
-      "ru": "Вытянутые варианты подходят для размещения над длинным столом, каскадные — для лестничного пролёта.",
-      "en": "The elongated versions suit a long table. Cascading versions suit a stairwell."
+      "ru": "Над обеденным столом хорошо видна нижняя сторона крыльев. На лестнице можно сравнить, как одно крыло выглядит в профиль и плашмя.",
+      "en": "A dining table affords a view of the wings from below. On a staircase the same wing can be seen broadside and in profile.",
+      "de": "Über einem Esstisch ist die Unterseite der Flügel gut zu sehen. Auf einer Treppe lassen sich die breite Seite und das Profil vergleichen.",
+      "it": "Sopra un tavolo si vede bene la parte inferiore delle ali. Da una scala si possono confrontare la faccia larga e il profilo dello stesso elemento.",
+      "fr": "Au-dessus d’une table, on voit le dessous des ailes. Un escalier permet de les observer successivement de face et de profil.",
+      "es": "Sobre una mesa se ve bien la cara inferior de las alas. Una escalera permite comparar la cara ancha y el perfil del mismo elemento.",
+      "vi": "Phía trên bàn ăn, người ngồi nhìn rõ mặt dưới của cánh. Từ cầu thang có thể so sánh mặt rộng với dáng nghiêng của cùng một chi tiết.",
+      "ar": "فوق طاولة الطعام يُرى الوجه السفلي للأجنحة. ومن الدرج يمكن مقارنة وجه الجناح العريض بصورته الجانبية."
     },
     "style": {
-      "ru": "Заострённые формы и открытые промежутки между подвесками.",
-      "en": "Tapered forms with open space between pendants."
+      "ru": "Ботаническая графика. Тонкие жилки напоминают рисунок из атласа семян, вынесенный с листа бумаги в пространство.",
+      "en": "Botanical illustration. The fine veins suggest a drawing from a seed atlas lifted off the page.",
+      "de": "Botanische Zeichnung. Die feinen Adern erinnern an eine Illustration aus einem Samenatlas, die sich vom Papier gelöst hat.",
+      "it": "Disegno botanico. Le venature sottili ricordano un’illustrazione che si sia staccata dalle pagine di un atlante dei semi.",
+      "fr": "Un dessin botanique. Les nervures semblent tirées d’un atlas de graines dont la page aurait pris du relief.",
+      "es": "Dibujo botánico. Las finas nervaduras recuerdan una ilustración desprendida de las páginas de un atlas de semillas.",
+      "vi": "Đồ họa thực vật. Những đường gân gợi hình minh họa như vừa rời trang sách về các loài hạt.",
+      "ar": "رسم نباتي. تبدو العروق الدقيقة كأنها خرجت من صفحة في أطلس للبذور إلى الفراغ."
     },
     "made_to_order": {
-      "ru": "Размер композиции и высоты подвесов подбираются под проект.",
-      "en": "The overall dimensions and suspension heights are specified for each project."
+      "ru": "Оттенки, разворот элементов и расстояние между ними выбирают под проект.",
+      "en": "Colours, angles and spacing of the wings are specified for the project.",
+      "de": "Farben, Drehwinkel und Abstände der Flügel werden für das Projekt gewählt.",
+      "it": "Tonalità, orientamento e distanze tra le ali si scelgono per il progetto.",
+      "fr": "Les teintes, l’orientation et l’espacement des ailes sont choisis pour le projet.",
+      "es": "Los tonos, la orientación y la separación de las alas se eligen para el proyecto.",
+      "vi": "Sắc độ, góc xoay và khoảng cách giữa các cánh được chọn theo công trình.",
+      "ar": "تُختار الدرجات اللونية وزوايا الأجنحة والمسافات بينها وفق المشروع."
     },
     "snippet": {
-      "ru": "Вытянутые подвески с заострёнными концами можно расположить плашмя или вертикально. В первом случае они образуют лёгкую волну, во втором — каскад с заметной нижней…",
-      "en": "The elongated pendants taper at the ends. Hung flat, they trace a shallow wave. Hung vertically at different heights, they form a cascade with a distinct low point."
+      "ru": "У крылатки ясеня один конец тяжёлый, а другой вытянут в тонкое крыло. У подвески LC0613 похожая форма.",
+      "en": "An ash seed has a weighted end and a slender wing. The LC0613 pendant has a similar outline. Fine lines fan across its broad face from a gold-toned fitting.",
+      "de": "Die Flügelfrucht der Esche hat ein schweres Ende und einen schlanken Flügel. Der Anhänger LC0613 besitzt einen ähnlichen Umriss.",
+      "it": "La samara del frassino ha il peso del seme a un’estremità e un’ala sottile all’altra. Il pendente LC0613 ne riprende il profilo.",
+      "fr": "La samare du frêne porte, à une extrémité, le poids de la graine et, à l’autre, une aile effilée. L’élément LC0613 en reprend le profil.",
+      "es": "La sámara del fresno lleva el peso de la semilla en un extremo y un ala estrecha en el otro. El colgante LC0613 tiene un perfil parecido.",
+      "vi": "Quả có cánh của cây tần bì có một đầu nặng mang hạt, đầu kia vươn thành cánh mảnh. Chi tiết treo LC0613 mang dáng tương tự.",
+      "ar": "لثمرة شجرة المُران المجنّحة طرف ثقيل يحمل البذرة وطرف آخر يمتد جناحاً رفيعاً. للقطعة المعلّقة LC0613 هيئة قريبة منها."
     }
   },
   {
@@ -8226,12 +9531,13 @@
       "https://vargov.ru/img/catalog/0afb617c3366d488.jpg",
       "https://vargov.ru/img/catalog/6f184b680be7462d.jpg",
       "https://vargov.ru/img/catalog/c4acdc85987668a7.jpg",
+      "https://vargov.ru/img/catalog/0f5d445953c5130a.jpg",
       "https://vargov.ru/img/catalog/f3458fa3dc8f8687.jpg",
       "https://vargov.ru/img/catalog/99e0c0f5a14e769b.jpg",
       "https://vargov.ru/img/catalog/2afddb64f826c350.jpg",
       "https://vargov.ru/img/catalog/0f91a113f3fcd0bf.jpg"
     ],
-    "gallery_total": 22,
+    "gallery_total": 23,
     "model3d": "https://3ddd.ru/3dmodels/show/svetovaia-kompozitsiia-vargov-r-design-lc0545-18",
     "model3d_en": "https://3dsky.org/3dmodels/show/svetovaia-kompozitsiia-vargov-r-design-lc0545-18",
     "models_all": "https://3ddd.ru/users/vargov/models?tag=lc0545",

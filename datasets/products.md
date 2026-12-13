@@ -1,11 +1,11 @@
 # Vargov Design — каталог
 
-Всего композиций: 618
+Всего композиций: 629
 
 | Раздел | Позиций |
 |---|---|
-| Световые композиции | 365 |
-| Декоративные композиции | 114 |
+| Световые композиции | 375 |
+| Декоративные композиции | 115 |
 | Скульптурные композиции | 82 |
 | Торшеры и арт-объекты | 57 |
 
@@ -587,6 +587,7 @@
 | LC0569 | Настольный арт-объект | https://vargov.ru/catalog/lc0569 |  |
 | LC0570 | Световая композиция | https://vargov.ru/catalog/lc0570 |  |
 | LC0571 | Световая композиция | https://vargov.ru/catalog/lc0571 |  |
+| LC0572 | Световая композиция и бра | https://vargov.ru/catalog/lc0572 |  |
 | LC0574 | Световая композиция | https://vargov.ru/catalog/lc0574 |  |
 | LC0575 | Настенные световые композиции | https://vargov.ru/catalog/lc0575 |  |
 | LC0576 | Световая композиция | https://vargov.ru/catalog/lc0576 |  |
@@ -625,9 +626,19 @@
 | LC0607 | Световая композиция | https://vargov.ru/catalog/lc0607 |  |
 | LC0610 | Световая композиция | https://vargov.ru/catalog/lc0610 |  |
 | LC0611 | Декоративная композиция | https://vargov.ru/catalog/lc0611 |  |
+| LC0612 | Световая композиция | https://vargov.ru/catalog/lc0612 |  |
 | LC0613 | Световая композиция | https://vargov.ru/catalog/lc0613 |  |
 | LC0617 | Световая композиция | https://vargov.ru/catalog/lc0617 |  |
 | LC0619 | Световая композиция | https://vargov.ru/catalog/lc0619 |  |
 | LC0620 | Световая композиция | https://vargov.ru/catalog/lc0620 |  |
 | LC0621 | Световая композиция | https://vargov.ru/catalog/lc0621 |  |
+| LC0622 | Световая композиция | https://vargov.ru/catalog/lc0622 |  |
 | LC0623 | Световая композиция | https://vargov.ru/catalog/lc0623 |  |
+| LC0624 | Декоративная композиция | https://vargov.ru/catalog/lc0624 |  |
+| LC0625 | Световая композиция | https://vargov.ru/catalog/lc0625 |  |
+| LC0626 | Световая композиция | https://vargov.ru/catalog/lc0626 |  |
+| LC0627 | Световая композиция | https://vargov.ru/catalog/lc0627 |  |
+| LC0628 | Световая композиция | https://vargov.ru/catalog/lc0628 |  |
+| LC0629 | Световая композиция | https://vargov.ru/catalog/lc0629 |  |
+| LC0630 | Световая композиция | https://vargov.ru/catalog/lc0630 |  |
+| LC0631 | Световая композиция | https://vargov.ru/catalog/lc0631 |  |

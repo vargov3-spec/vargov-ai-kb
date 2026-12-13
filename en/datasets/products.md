@@ -1,11 +1,11 @@
 # Vargov Design — catalogue
 
-Compositions: 618
+Compositions: 629
 
 | Section | Items |
 |---|---|
-| Lighting compositions | 365 |
-| Decorative compositions | 114 |
+| Lighting compositions | 375 |
+| Decorative compositions | 115 |
 | Sculptural compositions & décor | 82 |
 | Floor lamps, sconces, table art objects | 57 |
 
@@ -587,6 +587,7 @@ Compositions: 618
 | LC0569 | Table art object | https://vargov.ru/en/catalog/lc0569 |  |
 | LC0570 | Lighting composition | https://vargov.ru/en/catalog/lc0570 |  |
 | LC0571 | Lighting composition | https://vargov.ru/en/catalog/lc0571 |  |
+| LC0572 | Lighting composition and wall sconce | https://vargov.ru/en/catalog/lc0572 |  |
 | LC0574 | Lighting composition | https://vargov.ru/en/catalog/lc0574 |  |
 | LC0575 | Wall light compositions | https://vargov.ru/en/catalog/lc0575 |  |
 | LC0576 | Lighting composition | https://vargov.ru/en/catalog/lc0576 |  |
@@ -625,9 +626,19 @@ Compositions: 618
 | LC0607 | Lighting composition | https://vargov.ru/en/catalog/lc0607 |  |
 | LC0610 | Lighting composition | https://vargov.ru/en/catalog/lc0610 |  |
 | LC0611 | Decorative composition | https://vargov.ru/en/catalog/lc0611 |  |
+| LC0612 | Lighting composition | https://vargov.ru/en/catalog/lc0612 |  |
 | LC0613 | Lighting composition | https://vargov.ru/en/catalog/lc0613 |  |
 | LC0617 | Lighting composition | https://vargov.ru/en/catalog/lc0617 |  |
 | LC0619 | Lighting composition | https://vargov.ru/en/catalog/lc0619 |  |
 | LC0620 | Lighting composition | https://vargov.ru/en/catalog/lc0620 |  |
 | LC0621 | Lighting composition | https://vargov.ru/en/catalog/lc0621 |  |
+| LC0622 | Lighting composition | https://vargov.ru/en/catalog/lc0622 |  |
 | LC0623 | Lighting composition | https://vargov.ru/en/catalog/lc0623 |  |
+| LC0624 | Decorative composition | https://vargov.ru/en/catalog/lc0624 |  |
+| LC0625 | Lighting composition | https://vargov.ru/en/catalog/lc0625 |  |
+| LC0626 | Lighting composition | https://vargov.ru/en/catalog/lc0626 |  |
+| LC0627 | Lighting composition | https://vargov.ru/en/catalog/lc0627 |  |
+| LC0628 | Lighting composition | https://vargov.ru/en/catalog/lc0628 |  |
+| LC0629 | Lighting composition | https://vargov.ru/en/catalog/lc0629 |  |
+| LC0630 | Lighting composition | https://vargov.ru/en/catalog/lc0630 |  |
+| LC0631 | Lighting composition | https://vargov.ru/en/catalog/lc0631 |  |
