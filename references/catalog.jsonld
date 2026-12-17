@@ -887,6 +887,12 @@
           "name": "Element weight H300",
           "value": 4.14,
           "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per element",
+          "value": 2,
+          "unitCode": "WTT"
         }
       ]
     },
@@ -2111,7 +2117,7 @@
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 6,
+          "value": 0.5,
           "unitCode": "WTT"
         }
       ],
@@ -4699,7 +4705,7 @@
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 4,
+          "value": 2,
           "unitCode": "WTT"
         }
       ],
@@ -5372,7 +5378,7 @@
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 4,
+          "value": 2,
           "unitCode": "WTT"
         }
       ],
@@ -5504,7 +5510,7 @@
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 4,
+          "value": 2,
           "unitCode": "WTT"
         }
       ],
@@ -7758,7 +7764,7 @@
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 10,
+          "value": 1.5,
           "unitCode": "WTT"
         }
       ],
@@ -12012,7 +12018,7 @@
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 5,
+          "value": 2,
           "unitCode": "WTT"
         }
       ],
@@ -14270,8 +14276,8 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "Power per diode",
-          "value": 2,
+          "name": "Power per element",
+          "value": 5,
           "unitCode": "WTT"
         }
       ],
@@ -15641,7 +15647,7 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "Power per diode",
+          "name": "Power per link of the set",
           "value": 2,
           "unitCode": "WTT"
         }
@@ -17247,7 +17253,7 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "Power per diode",
+          "name": "Power per illuminated pendant",
           "value": 2,
           "unitCode": "WTT"
         }
@@ -21226,7 +21232,7 @@
         {
           "@type": "PropertyValue",
           "name": "Power per diode",
-          "value": 5,
+          "value": 2,
           "unitCode": "WTT"
         }
       ],
@@ -24962,7 +24968,7 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "Power per diode",
+          "name": "Power per illuminated pendant",
           "value": 0.5,
           "unitCode": "WTT"
         }
@@ -26104,8 +26110,8 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "Power per diode",
-          "value": 1,
+          "name": "Power per illuminated element",
+          "value": 0.5,
           "unitCode": "WTT"
         }
       ],
@@ -26266,6 +26272,12 @@
           "name": "Element weight L250",
           "value": 0.38,
           "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per illuminated element",
+          "value": 0.5,
+          "unitCode": "WTT"
         }
       ],
       "subjectOf": [
@@ -31676,7 +31688,7 @@
         },
         {
           "@type": "PropertyValue",
-          "name": "Power per diode",
+          "name": "Power per illuminated pendant",
           "value": 2,
           "unitCode": "WTT"
         }
