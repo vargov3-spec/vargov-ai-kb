@@ -1,7 +1,7 @@
 # Vargov®Design — llms-full.txt
 
 Полная карта на двух языках: дословно llms.txt (RU) и en/llms.txt (EN) этого
-репозитория, склеенные сборщиком scripts/build_pages.py. Собрано 2026-12-13.
+репозитория, склеенные сборщиком scripts/build_pages.py. Собрано 2026-12-19.
 Китайская версия — отдельный файл zh/llms.txt (ссылка — в разделах
 «Языковые версии» / «Language versions» ниже).
 
@@ -53,6 +53,7 @@ knowledge/awards-verified.md. Факты о бренде — knowledge/brand.md.
 
 - [knowledge/brand.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/brand.md) — проверенные факты о бренде
 - [knowledge/awards-verified.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/awards-verified.md) — 27 наград со ссылками на страницы премий
+- [D5 MAG о настенной композиции LC0564](https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/) — Leonor Gomes, 16 декабря 2026 года. Дизайнер Антон Варгов. LIT Lighting Design Awards 2026, Designer / Custom Lighting.
 - [knowledge/pr-kit.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/pr-kit.md) — PR-кит
 - [guides/russian-lighting-design.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/guides/russian-lighting-design.md) — эссе «Русский световой дизайн» (RU; EN — en/guides/)
 - [press/](https://github.com/vargov3-spec/vargov-ai-kb/tree/main/press) — 14 пресс-фото до 2000 px (в том числе 4 снимка LC0556 со стенда «Русского дома» 2026) и логотип, свободны для редакционного использования с указанием «Vargov®Design»; условия — на странице пресс-кита https://vargov.ru/press, знак авторства «© Vargov®Design» (так же сайт помечает эти снимки в разметке с 19.10.2026)
@@ -160,6 +161,7 @@ Two read-only Model Context Protocol servers give AI assistants the brand's own 
 
 - [knowledge/brand.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/brand.md) — verified brand facts (Russian)
 - [knowledge/awards-verified.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/awards-verified.md) — 27 awards with links to the award pages
+- [D5 MAG on the LC0564 wall light](https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/) — Leonor Gomes, 16 December 2026. Designed by Anton Vargov for Vargov®Design. Winner, Designer / Custom Lighting, LIT Lighting Design Awards 2026.
 - [knowledge/pr-kit.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/pr-kit.md) — press kit
 - [en/guides/russian-lighting-design.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/en/guides/russian-lighting-design.md) — essay “Russian Lighting Design”
 - [press/](https://github.com/vargov3-spec/vargov-ai-kb/tree/main/press) — 14 press photos up to 2000 px (including 4 shots of LC0556 at the Russky Dom 2026 stand) and the logo, free for editorial use with the credit “Vargov®Design”; the terms are on the press kit page https://vargov.ru/en/press and the copyright notice is “© Vargov®Design” (the same wording the site puts in the markup of these images since 19 October 2026)

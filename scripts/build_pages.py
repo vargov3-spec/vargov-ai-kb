@@ -193,9 +193,17 @@ def build():
     n_award = sum(1 for p in products if p.get("award_winning"))
     n_cert = sum(1 for p in products if p.get("cert"))
 
+    hub_style = (
+        '<style>:root{--color-brass:#D28200;--acc:var(--color-brass)}'
+        '.press-item{border-left:3px solid var(--color-brass);background:#151920;color:#f6f5f2;'
+        'padding:15px 18px;max-width:75ch;overflow-wrap:anywhere}'
+        '.press-item a{color:var(--color-brass);text-decoration:underline;text-underline-offset:3px}'
+        '@media (prefers-color-scheme:light){a{color:var(--ink);text-decoration:underline;'
+        'text-decoration-color:var(--color-brass);text-underline-offset:3px}}</style>'
+    )
     o = [head(BRAND + " — открытая база знаний",
               "Открытые данные бренда " + BRAND + ": " + str(n_prod) + " композиций, граф schema.org, "
-              "проверенные факты и награды.", BASE, jsonld)]
+              "проверенные факты и награды.", BASE, jsonld + hub_style)]
     o.append("<h1>" + esc(BRAND) + " — открытая база знаний</h1>")
     o.append('<p class="lede">Российский бренд авторских световых и декоративных композиций. '
              "Основатель и главный дизайнер — Антон Варгов. Собственное производство, "
@@ -240,6 +248,13 @@ def build():
         o.append('<li><a href="' + RAW + path + '"><code>' + esc(path) + "</code></a> — "
                  '<span class="muted">' + esc(note) + "</span></li>")
     o.append("</ul>")
+
+    o.append("<h2>Vargov®Design в прессе</h2>")
+    o.append('<p class="press-item">D5 MAG · <time datetime="2026-12-16">16 декабря 2026</time><br>'
+             '<a lang="en" href="https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/">'
+             'This Handmade Wall Light Brings the Beauty of Underwater Life Indoors</a><br>'
+             'Leonor Gomes пишет о настенной композиции LC0564 Антона Варгова и её победе '
+             'в категории Designer / Custom Lighting на LIT Lighting Design Awards 2026.</p>')
 
     o.append("<h2>Указатель каталога</h2><ul>")
     o.append('<li><a href="catalog.html">Все ' + str(n_prod) + ' композиций</a> — '
@@ -456,6 +471,11 @@ def check_generated():
     if card not in read("docs/index.html"):
         problems.append(f"docs/index.html не печатает текущее число наград ({n_awards} в "
                         "organization.jsonld) — хаб не пересобран: python scripts/build_pages.py")
+    article = "https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/"
+    for rel in ("docs/index.html", "llms.txt", "en/llms.txt", "zh/llms.txt",
+                "knowledge/pr-kit.md", "knowledge/external-references.md"):
+        if read(rel).count(article) != 1:
+            problems.append(f"{rel} — нужна одна ссылка на публикацию D5 MAG о LC0564")
     return problems
 
 
