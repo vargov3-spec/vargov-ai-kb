@@ -2437,7 +2437,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø200",
-          "value": 0.93,
+          "value": 0.82,
           "unitCode": "KGM"
         },
         {
@@ -2448,7 +2448,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø250",
-          "value": 1.75,
+          "value": 1.6,
           "unitCode": "KGM"
         },
         {
@@ -2459,7 +2459,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø300",
-          "value": 2.96,
+          "value": 2.76,
           "unitCode": "KGM"
         },
         {
@@ -2470,7 +2470,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø350",
-          "value": 4.61,
+          "value": 4.39,
           "unitCode": "KGM"
         },
         {
@@ -4001,7 +4001,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H480",
-          "value": 1.39,
+          "value": 1.31,
           "unitCode": "KGM"
         },
         {
@@ -4012,7 +4012,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H580",
-          "value": 1.68,
+          "value": 1.49,
           "unitCode": "KGM"
         },
         {
@@ -4023,7 +4023,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H680",
-          "value": 1.97,
+          "value": 1.66,
           "unitCode": "KGM"
         },
         {
@@ -4150,7 +4150,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 1.63,
+          "value": 1.21,
           "unitCode": "KGM"
         },
         {
@@ -4161,7 +4161,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L330",
-          "value": 2.5,
+          "value": 1.85,
           "unitCode": "KGM"
         },
         {
@@ -5482,7 +5482,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 0.23,
+          "value": 0.45,
           "unitCode": "KGM"
         },
         {
@@ -5493,7 +5493,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L350",
-          "value": 0.36,
+          "value": 0.72,
           "unitCode": "KGM"
         },
         {
@@ -5504,7 +5504,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L400",
-          "value": 0.53,
+          "value": 1.07,
           "unitCode": "KGM"
         },
         {
@@ -6681,45 +6681,45 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H650",
-          "value": "L250 × W230 × H650 mm"
+          "value": "L247 × W241 × H650 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H650",
-          "value": 1.01,
+          "value": 1.09,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H700",
-          "value": "L270 × W250 × H700 mm"
+          "value": "L266 × W259 × H700 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H700",
-          "value": 1.25,
+          "value": 1.34,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H750",
-          "value": "L290 × W270 × H750 mm"
+          "value": "L285 × W278 × H750 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H750",
-          "value": 1.53,
+          "value": 1.63,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H800",
-          "value": "L310 × W280 × H800 mm"
+          "value": "L304 × W296 × H800 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H800",
-          "value": 1.83,
+          "value": 1.95,
           "unitCode": "KGM"
         },
         {
@@ -6838,7 +6838,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø250",
-          "value": 0.91,
+          "value": 0.81,
           "unitCode": "KGM"
         },
         {
@@ -6849,7 +6849,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø300",
-          "value": 1.57,
+          "value": 1.39,
           "unitCode": "KGM"
         },
         {
@@ -6860,7 +6860,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø350",
-          "value": 2.46,
+          "value": 2.15,
           "unitCode": "KGM"
         },
         {
@@ -7742,23 +7742,45 @@
         {
           "@type": "PropertyValue",
           "name": "Element size L300",
-          "value": "L300 × W170 × H260 mm"
+          "value": "L300 × W190 × H240 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 1.55,
+          "value": 1.51,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L350",
+          "value": "L350 × W230 × H280 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L350",
+          "value": 2.34,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size L400",
-          "value": "L400 × W230 × H350 mm"
+          "value": "L400 × W260 × H320 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight L400",
-          "value": 3.6,
+          "value": 3.43,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L450",
+          "value": "L450 × W290 × H360 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L450",
+          "value": 4.81,
           "unitCode": "KGM"
         },
         {
@@ -9491,17 +9513,6 @@
           "name": "Element weight H600",
           "value": 0.52,
           "unitCode": "KGM"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element size H700",
-          "value": "L35 × W10 × H700 mm"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element weight H700",
-          "value": 0.6,
-          "unitCode": "KGM"
         }
       ],
       "hasCertification": [
@@ -9609,34 +9620,34 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H250",
-          "value": "L210 × W100 × H250 mm"
+          "value": "L328 × W51 × H250 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.57,
+          "value": 1.05,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L250 × W120 × H300 mm"
+          "value": "L394 × W61 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.93,
+          "value": 1.81,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H350",
-          "value": "L290 × W140 × H350 mm"
+          "value": "L459 × W71 × H350 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H350",
-          "value": 1.42,
+          "value": 2.85,
           "unitCode": "KGM"
         },
         {
@@ -10277,45 +10288,67 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H400",
-          "value": "L240 × W210 × H400 mm"
+          "value": "L235 × W202 × H400 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H400",
-          "value": 1.61,
+          "value": 1.58,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H450",
-          "value": "L270 × W230 × H450 mm"
+          "value": "L264 × W227 × H450 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H450",
-          "value": 2.38,
+          "value": 2.25,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H500",
-          "value": "L300 × W260 × H500 mm"
+          "value": "L294 × W252 × H500 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H500",
-          "value": 3.15,
+          "value": 3.08,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H550",
-          "value": "L330 × W280 × H550 mm"
+          "value": "L323 × W277 × H550 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H550",
-          "value": 4.08,
+          "value": 4.1,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H650",
+          "value": "L382 × W328 × H650 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H650",
+          "value": 6.75,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H850",
+          "value": "L431 × W387 × H850 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H850",
+          "value": 10.03,
           "unitCode": "KGM"
         },
         {
@@ -11107,7 +11140,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 0.3,
+          "value": 0.29,
           "unitCode": "KGM"
         },
         {
@@ -11118,7 +11151,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L350",
-          "value": 0.47,
+          "value": 0.46,
           "unitCode": "KGM"
         },
         {
@@ -11129,7 +11162,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L400",
-          "value": 0.7,
+          "value": 0.69,
           "unitCode": "KGM"
         },
         {
@@ -11205,7 +11238,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 0.3,
+          "value": 0.29,
           "unitCode": "KGM"
         },
         {
@@ -11227,7 +11260,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L400",
-          "value": 0.7,
+          "value": 0.69,
           "unitCode": "KGM"
         }
       ],
@@ -11297,7 +11330,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 0.36,
+          "value": 0.38,
           "unitCode": "KGM"
         },
         {
@@ -11308,7 +11341,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L350",
-          "value": 0.56,
+          "value": 0.59,
           "unitCode": "KGM"
         },
         {
@@ -11319,7 +11352,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L400",
-          "value": 0.82,
+          "value": 0.88,
           "unitCode": "KGM"
         }
       ],
@@ -11963,56 +11996,56 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H200",
-          "value": "L110 × W30 × H200 mm"
+          "value": "L97 × W25 × H200 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H200",
-          "value": 0.11,
+          "value": 0.08,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L160 × W45 × H300 mm"
+          "value": "L146 × W38 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.28,
+          "value": 0.25,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H400",
-          "value": "L210 × W55 × H400 mm"
+          "value": "L195 × W51 × H400 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H400",
-          "value": 0.61,
+          "value": 0.57,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H500",
-          "value": "L260 × W70 × H500 mm"
+          "value": "L243 × W63 × H500 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H500",
-          "value": 1.17,
+          "value": 1.1,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H600",
-          "value": "L310 × W85 × H600 mm"
+          "value": "L292 × W76 × H600 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 1.99,
+          "value": 1.84,
           "unitCode": "KGM"
         },
         {
@@ -12732,23 +12765,23 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H250",
-          "value": "L70 × W55 × H250 mm"
+          "value": "L71 × W46 × H250 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.34,
+          "value": 0.36,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L80 × W65 × H300 mm"
+          "value": "L85 × W55 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.51,
+          "value": 0.6,
           "unitCode": "KGM"
         },
         {
@@ -13365,45 +13398,56 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L75 × W75 × H300 mm"
+          "value": "L80 × W75 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.78,
+          "value": 0.7,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H500",
+          "value": "L135 × W120 × H500 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H500",
+          "value": 3.22,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H600",
-          "value": "L75 × W75 × H600 mm"
+          "value": "L80 × W80 × H600 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 1.56,
+          "value": 1.39,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H800",
-          "value": "L100 × W100 × H800 mm"
+          "value": "L105 × W105 × H800 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H800",
-          "value": 3.57,
+          "value": 3.29,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H1000",
-          "value": "L120 × W120 × H1000 mm"
+          "value": "L130 × W130 × H1000 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H1000",
-          "value": 6.81,
+          "value": 6.43,
           "unitCode": "KGM"
         },
         {
@@ -13998,34 +14042,34 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H250",
-          "value": "L100 × W75 × H250 mm"
+          "value": "L119 × W90 × H250 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.67,
+          "value": 1.56,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L120 × W90 × H300 mm"
+          "value": "L143 × W105 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 1,
+          "value": 2.67,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H350",
-          "value": "L140 × W110 × H350 mm"
+          "value": "L167 × W120 × H350 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H350",
-          "value": 1.44,
+          "value": 4.22,
           "unitCode": "KGM"
         },
         {
@@ -14148,7 +14192,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H350",
-          "value": 0.67,
+          "value": 0.77,
           "unitCode": "KGM"
         },
         {
@@ -14254,24 +14298,24 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
-          "name": "Element size Ø200",
-          "value": "L200 × W190 × H170 mm"
+          "name": "Element size L200",
+          "value": "L166 × W117 × H177 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight Ø200",
-          "value": 4.87,
+          "name": "Element weight L200",
+          "value": 3.68,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size Ø250",
-          "value": "L250 × W240 × H210 mm"
+          "name": "Element size L250",
+          "value": "L207 × W146 × H221 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight Ø250",
-          "value": 9.51,
+          "name": "Element weight L250",
+          "value": 7.19,
           "unitCode": "KGM"
         },
         {
@@ -14530,7 +14574,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H200",
-          "value": 0.31,
+          "value": 0.38,
           "unitCode": "KGM"
         },
         {
@@ -14541,7 +14585,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.61,
+          "value": 0.74,
           "unitCode": "KGM"
         },
         {
@@ -14552,7 +14596,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 1.06,
+          "value": 1.27,
           "unitCode": "KGM"
         },
         {
@@ -15038,7 +15082,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.3,
+          "value": 0.29,
           "unitCode": "KGM"
         }
       ],
@@ -15248,7 +15292,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H200",
-          "value": 0.2,
+          "value": 0.09,
           "unitCode": "KGM"
         },
         {
@@ -15259,7 +15303,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.35,
+          "value": 0.18,
           "unitCode": "KGM"
         },
         {
@@ -15270,7 +15314,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.57,
+          "value": 0.31,
           "unitCode": "KGM"
         }
       ],
@@ -15609,7 +15653,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø100",
-          "value": 0.66,
+          "value": 0.52,
           "unitCode": "KGM"
         },
         {
@@ -15620,7 +15664,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø120",
-          "value": 1.14,
+          "value": 0.9,
           "unitCode": "KGM"
         },
         {
@@ -15631,7 +15675,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø140",
-          "value": 1.81,
+          "value": 1.43,
           "unitCode": "KGM"
         },
         {
@@ -15642,7 +15686,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø160",
-          "value": 2.7,
+          "value": 2.14,
           "unitCode": "KGM"
         },
         {
@@ -15953,13 +15997,13 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
-          "name": "Element size L100",
-          "value": "L100 × W80 × H60 mm"
+          "name": "Element size L120",
+          "value": "L120 × W95 × H70 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight L100",
-          "value": 0.03,
+          "name": "Element weight L120",
+          "value": 0.05,
           "unitCode": "KGM"
         },
         {
@@ -15970,7 +16014,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L150",
-          "value": 0.09,
+          "value": 0.1,
           "unitCode": "KGM"
         },
         {
@@ -15981,7 +16025,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L200",
-          "value": 0.21,
+          "value": 0.25,
           "unitCode": "KGM"
         },
         {
@@ -16789,35 +16833,35 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
-          "name": "Element size H200",
-          "value": "L60 × W45 × H200 mm"
+          "name": "Element size L200",
+          "value": "L200 × W70 × H60 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H200",
-          "value": 0.1,
+          "name": "Element weight L200",
+          "value": 0.13,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size H250",
-          "value": "L75 × W55 × H250 mm"
+          "name": "Element size L250",
+          "value": "L250 × W88 × H75 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H250",
-          "value": 0.2,
+          "name": "Element weight L250",
+          "value": 0.25,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element size H300",
-          "value": "L90 × W65 × H300 mm"
+          "name": "Element size L300",
+          "value": "L300 × W105 × H90 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H300",
-          "value": 0.35,
+          "name": "Element weight L300",
+          "value": 0.43,
           "unitCode": "KGM"
         }
       ],
@@ -17071,18 +17115,18 @@
         {
           "@type": "PropertyValue",
           "name": "Element size Ø250",
-          "value": "Ø250 × H130 mm"
+          "value": "Ø250 × H125 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø250",
-          "value": 1.28,
+          "value": 1.27,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size Ø300",
-          "value": "Ø300 × H160 mm"
+          "value": "Ø300 × H150 mm"
         },
         {
           "@type": "PropertyValue",
@@ -17093,23 +17137,23 @@
         {
           "@type": "PropertyValue",
           "name": "Element size Ø350",
-          "value": "Ø350 × H180 mm"
+          "value": "Ø350 × H175 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø350",
-          "value": 2.51,
+          "value": 2.58,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size Ø400",
-          "value": "Ø400 × H210 mm"
+          "value": "Ø400 × H195 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø400",
-          "value": 3.27,
+          "value": 3.38,
           "unitCode": "KGM"
         },
         {
@@ -17210,45 +17254,45 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H400",
-          "value": "L40 × W15 × H400 mm"
+          "value": "L33 × W9 × H400 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H400",
-          "value": 0.13,
+          "value": 0.07,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H500",
-          "value": "L45 × W15 × H500 mm"
+          "value": "L41 × W11 × H500 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H500",
-          "value": 0.21,
+          "value": 0.14,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H600",
-          "value": "L55 × W20 × H600 mm"
+          "value": "L50 × W13 × H600 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 0.34,
+          "value": 0.24,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H700",
-          "value": "L65 × W25 × H700 mm"
+          "value": "L58 × W15 × H700 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H700",
-          "value": 0.54,
+          "value": 0.37,
           "unitCode": "KGM"
         },
         {
@@ -17487,7 +17531,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L120",
-          "value": 0.17,
+          "value": 0.15,
           "unitCode": "KGM"
         },
         {
@@ -17498,7 +17542,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L170",
-          "value": 0.5,
+          "value": 0.43,
           "unitCode": "KGM"
         },
         {
@@ -17509,7 +17553,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L200",
-          "value": 0.81,
+          "value": 0.7,
           "unitCode": "KGM"
         }
       ],
@@ -19094,7 +19138,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 0.8,
+          "value": 0.51,
           "unitCode": "KGM"
         },
         {
@@ -19105,7 +19149,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H700",
-          "value": 1.18,
+          "value": 0.81,
           "unitCode": "KGM"
         },
         {
@@ -19116,7 +19160,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H800",
-          "value": 1.62,
+          "value": 1.21,
           "unitCode": "KGM"
         },
         {
@@ -19226,7 +19270,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 0.92,
+          "value": 0.43,
           "unitCode": "KGM"
         },
         {
@@ -19237,7 +19281,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H700",
-          "value": 1.25,
+          "value": 0.68,
           "unitCode": "KGM"
         },
         {
@@ -19248,7 +19292,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H800",
-          "value": 1.63,
+          "value": 1.02,
           "unitCode": "KGM"
         },
         {
@@ -19372,7 +19416,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 0.8,
+          "value": 0.5,
           "unitCode": "KGM"
         },
         {
@@ -19383,7 +19427,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H700",
-          "value": 1.18,
+          "value": 0.79,
           "unitCode": "KGM"
         },
         {
@@ -19394,7 +19438,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H800",
-          "value": 1.62,
+          "value": 1.19,
           "unitCode": "KGM"
         },
         {
@@ -19881,12 +19925,12 @@
         {
           "@type": "PropertyValue",
           "name": "Element size L250",
-          "value": "L250 × W250 × H340 mm"
+          "value": "L199 × W199 × H266 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 2.82,
+          "value": 1.11,
           "unitCode": "KGM"
         },
         {
@@ -19989,45 +20033,45 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L40 × W40 × H300 mm"
+          "value": "L60 × W60 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.5,
+          "value": 0.21,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H400",
-          "value": "L40 × W40 × H400 mm"
+          "value": "L60 × W60 × H400 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H400",
-          "value": 0.67,
+          "value": 0.28,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H500",
-          "value": "L40 × W40 × H500 mm"
+          "value": "L60 × W60 × H500 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H500",
-          "value": 0.83,
+          "value": 0.35,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H600",
-          "value": "L40 × W40 × H600 mm"
+          "value": "L60 × W60 × H600 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 1,
+          "value": 0.42,
           "unitCode": "KGM"
         },
         {
@@ -21019,7 +21063,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø70",
-          "value": 0.21,
+          "value": 0.16,
           "unitCode": "KGM"
         },
         {
@@ -21030,7 +21074,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø100",
-          "value": 0.61,
+          "value": 0.55,
           "unitCode": "KGM"
         },
         {
@@ -21041,7 +21085,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø130",
-          "value": 1.34,
+          "value": 0.71,
           "unitCode": "KGM"
         },
         {
@@ -21052,7 +21096,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø160",
-          "value": 2.49,
+          "value": 1.78,
           "unitCode": "KGM"
         },
         {
@@ -21209,24 +21253,13 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
-          "name": "Element size H380",
-          "value": "L150 × W130 × H380 mm"
+          "name": "Element size L380",
+          "value": "L115 × W142 × H380 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H380",
-          "value": 1.39,
-          "unitCode": "KGM"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element size H450",
-          "value": "L170 × W150 × H450 mm"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element weight H450",
-          "value": 2.31,
+          "name": "Element weight L380",
+          "value": 1.49,
           "unitCode": "KGM"
         },
         {
@@ -21516,34 +21549,12 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H350",
-          "value": "L140 × W30 × H350 mm"
+          "value": "L133 × W24 × H350 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H350",
           "value": 0.7,
-          "unitCode": "KGM"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element size H400",
-          "value": "L160 × W30 × H400 mm"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element weight H400",
-          "value": 1.04,
-          "unitCode": "KGM"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element size H450",
-          "value": "L180 × W35 × H450 mm"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Element weight H450",
-          "value": 1.48,
           "unitCode": "KGM"
         }
       ],
@@ -22715,7 +22726,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.12,
+          "value": 0.11,
           "unitCode": "KGM"
         },
         {
@@ -24936,34 +24947,34 @@
         {
           "@type": "PropertyValue",
           "name": "Element size L150",
-          "value": "L150 × W100 × H60 mm"
+          "value": "L150 × W103 × H57 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight L150",
-          "value": 0.27,
+          "value": 0.24,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size L200",
-          "value": "L200 × W140 × H75 mm"
+          "value": "L200 × W137 × H76 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight L200",
-          "value": 0.63,
+          "value": 0.56,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size L250",
-          "value": "L250 × W170 × H95 mm"
+          "value": "L250 × W171 × H95 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 1.23,
+          "value": 1.1,
           "unitCode": "KGM"
         },
         {
@@ -25096,45 +25107,45 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H180",
-          "value": "L80 × W15 × H180 mm"
+          "value": "L94 × W20 × H180 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H180",
-          "value": 0.26,
+          "value": 0.42,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H250",
-          "value": "L110 × W20 × H250 mm"
+          "value": "L130 × W20 × H250 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.61,
+          "value": 0.95,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L130 × W20 × H300 mm"
+          "value": "L156 × W24 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.99,
+          "value": 1.56,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H350",
-          "value": "L150 × W25 × H350 mm"
+          "value": "L182 × W28 × H350 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H350",
-          "value": 1.5,
+          "value": 2.41,
           "unitCode": "KGM"
         },
         {
@@ -25349,23 +25360,23 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H230",
-          "value": "L95 × W70 × H230 mm"
+          "value": "L95 × W66 × H230 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H230",
-          "value": 0.52,
+          "value": 0.37,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L90 × W90 × H300 mm"
+          "value": "L92 × W72 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.79,
+          "value": 0.57,
           "unitCode": "KGM"
         },
         {
@@ -25636,34 +25647,34 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L70 × W40 × H300 mm"
+          "value": "L84 × W46 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.16,
+          "value": 0.3,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H350",
-          "value": "L80 × W45 × H350 mm"
+          "value": "L98 × W53 × H350 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H350",
-          "value": 0.22,
+          "value": 0.44,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H400",
-          "value": "L90 × W50 × H400 mm"
+          "value": "L112 × W60 × H400 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H400",
-          "value": 0.32,
+          "value": 0.63,
           "unitCode": "KGM"
         },
         {
@@ -26270,7 +26281,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 0.38,
+          "value": 0.33,
           "unitCode": "KGM"
         },
         {
@@ -26360,7 +26371,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.4,
+          "value": 0.35,
           "unitCode": "KGM"
         },
         {
@@ -26371,7 +26382,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H400",
-          "value": 0.5,
+          "value": 0.45,
           "unitCode": "KGM"
         },
         {
@@ -26382,7 +26393,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H500",
-          "value": 0.61,
+          "value": 0.54,
           "unitCode": "KGM"
         },
         {
@@ -26393,7 +26404,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H600",
-          "value": 0.71,
+          "value": 0.63,
           "unitCode": "KGM"
         },
         {
@@ -28561,7 +28572,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 1.86,
+          "value": 2.06,
           "unitCode": "KGM"
         },
         {
@@ -28858,7 +28869,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L200",
-          "value": 0.82,
+          "value": 0.9,
           "unitCode": "KGM"
         },
         {
@@ -28869,7 +28880,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 1.59,
+          "value": 2.16,
           "unitCode": "KGM"
         },
         {
@@ -31656,7 +31667,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H150",
-          "value": "L45 × W40 × H150 mm"
+          "value": "L41 × W35 × H150 mm"
         },
         {
           "@type": "PropertyValue",
@@ -31667,7 +31678,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H200",
-          "value": "L60 × W50 × H200 mm"
+          "value": "L54 × W46 × H200 mm"
         },
         {
           "@type": "PropertyValue",
@@ -31678,7 +31689,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H250",
-          "value": "L75 × W60 × H250 mm"
+          "value": "L68 × W58 × H250 mm"
         },
         {
           "@type": "PropertyValue",
@@ -32485,56 +32496,56 @@
         {
           "@type": "PropertyValue",
           "name": "Element size Ø70",
-          "value": "L70 × W65 × H60 mm"
+          "value": "L70 × W55–70 × H55–60 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø70",
-          "value": 0.21,
+          "value": 0.23,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size Ø90",
-          "value": "L90 × W85 × H80 mm"
+          "value": "L90 × W65–90 × H70–80 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø90",
-          "value": 0.44,
+          "value": 0.49,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size Ø120",
-          "value": "L120 × W120 × H110 mm"
+          "value": "L120 × W90–120 × H100–120 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø120",
-          "value": 1.05,
+          "value": 1.19,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size Ø150",
-          "value": "L150 × W140 × H130 mm"
+          "value": "L150 × W110–150 × H130–150 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø150",
-          "value": 2.05,
+          "value": 2.32,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size Ø180",
-          "value": "L180 × W170 × H160 mm"
+          "value": "L180 × W130–180 × H150–180 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø180",
-          "value": 3.55,
+          "value": 4,
           "unitCode": "KGM"
         },
         {
@@ -33164,18 +33175,18 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H150",
-          "value": 0.1,
+          "value": 0.11,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H200",
-          "value": "L85 × W55 × H200 mm"
+          "value": "L85 × W60 × H200 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H200",
-          "value": 0.23,
+          "value": 0.25,
           "unitCode": "KGM"
         },
         {
@@ -33186,7 +33197,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.45,
+          "value": 0.5,
           "unitCode": "KGM"
         }
       ],
@@ -33699,7 +33710,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L350",
-          "value": 0.4,
+          "value": 0.41,
           "unitCode": "KGM"
         },
         {
@@ -33787,7 +33798,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L350",
-          "value": 0.4,
+          "value": 0.42,
           "unitCode": "KGM"
         },
         {
@@ -33798,7 +33809,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L400",
-          "value": 0.6,
+          "value": 0.62,
           "unitCode": "KGM"
         },
         {
@@ -33809,7 +33820,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L450",
-          "value": 0.85,
+          "value": 0.87,
           "unitCode": "KGM"
         },
         {
@@ -34029,7 +34040,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H200",
-          "value": 1.21,
+          "value": 1.24,
           "unitCode": "KGM"
         },
         {
@@ -34040,7 +34051,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 2.36,
+          "value": 2.43,
           "unitCode": "KGM"
         }
       ],
@@ -34109,7 +34120,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H200",
-          "value": 0.88,
+          "value": 0.9,
           "unitCode": "KGM"
         },
         {
@@ -34120,7 +34131,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 1.69,
+          "value": 1.7,
           "unitCode": "KGM"
         },
         {
@@ -34229,7 +34240,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 0.3,
+          "value": 0.31,
           "unitCode": "KGM"
         },
         {
@@ -34240,7 +34251,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 0.51,
+          "value": 0.54,
           "unitCode": "KGM"
         },
         {
@@ -34251,7 +34262,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L350",
-          "value": 0.82,
+          "value": 0.85,
           "unitCode": "KGM"
         }
       ],
@@ -34691,7 +34702,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L200",
-          "value": 0.44,
+          "value": 0.49,
           "unitCode": "KGM"
         },
         {
@@ -34702,7 +34713,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 0.87,
+          "value": 0.96,
           "unitCode": "KGM"
         }
       ],
@@ -40984,12 +40995,12 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H170",
-          "value": "L55 × W30 × H180 mm"
+          "value": "L55 × W30 × H170 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H170",
-          "value": 0.07,
+          "value": 0.03,
           "unitCode": "KGM"
         },
         {
@@ -41000,7 +41011,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.2,
+          "value": 0.11,
           "unitCode": "KGM"
         }
       ],
@@ -43593,23 +43604,23 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H300",
-          "value": "L75 × W30 × H300 mm"
+          "value": "L90 × W40 × H300 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.21,
+          "value": 0.37,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size H350",
-          "value": "L85 × W35 × H350 mm"
+          "value": "L90 × W40 × H350 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H350",
-          "value": 0.33,
+          "value": 0.41,
           "unitCode": "KGM"
         },
         {
@@ -46889,12 +46900,12 @@
         {
           "@type": "PropertyValue",
           "name": "Element size Ø250",
-          "value": "L250 × W240 × H140 mm"
+          "value": "L250 × W230 × H140 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø250",
-          "value": 0.93,
+          "value": 0.91,
           "unitCode": "KGM"
         },
         {
@@ -46905,18 +46916,18 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø300",
-          "value": 1.6,
+          "value": 1.55,
           "unitCode": "KGM"
         },
         {
           "@type": "PropertyValue",
           "name": "Element size Ø350",
-          "value": "L350 × W330 × H200 mm"
+          "value": "L350 × W330 × H190 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø350",
-          "value": 2.52,
+          "value": 2.43,
           "unitCode": "KGM"
         },
         {
@@ -51692,7 +51703,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L250",
-          "value": 0.16,
+          "value": 0.17,
           "unitCode": "KGM"
         },
         {
@@ -51703,7 +51714,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight L300",
-          "value": 0.24,
+          "value": 0.25,
           "unitCode": "KGM"
         },
         {
@@ -55774,7 +55785,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H170",
-          "value": 0.07,
+          "value": 0.03,
           "unitCode": "KGM"
         },
         {
@@ -55785,7 +55796,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.2,
+          "value": 0.11,
           "unitCode": "KGM"
         }
       ],
@@ -56054,12 +56065,12 @@
         {
           "@type": "PropertyValue",
           "name": "Element size H170",
-          "value": "L55 × W30 × H180 mm"
+          "value": "L55 × W30 × H170 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H170",
-          "value": 0.07,
+          "value": 0.03,
           "unitCode": "KGM"
         },
         {
@@ -56070,7 +56081,7 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight H250",
-          "value": 0.2,
+          "value": 0.11,
           "unitCode": "KGM"
         }
       ],
@@ -59582,7 +59593,26 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L500 × W500 × H1500",
+          "value": "L500 × W500 × H1500 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L500 × W500 × H1500",
+          "value": 40,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Overall power",
+          "value": 20,
+          "unitCode": "WTT"
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -60476,12 +60506,6 @@
           "name": "Element weight H350",
           "value": 1.49,
           "unitCode": "KGM"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Power per diode",
-          "value": 2,
-          "unitCode": "WTT"
         }
       ]
     },
@@ -60708,12 +60732,6 @@
           "name": "Element weight H200",
           "value": 0.95,
           "unitCode": "KGM"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Power per diode",
-          "value": 2,
-          "unitCode": "WTT"
         }
       ]
     },
@@ -60849,12 +60867,6 @@
           "name": "Element weight H350",
           "value": 1.13,
           "unitCode": "KGM"
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Power per diode",
-          "value": 2,
-          "unitCode": "WTT"
         }
       ]
     },
