@@ -1,13 +1,10 @@
 name: Ночная сверка с фидом vargov.ru
 
-# ЧТО ЭТО. Раз в сутки база знаний сверяется с первоисточником — фидом сайта
-# https://vargov.ru/catalog.jsonld и https://vargov.ru/llms.txt. Два запроса за
-# ночь, не больше (сервер общий; прежний сборщик, ходивший по сайту, сам попадал
-# под ограничитель). Всё, чем владеет фид, переносится в references/ и в
-# английские датасеты; копия llms.txt сайта кладётся в references/.
+# Раз в сутки проверяем три файла vargov.ru до записи изменений в базу.
+# Каталог и llms.txt идут в references/, тексты на восьми языках — из products.jsonl.
+# После сетевого сбоя один раз повторяем на свежем узле GitHub.
 #
-# ЧЕГО ЗДЕСЬ НЕТ. Текстов на восьми языках — их в фиде нет, они пересобираются
-# локально из приватного репозитория сайта. Если сверка видит, что фид разошёлся
+# Если сверка видит, что фид разошёлся
 # с датасетами (новые артикулы, изменившиеся английские сниппеты), сценарий
 # завершается кодом 3, изменения фида всё равно записываются, а workflow заводит
 # issue «нужна локальная пересборка». Это сигнал, а не сбой.
@@ -32,6 +29,7 @@ on:
     branches: [main]
     paths:
       - "scripts/sync_from_feed.py"
+      - "scripts/test_sync_from_feed.py"
       - ".github/workflows/sync-from-feed.yml"
       # Карточка датасета на Hugging Face правится здесь — выгружать сразу, а не ночью.
       - "datasets/hf-README.md"
@@ -50,29 +48,40 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    steps:
+    outputs:
+      code: ${{ steps.sync.outputs.code }}
+    steps: &sync_steps
       - uses: actions/checkout@v6
 
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Сверить с фидом (два запроса к vargov.ru)
+      - name: Проверить обработку сетевых ошибок без доступа к сайту
+        run: python scripts/test_sync_from_feed.py
+
+      - name: Сверить каталог, llms.txt и тексты карточек
         id: sync
         run: |
-          set +e
-          python scripts/sync_from_feed.py
-          code=$?
-          set -e
+          code=0
+          python scripts/sync_from_feed.py || code=$?
           echo "code=$code" >> "$GITHUB_OUTPUT"
-          if [ "$code" = "1" ]; then
-            echo "::error::Источник недоступен или подозрителен — ничего не записано"
-            exit 1
-          fi
-          cat scan/feed-drift.md >> "$GITHUB_STEP_SUMMARY"
+          case "$code" in
+            0|3) cat scan/feed-drift.md >> "$GITHUB_STEP_SUMMARY" ;;
+            75)
+              if [ "$GITHUB_JOB" = "sync" ]; then
+                echo "::warning::Временная ошибка сети. Сверку повторит другой узел GitHub."
+                exit 0
+              fi
+              echo "::error::Оба узла не получили данные. Публикация отменена."
+              exit 75 ;;
+            *) echo "::error::Сверка остановлена (код $code). Публикация отменена."
+               exit "$code" ;;
+          esac
 
       - name: Закоммитить изменения фида
         id: commit
+        if: steps.sync.outputs.code == '0' || steps.sync.outputs.code == '3'
         run: |
           git config user.name "vargov-ai-kb sync"
           git config user.email "actions@users.noreply.github.com"
@@ -103,7 +112,7 @@ jobs:
           fi
 
       - name: Обновить датасет на Hugging Face
-        if: steps.commit.outputs.changed == 'true' || github.event_name != 'schedule'
+        if: steps.commit.outcome == 'success' && (steps.commit.outputs.changed == 'true' || github.event_name != 'schedule')
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
@@ -144,4 +153,12 @@ jobs:
       # Если сайт добавил награду, эталон (organization.jsonld) обновится этой же сверкой, и
       # сторож скажет, что тексты базы отстали: их число вписано руками, само не меняется.
       - name: Число наград в текстах не отстало от фида
+        if: steps.commit.outcome == 'success'
         run: python scripts/check_award_count.py
+
+  retry:
+    needs: sync
+    if: needs.sync.outputs.code == '75'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps: *sync_steps

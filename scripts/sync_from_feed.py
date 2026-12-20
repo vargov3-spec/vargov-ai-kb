@@ -2,23 +2,19 @@
 # -*- coding: utf-8 -*-
 """Ночная сверка базы знаний с первоисточником — фидом сайта.
 
-ЧТО ДЕЛАЕТ. Один раз скачивает https://vargov.ru/catalog.jsonld и
-https://vargov.ru/llms.txt (два запроса, не чаще раза в сутки — сервер общий) и
+ЧТО ДЕЛАЕТ. Загружает catalog.jsonld, llms.txt и datasets/products.jsonl с vargov.ru и
 переносит в базу знаний ТОЛЬКО то, чем владеет фид (снимки и ссылки на 3D-модели
 в базе богаче фида и остаются как есть):
 
-  references/catalog.jsonld       — у каждого Product поля фида (описание-сниппет,
-                                    снимки, награды, параметры элементов, сертификат,
-                                    3D-модели, адреса) заменяются полями из фида;
+  references/catalog.jsonld       — у каждого Product описание, награды, параметры
+                                    элементов, сертификат и адреса берутся из фида,
                                     новые артикулы добавляются; узлы Organization/
                                     Person в графе получают награды и sameAs фида
   references/organization.jsonld  — те же награды и sameAs у Organization
   en/datasets/*                   — английский сниппет по каждому артикулу
-  references/vargov.ru-llms.txt   — дословная копия llms.txt сайта с датой снятия
+  references/vargov.ru-llms.txt   — копия llms.txt сайта
 
-ЧЕГО НЕ ДЕЛАЕТ. Тексты на восьми языках (описание, «где уместна», стилистика) в
-фиде отсутствуют — они живут в приватном репозитории сайта и пересобираются
-локально (scripts/build_from_site.py). Если фид разошёлся с датасетами по составу
+Тексты на восьми языках берёт из products.jsonl. Если фид разошёлся с датасетами по составу
 артикулов или по английским сниппетам, сценарий пишет scan/feed-drift.md и
 завершается кодом 3 — workflow заводит issue, и локальная пересборка делается
 руками. Это не сбой, а сигнал.
@@ -30,12 +26,13 @@ products.jsonl и обновляется ночью, поэтому 22.09.2026 �
 LC0341 и LC0543-2 флаг стоял, а раздела «Награды» в карточке не было: появилась
 награда — нужна локальная пересборка.
 
-ЗАЩИТА ОТ 27.07.2026 (тогда сборщик закоммитил пустые файлы): при любой ошибке
-загрузки, при невалидном JSON, при < 500 Product в фиде или отсутствии
-Organization ничего не пишется и сценарий падает с кодом 1. Файлы никогда не
+ЗАЩИТА ОТ 27.07.2026. Все три файла загружаются и проверяются до записи.
+При невалидном JSON, < 500 Product в фиде или отсутствии
+Organization ничего не пишется. Файлы никогда не
 удаляются, артикулы из базы не выбрасываются (только добавляются).
 
-Запуск: python scripts/sync_from_feed.py [--feed-file path] [--llms-file path] [--dry-run]
+Запуск: python scripts/sync_from_feed.py [--feed-file path] [--llms-file path] [--products-file path] [--dry-run]
+75 — временная сетевая ошибка без записи, можно повторить на другом узле.
 Коды выхода: 0 — сверено (с изменениями или без), 1 — источник недоступен/подозрителен,
 3 — есть расхождения, требующие локальной пересборки (изменения фида при этом записаны).
 """
@@ -43,9 +40,12 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import http.client
 import json
+import socket
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -64,24 +64,40 @@ FEED_OWNED = ("name", "sku", "url", "sameAs", "category", "description",
               "brand", "manufacturer", "inLanguage")
 
 
-def fetch(url: str, timeout: int = 60, attempts: int = 3, pause: int = 90) -> bytes:
-    """Один запрос; при сбое ещё до двух повторов с паузой. Сайт тянет сборку по
-    крону каждые 5 минут, и прогон #7 (17.09.2026 14:28 UTC) попал в окно выкладки:
-    источник «недоступен», хотя через семь минут отдавался. Пауза 90 с покрывает окно."""
+class TemporaryFeedError(RuntimeError):
+    """Сеть недоступна или шлюз временно не отвечает."""
+
+
+def transient(exc: Exception) -> bool:
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code in (408, 502, 503, 504)
+    cause = exc.reason if isinstance(exc, urllib.error.URLError) else exc
+    return isinstance(cause, (TimeoutError, ConnectionError, http.client.IncompleteRead)) or (
+        isinstance(cause, socket.gaierror) and cause.errno == socket.EAI_AGAIN
+    )
+
+
+def fetch(url: str, timeout: int = 60, attempts: int = 2, pause: int = 90) -> bytes:
+    """Пауза покрывает короткое окно выкладки. Дальше повторит новый узел Actions."""
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
-    last: Exception | None = None
     for n in range(1, attempts + 1):
+        stage = "до получения заголовков HTTP"
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 if r.status != 200:
                     raise RuntimeError(f"{url}: HTTP {r.status}")
+                stage = "при загрузке тела ответа"
                 return r.read()
-        except Exception as e:  # noqa: BLE001 — любой сетевой сбой: ждём и повторяем
-            last = e
-            if n < attempts:
-                print(f"[сверка] {url}: попытка {n} не удалась ({e}); повтор через {pause} с", file=sys.stderr)
-                time.sleep(pause)
-    raise RuntimeError(f"{url}: {last}")
+        except (OSError, http.client.IncompleteRead) as e:
+            if not transient(e):
+                raise RuntimeError(f"{url}: {e}") from e
+            if isinstance(e, urllib.error.HTTPError):
+                stage = "ответ сервера"
+            if n == attempts:
+                raise TemporaryFeedError(f"{url}: {stage} ({e})") from e
+            print(f"[сверка] {url}: сбой {stage} ({e}), повтор через {pause} с", file=sys.stderr)
+            time.sleep(pause)
+    raise ValueError("attempts must be positive")
 
 
 def load_json(path: Path) -> dict:
@@ -119,28 +135,33 @@ def main() -> int:
     dry = a.dry_run
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
-    # 1. Источник. Любая беда здесь — выход 1 без записи.
+    # Сначала проверяем все три источника. Сетевой повтор не должен оставлять
+    # в рабочей копии новый каталог вместе со старыми текстами.
     try:
         feed_raw = a.feed_file.read_bytes() if a.feed_file else fetch(FEED_URL)
         llms_raw = a.llms_file.read_bytes() if a.llms_file else fetch(LLMS_URL)
-    except Exception as e:  # noqa: BLE001
-        print(f"ИСТОЧНИК НЕДОСТУПЕН: {e}", file=sys.stderr)
-        return 1
-    try:
+        llms_text = llms_raw.decode("utf-8")
         feed = json.loads(feed_raw.decode("utf-8"))
-    except Exception as e:  # noqa: BLE001
-        print(f"ФИД НЕ РАЗБИРАЕТСЯ КАК JSON: {e}", file=sys.stderr)
-        return 1
-    graph = feed.get("@graph") or []
-    products = by_type(graph, "Product")
-    orgs = by_type(graph, "Organization")
-    if len(products) < MIN_PRODUCTS or not orgs:
-        print(f"ФИД ПОДОЗРИТЕЛЕН: Product {len(products)}, Organization {len(orgs)} — ничего не пишу",
-              file=sys.stderr)
-        return 1
-    llms_text = llms_raw.decode("utf-8")
-    if "vargov" not in llms_text.lower() or len(llms_text) < 1000:
-        print(f"llms.txt ПОДОЗРИТЕЛЕН: {len(llms_text)} символов — ничего не пишу", file=sys.stderr)
+        graph = feed.get("@graph") if isinstance(feed, dict) else None
+        if not isinstance(graph, list) or not all(isinstance(n, dict) for n in graph):
+            raise ValueError("catalog.jsonld: неверный @graph")
+        products = by_type(graph, "Product")
+        orgs = by_type(graph, "Organization")
+        if len(products) < MIN_PRODUCTS or not orgs:
+            raise ValueError(f"Product {len(products)}, Organization {len(orgs)}")
+        if "vargov" not in llms_text.lower() or len(llms_text) < 1000:
+            raise ValueError(f"llms.txt: {len(llms_text)} символов")
+        rows_raw = (a.products_file.read_bytes() if a.products_file else fetch(PRODUCTS_URL)).decode("utf-8")
+        rows = [json.loads(line) for line in rows_raw.splitlines() if line.strip()]
+        if len(rows) < MIN_PRODUCTS or not all(
+            isinstance(r, dict) and r.get("code") and isinstance(r.get("text"), dict) for r in rows
+        ):
+            raise ValueError(f"products.jsonl: проверьте формат и количество строк ({len(rows)})")
+    except TemporaryFeedError as e:
+        print(f"ВРЕМЕННАЯ ОШИБКА СЕТИ: {e}", file=sys.stderr)
+        return 75
+    except (OSError, ValueError, RuntimeError) as e:
+        print(f"ОШИБКА ИСТОЧНИКА: {e}", file=sys.stderr)
         return 1
     print(f"фид: {len(graph)} узлов, Product {len(products)}; llms.txt {len(llms_text)} символов")
 
@@ -207,23 +228,11 @@ def main() -> int:
     #    = {type, paragraphs, whereItWorks, style[, madeToOrder]}; пустые поля
     #    опущены, а ключ, которого нет ни у кого, файл не несёт (см. carried). Тексты кладутся в канонические записи datasets/products.json,
     #    и из них тем же сборщиком печатаются все производные файлы: датасеты RU/EN,
-    #    CSV, оглавления разделов и 605 × 2 страниц карточек. Пока файл не отдаётся
-    #    (выкладка сайта идёт кроном), сценарий говорит об этом и тексты не трогает.
+    #    CSV, оглавления разделов и страницы карточек.
     ds_path = KB / "datasets" / "products.json"
     recs = load_json(ds_path)
     by_code = {r["code"]: r for r in recs}
     text_changed = 0
-    try:
-        rows_raw = (a.products_file.read_bytes() if a.products_file else fetch(PRODUCTS_URL)).decode("utf-8")
-        rows = [json.loads(line) for line in rows_raw.splitlines() if line.strip()]
-    except Exception as e:  # noqa: BLE001
-        # Не расхождение, а недоступность источника: тексты остаются прежними,
-        # issue не заводится — это попадёт только в сводку прогона.
-        rows = []
-        changed.append(f"(products.jsonl сайта не получен: {str(e)[:80]} — тексты на восьми языках не обновлялись)")
-    if rows and (len(rows) < MIN_PRODUCTS or not all(r.get("code") and isinstance(r.get("text"), dict) for r in rows)):
-        drift.append(f"products.jsonl подозрителен: строк {len(rows)} — тексты не обновлялись")
-        rows = []
     if rows:
         sys.path.insert(0, str(KB / "scripts"))
         from build_from_site import (CATEGORIES, snippet, write_datasets,  # noqa: E402
