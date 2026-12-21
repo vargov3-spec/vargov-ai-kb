@@ -46,6 +46,7 @@ DOCS = os.path.join(ROOT, "docs")
 RAW = "https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/"
 REPO = "https://github.com/vargov3-spec/vargov-ai-kb/"
 BASE = "https://vargov3-spec.github.io/vargov-ai-kb/"
+MAX_GUIDE = "https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-"
 # Написание имени — как на сайте и в логотипе (Organization.name в seo.ts, подпись
 # пресс-фото «© Vargov®Design» на vargov.ru/press): без пробела. До 03.10.2026 хаб
 # писал «Vargov® Design», и Organization хаба расходился с графом базы по имени.
@@ -248,6 +249,17 @@ def build():
         o.append('<li><a href="' + RAW + path + '"><code>' + esc(path) + "</code></a> — "
                  '<span class="muted">' + esc(note) + "</span></li>")
     o.append("</ul>")
+
+    o.append("<h2>Плагин Vargov®Design PRO для 3ds Max и Corona</h2>")
+    o.append('<p>Бесплатный плагин для Windows размещает композицию в вашей сцене и подбирает длину '
+             'проводов. Материалы Corona уже настроены. Поддержка 3ds Max 2026–2027 экспериментальная.</p>')
+    links = []
+    for lang, locale, download, guide in (
+            ("ru", "", "Скачать плагин", "Руководство на русском"),
+            ("en", "/en", "Download the plug-in", "English user guide")):
+        links.append(f'<span lang="{lang}"><a href="https://vargov.ru{locale}/3ds-max" hreflang="{lang}">'
+                     f'{download}</a> · <a href="{MAX_GUIDE}{lang.upper()}.md" hreflang="{lang}">{guide}</a></span>')
+    o.append('<p class="press-item">' + "<br>".join(links) + "</p>")
 
     o.append("<h2>Vargov®Design в прессе</h2>")
     o.append('<p class="press-item">International Design Awards (IDA)<br>'
@@ -461,6 +473,37 @@ def check_brand_graph():
     return problems
 
 
+def check_max_guides():
+    """Проверить карточки, ссылки на оба оригинала и оглавления автономных копий."""
+    problems = []
+    sections = ("start install requirements editions ceiling dimensions shapes rotation "
+                "g4 authors edit corona quote troubleshooting update mcp").split()
+    for lang, locale in (("ru", ""), ("en", "/en")):
+        guide = MAX_GUIDE + lang.upper() + ".md"
+        site = "https://vargov.ru" + locale + "/3ds-max"
+        path = f"guides/3ds-max-{lang}.md"
+        files = ["README.md", "docs/index.html", "llms.txt" if lang == "ru" else "en/llms.txt"]
+        if lang == "en":
+            files.append("zh/llms.txt")
+        for rel in files:
+            text = read(rel)
+            if text.count(guide) != 1 or text.count(site) != 1:
+                problems.append(f"{rel} — проверьте ссылки на плагин и руководство 3ds Max ({lang})")
+            if rel.endswith("llms.txt") and text.count(RAW + path) != 1:
+                problems.append(f"{rel} — нужна одна ссылка на {path}")
+        text = read(path)
+        targets = re.findall(r'\]\(([^)]+)\)', text)
+        if targets.count(guide) != 1 or targets.count(site) != 1 or any(
+                not url.startswith(("https://", "mailto:", "#")) for url in targets):
+            problems.append(f"{path} — проверьте ссылки в инструкции")
+        if ([url[1:] for url in targets if url.startswith("#")] != sections or
+                re.findall(r'<a id="([^"]+)"></a>', text) != sections):
+            problems.append(f"{path} — проверьте оглавление и якоря разделов")
+        if re.search(r"\bLC\d{4}", text, re.I):
+            problems.append(f"{path} — уберите пример с конкретным артикулом")
+    return problems
+
+
 def check_generated():
     """Сгенерированное не отстало от источников. Ничего не пишет. Список расхождений."""
     problems = []
@@ -484,6 +527,7 @@ def check_generated():
             problems.append(f"{rel} — нужна одна ссылка на публикацию D5 MAG о LC0564")
         if read(rel).count(interview) != 1:
             problems.append(f"{rel} — нужна одна ссылка на интервью Антона Варгова для IDA")
+    problems.extend(check_max_guides())
     return problems
 
 

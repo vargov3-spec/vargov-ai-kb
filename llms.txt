@@ -32,6 +32,11 @@
 - [Сервер на сайте](https://vargov.ru/api/mcp) — Streamable HTTP, в официальном реестре MCP как `ru.vargov/vargov-design`. Инструменты: search_compositions (по образу или форме элементов, по типу изделия), get_composition (факты карточки по коду LC), ask_brand (опубликованные ответы бренда со страницами-источниками), configurator_link (3D-конфигуратор с размерами зоны), dealers_and_showroom (официальные дилеры и шоурум в Москве). Для проекта за пределами России и СНГ сервер отдаёт контакт официального дилера этого региона, прямые контакты бренда — отдельным полем
 - [npm-пакет @vargov/mcp](https://www.npmjs.com/package/@vargov/mcp) — работает без сети, stdio (`npx -y @vargov/mcp`), в реестре как `io.github.vargov3-spec/vargov-mcp`. Инструменты: search_compositions, get_composition, build_configurator_link, how_to_get_bim (как выгрузить IFC4 и FBX), brand_facts, dealer_for_country (дилер региона по стране)
 
+## Плагин Vargov®Design PRO для 3ds Max и Corona
+
+- [Скачать бесплатный плагин](https://vargov.ru/3ds-max) для Windows. Плагин создаёт в сцене 3ds Max композицию с подвесами, креплениями и материалами Corona. Для настраиваемых моделей можно менять размеры, форму и плотность. Поддержка 3ds Max 2026–2027 экспериментальная.
+- [Руководство на русском](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md) · [Полный текст для ИИ](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/guides/3ds-max-ru.md) — установка MZP, выбор точки, готовые варианты, дополнительные G4, повторная правка и решение проблем. Чтобы проверить возможности модели, укажите полный артикул и редакцию плагина.
+
 ## База знаний и пресс-материалы
 
 - [knowledge/brand.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/brand.md) — проверенные факты о бренде

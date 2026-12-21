@@ -8,6 +8,16 @@
 
 **Что нового (октябрь 2026):** [knowledge/whats-new-2026-10.md](knowledge/whats-new-2026-10.md) — страница выгрузки IFC4, выгрузка FBX собранной композиции для 3ds Max, высота потолка, онлайн-ТЗ, окраска RAL, гальваника и покрытия металла JN, «Узнать стоимость», Help режим, витрины «по пространству».
 
+## Плагин Vargov®Design PRO для 3ds Max и Corona
+
+[Скачать плагин для Windows](https://vargov.ru/3ds-max) · [Руководство на русском](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md)
+
+[Download the Windows plug-in](https://vargov.ru/en/3ds-max) · [English user guide](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md)
+
+Бесплатный плагин размещает композицию прямо в сцене 3ds Max. Выберите артикул и укажите точку на потолке. Провода и крепления подстроятся автоматически. В настраиваемой модели можно менять размеры, форму и плотность, а в галерее выбрать готовую авторскую расстановку. Поддержка 3ds Max 2026–2027 экспериментальная.
+
+В базе доступны полные инструкции [на русском](guides/3ds-max-ru.md) и [на английском](guides/3ds-max-en.md) с оглавлением, проверкой установки и решением проблем при выборе точки. Если нужен отдельный FBX или IFC4, запросите экспорт в конфигураторе.
+
 ## Как собрать композицию
 
 [Инструкции по артикулам и примеры для ИИ](datasets/configurator-guides/README.md) · [English guide](datasets/configurator-guides/README.md#configuration-guides) · [Открытый Vargov MCP](https://github.com/vargov3-spec/vargov-mcp)
