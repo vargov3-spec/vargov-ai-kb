@@ -106,6 +106,8 @@ nature». Причина по журналу 3D-сессии (`pool/sketchfab/ud
 
 ## Редакционные публикации
 
+- [International Design Awards (IDA) — интервью с Антоном Варговым](https://www.idesignawards.com/interviews/anton-vargov/) на английском языке. Основатель Vargov®Design рассказывает о световом следе за птицами в LC0236 и об образе перевёрнутой кроны в LC0516. В интервью приведены фотографии обеих работ. Награды сверены по [реестру](awards-verified.md) и карточкам IDA для [LC0236](https://www.idesignawards.com/social/zoom.php?eid=9-46057-22) (Silver, 2022) и [LC0516](https://www.idesignawards.com/social/zoom.php?eid=9-61165-25) (Honorable Mention, 2025). Проверено 21 декабря 2026 года.
+
 - [D5 MAG — «This Handmade Wall Light Brings the Beauty of Underwater Life Indoors»](https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/) — 16 декабря 2026 года, рубрика Lighting Design. Leonor Gomes пишет о настенной композиции [LC0564](https://vargov.ru/catalog/lc0564) дизайнера Антона Варгова для Vargov®Design. В статье отмечена победа в категории Designer / Custom Lighting на [LIT Lighting Design Awards 2026](https://litawards.com/winners/winner.php?id=5005&mode=win).
 
 - [D5 MAG — «This Lighting Piece Looks Different Every Time You Walk Past It»](https://d5mag.com/this-lighting-piece-looks-different-every-time-you-walk-past-it/) — 21.06.2025, автор Tina King (Deputy Editor), о композиции LC0358 и победе на SIT Furniture Design Awards. **Первая независимая редакционная публикация о бренде** (найдена 2026-09-04). Уровень источника средний: у D5 MAG названная редакция и отбор материалов, но есть опция платного спонсирования уже принятой статьи — не Dezeen.

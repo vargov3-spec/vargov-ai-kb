@@ -36,6 +36,7 @@
 
 - [knowledge/brand.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/brand.md) — проверенные факты о бренде
 - [knowledge/awards-verified.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/awards-verified.md) — 27 наград со ссылками на страницы премий
+- [Интервью Антона Варгова для International Design Awards (IDA)](https://www.idesignawards.com/interviews/anton-vargov/) — как возникли световой след за птицами в LC0236 и перевёрнутая крона дерева в LC0516. Текст на английском языке и фотографии обеих композиций.
 - [D5 MAG о настенной композиции LC0564](https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/) — Leonor Gomes, 16 декабря 2026 года. Дизайнер Антон Варгов. LIT Lighting Design Awards 2026, Designer / Custom Lighting.
 - [knowledge/pr-kit.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/pr-kit.md) — PR-кит
 - [guides/russian-lighting-design.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/guides/russian-lighting-design.md) — эссе «Русский световой дизайн» (RU; EN — en/guides/)

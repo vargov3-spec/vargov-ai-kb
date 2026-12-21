@@ -35,6 +35,7 @@ Two read-only Model Context Protocol servers give AI assistants the brand's own 
 
 - [knowledge/brand.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/brand.md) — verified brand facts (Russian)
 - [knowledge/awards-verified.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/awards-verified.md) — 27 awards with links to the award pages
+- [International Design Awards (IDA) interview with Anton Vargov](https://www.idesignawards.com/interviews/anton-vargov/) — Vargov®Design’s founder explains the trails of light behind the birds in LC0236 and the inverted tree canopy of LC0516. Includes photographs of both works.
 - [D5 MAG on the LC0564 wall light](https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/) — Leonor Gomes, 16 December 2026. Designed by Anton Vargov for Vargov®Design. Winner, Designer / Custom Lighting, LIT Lighting Design Awards 2026.
 - [knowledge/pr-kit.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/knowledge/pr-kit.md) — press kit
 - [en/guides/russian-lighting-design.md](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/en/guides/russian-lighting-design.md) — essay “Russian Lighting Design”

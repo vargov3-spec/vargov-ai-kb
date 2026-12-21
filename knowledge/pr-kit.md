@@ -50,6 +50,14 @@ Anton Vargov is the founder and chief designer of Vargov® Design, based in Mosc
 - **ArchDaily** — обычно публикует завершённые интерьерные/архитектурные проекты, а не отдельные продукты — нужны реальные кейсы установки композиций Vargov в конкретных объектах с фото и данными архитектора. Кейсов с фото и данными архитектора в базе по-прежнему нет. С 16.10.2026 есть перечень объектов по данным официального дилера в Дубае — общественные места (салон Aldo Coppola в The Dubai Mall, Al Jimi Mall, The Lip Bunny Beauty) и обобщённо частные интерьеры ([[installations]]); раздел /projects показывает выставки «Русский дом» 2026 и Interlight 2025 и шоурум. Для ArchDaily этого мало — нужен один проект с фото и архитектором.
 - **ICONIC World** — профиль Антона Варгова в справочнике (iconic-world.com/directory/anton-vargov) **недоступен с 2026-09-04 (404)**: 301 на битый адрес, конечная страница iconic-awards.com/directory/anton-vargov отдаёт 404 (см. [[external-references]]). Ссылку в письмах и питчах не использовать, пока не найден новый адрес. Площадку курирует German Design Council — общий контакт: **iconicawards@gdc.de**, +49 69 24 74 48-600; продолжение письма ушло 04.09 (см. [[outreach-tracker]]).
 
+## Антон Варгов в International Design Awards
+
+[Интервью на английском языке и фотографии обеих композиций](https://www.idesignawards.com/interviews/anton-vargov/)
+
+В интервью International Design Awards основатель Vargov®Design Антон Варгов рассказывает, как создал ощущение полёта в [LC0236](https://vargov.ru/catalog/lc0236). Нити удерживают белых птиц, а их светящиеся кончики колышутся от движения воздуха. В основе [LC0516](https://vargov.ru/catalog/lc0516) лежит образ перевёрнутой кроны дерева. С разных точек видны новые слои белых лепестков и прозрачных капель.
+
+In an interview with the International Design Awards, Vargov®Design founder Anton Vargov explains how he created a sense of flight in [LC0236](https://vargov.ru/en/catalog/lc0236). The same threads that suspend each white bird leave a trail of light as their glowing tips stir in the breeze. For [LC0516](https://vargov.ru/en/catalog/lc0516), he imagined an inverted tree canopy that reveals layers of white petals and clear drops as you walk around it.
+
 ## Vargov®Design в D5 MAG
 
 [«This Handmade Wall Light Brings the Beauty of Underwater Life Indoors»](https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/) · Leonor Gomes · Lighting Design · 16 декабря 2026 года.

@@ -250,6 +250,11 @@ def build():
     o.append("</ul>")
 
     o.append("<h2>Vargov®Design в прессе</h2>")
+    o.append('<p class="press-item">International Design Awards (IDA)<br>'
+             '<a href="https://www.idesignawards.com/interviews/anton-vargov/" hreflang="en">'
+             'Интервью с Антоном Варговым на английском языке</a><br>'
+             'Основатель Vargov®Design рассказывает, как создал световой след за птицами в LC0236 '
+             'и как перевёрнутая крона дерева подсказала форму LC0516. В интервью есть фотографии обеих работ.</p>')
     o.append('<p class="press-item">D5 MAG · <time datetime="2026-12-16">16 декабря 2026</time><br>'
              '<a lang="en" href="https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/">'
              'This Handmade Wall Light Brings the Beauty of Underwater Life Indoors</a><br>'
@@ -472,10 +477,13 @@ def check_generated():
         problems.append(f"docs/index.html не печатает текущее число наград ({n_awards} в "
                         "organization.jsonld) — хаб не пересобран: python scripts/build_pages.py")
     article = "https://d5mag.com/this-handmade-wall-light-brings-the-beauty-of-underwater-life-indoors/"
+    interview = "https://www.idesignawards.com/interviews/anton-vargov/"
     for rel in ("docs/index.html", "llms.txt", "en/llms.txt", "zh/llms.txt",
                 "knowledge/pr-kit.md", "knowledge/external-references.md"):
         if read(rel).count(article) != 1:
             problems.append(f"{rel} — нужна одна ссылка на публикацию D5 MAG о LC0564")
+        if read(rel).count(interview) != 1:
+            problems.append(f"{rel} — нужна одна ссылка на интервью Антона Варгова для IDA")
     return problems
 
 
