@@ -28,7 +28,7 @@ Windows · 3ds Max 2020–2025 · 2026–2027 experimental · Beta 11 · 22 Dece
 ## Your first composition
 
 1. The free Vargov®Design PRO plug-in runs inside 3ds Max for Windows. It builds geometry, suspension wires and mounts with Corona materials in your scene. You can work directly in Max without the web configurator or an FBX import.
-2. Save a copy of the scene and open Vargov 3D. Start typing a code in the Article field or click the arrow on the right to open the list. Click a result or use the up and down arrow keys and press Enter. Esc closes the list. Selecting a model reveals its settings. In Full Beta 11 you can also paste a link from Share configuration on vargov.design into this field. The plug-in processes it locally.
+2. Save a copy of the scene and open Vargov 3D. Start typing a code in the Article field or click the arrow on the right to open the list. Click a result or use the up and down arrow keys and press Enter. Esc closes the list. Selecting a model reveals its settings. In Beta 11, including the starter from 3ddd, you can also paste a link from Share configuration on vargov.design into this field. The plug-in processes it locally.
 3. For your first pendant composition, create a horizontal Plane at ceiling height. Click Pick a point on the ceiling, then click inside the Plane. Check the lowest element in a side view.
 4. Change the dimensions, click “Apply” and save the MAX scene. If you see thumbnails in place of controls, choose a preset from the gallery. Its arrangement is fixed.
 
@@ -36,12 +36,12 @@ Windows · 3ds Max 2020–2025 · 2026–2027 experimental · Beta 11 · 22 Dece
 
 ## Install and open
 
-1. Download the full Beta 11 ZIP from vargov.ru. You can download it without access to GitHub. Extract the installer and instructions to a folder. You can then install the plug-in and use its catalogue offline.
+1. Download the ZIP from vargov.ru for all 2,512 designer presets immediately. You can download it without GitHub access. The 3ddd starter includes 1,200 presets. Extract the archive to a folder. Both packages support offline installation and use.
 2. Start 3ds Max in the profile you intend to use. Drag Vargov-3D-Setup.mzp into a viewport. Leave the contents of the MZP intact.
 3. The plug-in window opens after installation. To launch it again, click the three orange diamonds at the end of the main toolbar or press X and search for Vargov 3D.
 4. Use RU or EN to switch languages. The window title shows the version number.
 
-Starting with full Beta 9, the plug-in checks vargov.ru for updates in the background when you open it. If the server is unavailable, the plug-in tries GitHub. It downloads a compatible update, verifies the signature on the update metadata and checks the ZIP and MZP checksums. The update installs the next time you open the plug-in. To disable automatic updates, set the Windows environment variable VARGOV3D_AUTOUPDATE=0 and restart 3ds Max. The 3ddd Edition has no automatic updates.
+Automatic updates are enabled by default in the Full Beta 11 starter from 3ddd. When you open the plug-in, it checks vargov.ru in the background and tries GitHub if the server is unavailable. It verifies the signature on the update metadata and the ZIP and MZP checksums. Once the download finishes, close and reopen the plug-in window. The first successful update expands the gallery from 1,200 to 2,512 presets at no charge. Your installed presets remain available offline. To disable automatic updates, set the Windows environment variable VARGOV3D_AUTOUPDATE=0 and restart 3ds Max.
 
 <a id="requirements"></a>
 
@@ -61,7 +61,7 @@ The bundled catalogue works offline. Downloads, external 3ddd pages and sending 
 
 Full Beta 11 supports 449 articles. Of these, 340 are adjustable, 44 are ready to place and 65 are available only through the gallery. The 2,512 designer compositions cover 213 articles. Some of those articles also have adjustable models. The 340 adjustable products offer 995 element size options in total.
 
-The 3ddd Edition Beta 9 includes 449 products, 21 shapes and 2,370 designer compositions. Both editions offer the same 995 element size options across 340 adjustable products. Full Beta 11 supports configurator links and automatic updates. To update the 3ddd Edition, download the new archive from the marketplace and install it manually.
+The Full Beta 11 starter from 3ddd or 3dsky includes all 449 products, 21 shapes, 995 element sizes across 340 adjustable products, configurator link import, materials and textures. The initial gallery includes 1,200 designer presets for 213 products. The first successful automatic update installs the complete package from vargov.ru free of charge, bringing the gallery to 2,512 presets.
 
 The “Article” field lists 449 products available in the plug-in. The MCP reference covers 629 catalogue codes. Check the entry for plug-in availability, placement mode and built-in designer presets.
 
@@ -96,7 +96,7 @@ In panel order the shapes are cube / box, sphere, dome, cone, cylinder, pyramid,
 
 Start with medium density. Airy increases the space between elements and dense reduces it. Choose the custom option to enter an exact count.
 
-For a new composition, dimensions and density determine the number of elements. In custom mode, full Beta 11 accepts 1 to 1,500 elements and 3ddd Edition Beta 9 accepts 2 to 1,500. Earlier compositions may retain their original limits. If space is tight, enlarge the zone, reduce the count or use smaller elements.
+For a new composition, dimensions and density determine the number of elements. In custom mode, Beta 11 accepts 1 to 1,500 elements, including immediately after installation from 3ddd. Earlier compositions may retain their original limits. If space is tight, enlarge the zone, reduce the count or use smaller elements.
 
 <a id="rotation"></a>
 
@@ -128,7 +128,7 @@ In the embedded gallery, select a thumbnail and check the variant number. Click 
 
 Designer presets preserve the original dimensions and arrangement. To change dimensions, use the adjustable mode if available for your model. A ready model may offer placement only.
 
-In the full edition, “3ddd ↗” opens an external selection when there are no built-in presets. For 226 codes this is an article search, and for 10 it opens the ribbon series. Downloads there follow the platform’s terms.
+If a preset is missing after installation from 3ddd, check your internet connection and allow the free update to expand the gallery from 1,200 to 2,512 presets. You can also install the complete package directly from vargov.ru. When a product has no built-in presets, the “3ddd ↗” button opens an external collection. The platform’s download terms apply.
 
 <a id="edit"></a>
 
@@ -175,9 +175,9 @@ Try to reproduce the issue in an empty scene with a Plane. Send support the Max,
 
 ## Update, uninstall and usage terms
 
-Full Beta 9 and Beta 10 get the Beta 11 update from vargov.ru. Full Beta 8 needs access to GitHub. If the update is unavailable or you are switching from 3ddd Edition Beta 5–9, install Full Beta 11 manually. Save a copy of your scene, finish picking or editing and close the plug-in window. Extract the ZIP from vargov.ru and drag Vargov-3D-Setup.mzp into a 3ds Max viewport in the same profile. You can keep the previous installation in place.
+If you have 3ddd Edition Beta 8 or an earlier marketplace edition, install Beta 11 manually once. Full Beta 9 and Beta 10 get updates from vargov.ru. Full Beta 8 needs GitHub access. For manual installation, save a copy of the scene, finish picking or editing and close the plug-in window. Extract the ZIP from vargov.ru and drag Vargov-3D-Setup.mzp into a 3ds Max viewport in the same profile. You can keep the previous installation in place.
 
-Starting with full Beta 9, the plug-in checks vargov.ru for updates in the background when you open it. If the server is unavailable, the plug-in tries GitHub. It downloads a compatible update, verifies the signature on the update metadata and checks the ZIP and MZP checksums. The update installs the next time you open the plug-in. To disable automatic updates, set the Windows environment variable VARGOV3D_AUTOUPDATE=0 and restart 3ds Max. The 3ddd Edition has no automatic updates.
+Automatic updates are enabled by default in the Full Beta 11 starter from 3ddd. When you open the plug-in, it checks vargov.ru in the background and tries GitHub if the server is unavailable. It verifies the signature on the update metadata and the ZIP and MZP checksums. Once the download finishes, close and reopen the plug-in window. The first successful update expands the gallery from 1,200 to 2,512 presets at no charge. Your installed presets remain available offline. To disable automatic updates, set the Windows environment variable VARGOV3D_AUTOUPDATE=0 and restart 3ds Max.
 
 To remove the plug-in, open it, press F11, run Vargov3D_Uninstall() in MAXScript Listener and confirm. Restart Max. Placed objects remain in saved scenes.
 
@@ -187,7 +187,7 @@ The plug-in is free for personal and commercial visualization. Resale and separa
 
 ## Get help in Claude and ChatGPT
 
-With Vargov®Design connected, ask for the full 3ds Max plug-in guide or a specific step. To look up a model, give its exact article code, edition and optional preset number.
+In a chat connected to Vargov®Design, ask for the complete 3ds Max plug-in guide or help with a specific step. To check a model, supply the full product code and preset ID. Select 3ddd Edition for the initial gallery. Once you have all 2,512 presets, select the full edition.
 
 Try “How do I install the MZP?”, “Why can’t I pick the ceiling in 3ds Max?”, “Does my model support extra G4 lamps in the plug-in?” or “How do I edit the composition after reopening a MAX file?”.
 
@@ -195,7 +195,7 @@ The remote server is https://vargov.ru/api/mcp. Use ask_brand for help. In a loc
 
 For a separate FBX or IFC4 model, request a configurator export with dimensions. The MZP is an installer for the plug-in.
 
-## Verify the download
+## Verify the complete download from vargov.ru
 
 Size in bytes — 395340966
 
@@ -203,10 +203,14 @@ ZIP SHA-256 `8a0a743091300f64f5d9ca208be886f623ac7a5e78a8d0210dd2b6ca15b38888`
 
 MZP SHA-256 `7d2e431f9ca739f7a8c6cbfbb3cd46b53fe2ff673b0f76287ecce7472538a485`
 
-### 3ddd Edition Beta 9 · 207046078 bytes
+## Starter package from 3ddd and 3dsky · Full Beta 11
 
-ZIP SHA-256 `3ecc59029ebdd156dfc504ce57203997014d41ad2789b8ab2f38004c92189f39`
+After installation the plug-in starts downloading the complete package from vargov.ru in the background (395 MB). Once the download finishes, close the plug-in window and reopen it using the Vargov 3D icon. To disable automatic downloads, set VARGOV3D_AUTOUPDATE=0 before starting 3ds Max.
 
-MZP SHA-256 `1aa877f1f321bd34248341b6893ca9d2071ce392c55c0c48ec7401c5cb429342`
+Vargov-3D-3ddd.zip · 208422038 bytes
+
+ZIP SHA-256 `b9304ffe67935a72cf7b2bf83b0b3e3657133f2691bf45d4eb7eee3ec7f9c87e`
+
+MZP SHA-256 `8da5512a313abf482e641ab88ad3e66cc2c228a24ca9dab096ed22ee1738d1d5`
 
 [info@vargov.ru](mailto:info@vargov.ru)
