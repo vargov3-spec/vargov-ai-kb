@@ -34,7 +34,7 @@
 
 ## 适用于 3ds Max 和 Corona 的 Vargov®Design PRO 插件
 
-- [下载免费的 Windows 插件](https://vargov.ru/en/3ds-max)。在 3ds Max 场景中创建带有吊线、固定件和 Corona 材质的灯光组合。可调型号支持更改尺寸、形状和密度。对 3ds Max 2026–2027 的支持仍处于实验阶段。
+- [下载免费的 Windows 插件](https://vargov.ru/en/3ds-max)。在 3ds Max 场景中创建带有吊线、固定件和 Corona 材质的灯光组合。在 Beta 12 中，展开带有 PRO 标志的 Tools 面板，即可按照片搜索、将吊灯居中放置在桌子上方、更换型号、调整布局、与配置器互传链接或导出 PDF 规格表。窗口底部可调整视口可见性。新组合的材质使用 3ds Max 内置贴图。对 3ds Max 2026–2027 的支持仍处于实验阶段。
 - [英文使用指南](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md) · [英文全文](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/guides/3ds-max-en.md) — 安装 MZP、选择安装点、应用预设、添加 G4 灯、重新编辑和故障排查。查询某个型号的功能时，请提供完整货号和插件版本。
 
 ## 知识库与新闻资料

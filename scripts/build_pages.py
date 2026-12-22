@@ -251,8 +251,11 @@ def build():
     o.append("</ul>")
 
     o.append("<h2>Плагин Vargov®Design PRO для 3ds Max и Corona</h2>")
-    o.append('<p>Бесплатный плагин для Windows размещает композицию в вашей сцене и подбирает длину '
-             'проводов. Материалы Corona уже настроены. Поддержка 3ds Max 2026–2027 экспериментальная.</p>')
+    o.append('<p>В бесплатном плагине для Windows выберите модель по фото и разместите подвес над '
+             'столом. В Beta 12 раздел «Инструменты» со значком PRO позволяет менять модель и расстановку, '
+             'обмениваться ссылками с конфигуратором и сохранять спецификацию проекта в PDF. '
+             'Материалы Corona для новых композиций используют встроенные карты 3ds Max. '
+             'Поддержка 3ds Max 2026–2027 экспериментальная.</p>')
     links = []
     for lang, locale, download, guide in (
             ("ru", "", "Скачать плагин", "Руководство на русском"),
@@ -477,7 +480,7 @@ def check_max_guides():
     """Проверить карточки, ссылки на оба оригинала и оглавления автономных копий."""
     problems = []
     sections = ("start install requirements editions ceiling dimensions shapes rotation "
-                "g4 authors edit corona quote troubleshooting update mcp").split()
+                "g4 authors edit corona quote troubleshooting update tools placement links viewport pdf mcp").split()
     for lang, locale in (("ru", ""), ("en", "/en")):
         guide = MAX_GUIDE + lang.upper() + ".md"
         site = "https://vargov.ru" + locale + "/3ds-max"

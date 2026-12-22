@@ -1,7 +1,7 @@
 # Vargov®Design — llms-full.txt
 
 Полная карта на двух языках: дословно llms.txt (RU) и en/llms.txt (EN) этого
-репозитория, склеенные сборщиком scripts/build_pages.py. Собрано 2026-12-21.
+репозитория, склеенные сборщиком scripts/build_pages.py. Собрано 2026-12-22.
 Китайская версия — отдельный файл zh/llms.txt (ссылка — в разделах
 «Языковые версии» / «Language versions» ниже).
 
@@ -51,7 +51,7 @@ knowledge/awards-verified.md. Факты о бренде — knowledge/brand.md.
 
 ## Плагин Vargov®Design PRO для 3ds Max и Corona
 
-- [Скачать бесплатный плагин](https://vargov.ru/3ds-max) для Windows. Плагин создаёт в сцене 3ds Max композицию с подвесами, креплениями и материалами Corona. Для настраиваемых моделей можно менять размеры, форму и плотность. Поддержка 3ds Max 2026–2027 экспериментальная.
+- [Скачать бесплатный плагин](https://vargov.ru/3ds-max) для Windows. Плагин создаёт в сцене 3ds Max композицию с подвесами, креплениями и материалами Corona. В Beta 12 откройте «Инструменты» со значком PRO для поиска по фото, размещения над столом, замены модели, изменения расстановки, обмена ссылками с конфигуратором и выгрузки PDF. Управление видимостью во вьюпорте находится внизу окна. Материалы новых композиций используют встроенные карты 3ds Max. Поддержка 3ds Max 2026–2027 экспериментальная.
 - [Руководство на русском](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md) · [Полный текст для ИИ](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/guides/3ds-max-ru.md) — установка MZP, выбор точки, готовые варианты, дополнительные G4, повторная правка и решение проблем. Чтобы проверить возможности модели, укажите полный артикул и редакцию плагина.
 
 ## База знаний и пресс-материалы
@@ -165,7 +165,7 @@ Two read-only Model Context Protocol servers give AI assistants the brand's own 
 
 ## Vargov®Design PRO plug-in for 3ds Max and Corona
 
-- [Download the free Windows plug-in](https://vargov.ru/en/3ds-max). Build a composition in your 3ds Max scene with suspension wires, mounts and Corona materials. Adjustable models let you change the dimensions, shape and density. Support for 3ds Max 2026–2027 is experimental.
+- [Download the free Windows plug-in](https://vargov.ru/en/3ds-max). Build a composition in your 3ds Max scene with suspension wires, mounts and Corona materials. In Beta 12, expand Tools PRO to search by photo, centre a pendant over a table, replace a model, vary the layout, exchange links with the configurator or save a PDF specification. Adjust viewport visibility at the bottom of the window. New compositions use native 3ds Max maps. Support for 3ds Max 2026–2027 is experimental.
 - [English user guide](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md) · [Full text for AI assistants](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/guides/3ds-max-en.md) — MZP installation, surface picking, designer presets, optional G4 lamps, editing saved scenes and troubleshooting. For model-specific help, include the full article code and plug-in edition.
 
 ## Knowledge base and press materials

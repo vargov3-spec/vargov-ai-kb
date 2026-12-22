@@ -1,8 +1,8 @@
 # Vargov®Design PRO for 3ds Max and Corona — user guide
 
-Windows · 3ds Max 2020–2025 · 2026–2027 experimental · Beta 11 · 22 December 2026
+Windows · 3ds Max 2020–2025 · 2026–2027 experimental · Beta 12 · 22 December 2026
 
-[Latest guide on GitHub](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md) · [Download ZIP, 395 MB](https://vargov.ru/models/3ds-max/beta.11/Vargov-3D-Setup.zip) · [Plug-in page](https://vargov.ru/en/3ds-max) · [Video chapters](https://vargov.ru/en/video) · [3ddd Edition](https://3dsky.org/3dmodels/show/vargov-r-design-pro-dlia-3ds-max-i-corona-3ddd-edition) · [Русский](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md)
+[Latest guide on GitHub](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md) · [Download ZIP, 419 MB](https://vargov.ru/models/3ds-max/beta.12/Vargov-3D-Setup.zip) · [Plug-in page](https://vargov.ru/en/3ds-max) · [Video chapters](https://vargov.ru/en/video) · [3ddd Edition](https://3dsky.org/3dmodels/show/vargov-r-design-pro-dlia-3ds-max-i-corona-3ddd-edition) · [Русский](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md)
 
 ## Contents
 
@@ -21,14 +21,19 @@ Windows · 3ds Max 2020–2025 · 2026–2027 experimental · Beta 11 · 22 Dece
 13. [Request a quote](#quote)
 14. [Troubleshooting picking, editing and toolbar issues](#troubleshooting)
 15. [Update, uninstall and usage terms](#update)
-16. [Get help in Claude and ChatGPT](#mcp)
+16. [What’s new in Beta 12 and where to find Tools PRO](#tools)
+17. [Place a pendant above a table or kitchen island](#placement)
+18. [Transfer a layout between the configurator and 3ds Max](#links)
+19. [Viewport visibility and the central cube](#viewport)
+20. [Save a project specification as a PDF](#pdf)
+21. [Get help in Claude and ChatGPT](#mcp)
 
 <a id="start"></a>
 
 ## Your first composition
 
 1. The free Vargov®Design PRO plug-in runs inside 3ds Max for Windows. It builds geometry, suspension wires and mounts with Corona materials in your scene. You can work directly in Max without the web configurator or an FBX import.
-2. Save a copy of the scene and open Vargov 3D. Start typing a code in the Article field or click the arrow on the right to open the list. Click a result or use the up and down arrow keys and press Enter. Esc closes the list. Selecting a model reveals its settings. In Beta 11, including the starter from 3ddd, you can also paste a link from Share configuration on vargov.design into this field. The plug-in processes it locally.
+2. Save a copy of the scene and open Vargov 3D. Enter a product code in the Article field or open Tools PRO and choose a model in the photo catalogue. To place a new composition from a link, paste the link from “Share configuration” into the Article field. The plug-in reads it locally.
 3. For your first pendant composition, create a horizontal Plane at ceiling height. Click Pick a point on the ceiling, then click inside the Plane. Check the lowest element in a side view.
 4. Change the dimensions, click “Apply” and save the MAX scene. If you see thumbnails in place of controls, choose a preset from the gallery. Its arrangement is fixed.
 
@@ -41,27 +46,25 @@ Windows · 3ds Max 2020–2025 · 2026–2027 experimental · Beta 11 · 22 Dece
 3. The plug-in window opens after installation. To launch it again, click the three orange diamonds at the end of the main toolbar or press X and search for Vargov 3D.
 4. Use RU or EN to switch languages. The window title shows the version number.
 
-Automatic updates are enabled by default in the Full Beta 11 starter from 3ddd. When you open the plug-in, it checks vargov.ru in the background and tries GitHub if the server is unavailable. It verifies the signature on the update metadata and the ZIP and MZP checksums. Once the download finishes, close and reopen the plug-in window. The first successful update expands the gallery from 1,200 to 2,512 presets at no charge. Your installed presets remain available offline. To disable automatic updates, set the Windows environment variable VARGOV3D_AUTOUPDATE=0 and restart 3ds Max.
-
 <a id="requirements"></a>
 
 ## Compatibility and tested versions
 
 The Windows release targets 3ds Max 2020–2027. Support for 2026 and 2027 is experimental. Rendering requires Chaos Corona compatible with your version of Max.
 
-We tested pasting a link, recalculating the composition and undoing changes in full Beta 8 with 3ds Max 2020.3. Try these steps in a copy of your scene before using Beta 11 on a project.
+We tested the new tools in 3ds Max 2020 on sample scenes. Before starting a project, make a copy of your file and test placement, editing and cancellation.
 
 For 2021–2027 the Python and Qt interface was tested with simulated Max calls. A full session in those Max releases is still unverified. Start in an empty test scene.
 
-The bundled catalogue works offline. Downloads, external 3ddd pages and sending enquiries require an internet connection.
+The full catalogue, photo search, layouts and materials work locally. You need internet access to download updates, open websites and send a quote request.
 
 <a id="editions"></a>
 
 ## Full edition and 3ddd Edition
 
-Full Beta 11 supports 449 articles. Of these, 340 are adjustable, 44 are ready to place and 65 are available only through the gallery. The 2,512 designer compositions cover 213 articles. Some of those articles also have adjustable models. The 340 adjustable products offer 995 element size options in total.
+Full Beta 12 supports 449 articles. Of these, 340 are adjustable, 44 are ready to place and 65 are available only through the gallery. The 2,512 designer compositions cover 214 articles. Some of those articles also have adjustable models. The 340 adjustable products offer 995 element size options in total.
 
-The Full Beta 11 starter from 3ddd or 3dsky includes all 449 products, 21 shapes, 995 element sizes across 340 adjustable products, configurator link import, materials and textures. The initial gallery includes 1,200 designer presets for 213 products. The first successful automatic update installs the complete package from vargov.ru free of charge, bringing the gallery to 2,512 presets.
+The Full Beta 11 starter on 3ddd and 3dsky includes all 449 products, 21 shapes and 1,200 original layouts for 213 products. It first updates automatically to Full Beta 11 with 2,512 layouts. The next update adds the Beta 12 tools. To go straight to Beta 12, install the full package from vargov.ru over the starter.
 
 The “Article” field lists 449 products available in the plug-in. The MCP reference covers 629 catalogue codes. Check the entry for plug-in availability, placement mode and built-in designer presets.
 
@@ -96,7 +99,7 @@ In panel order the shapes are cube / box, sphere, dome, cone, cylinder, pyramid,
 
 Start with medium density. Airy increases the space between elements and dense reduces it. Choose the custom option to enter an exact count.
 
-For a new composition, dimensions and density determine the number of elements. In custom mode, Beta 11 accepts 1 to 1,500 elements, including immediately after installation from 3ddd. Earlier compositions may retain their original limits. If space is tight, enlarge the zone, reduce the count or use smaller elements.
+Dimensions and density determine the element count in a new composition. The custom range of 1 to 1,500 elements applies to Full Beta 12 and to the Full Beta 11 starter from 3ddd. Older scenes may retain their original limits. If space is tight, enlarge the zone, reduce the count or use smaller elements.
 
 <a id="rotation"></a>
 
@@ -114,9 +117,11 @@ With a fixed orientation, rotation is limited to a plane. If fittings intersect,
 
 If the product and selected sizes support G4 lamps, enable “Add G4 lamps to the composition”. For a new composition, enter 1 to 500 extra lamps in the G4 field, subject to available space. When editing an older scene, check the limit shown for that field.
 
-Check the result in the viewport. Clear the checkbox to remove the extra lamps while keeping the main elements.
+For an existing composition, select a part or the central cube and click “Edit selected” first. In Parameters enable “Add G4 lamps to the composition”, set the G4 count, check the preview and click “Apply”. While “Edit selected” is still visible, the panel count is for the next placement.
 
 The G4 count is separate from the main element count. The panel shows 2 W per extra G4 lamp. This figure covers only the additional lamps.
+
+To remove the extra lamps, switch the option off while editing and apply the change. The main elements stay in place.
 
 <a id="authors"></a>
 
@@ -129,6 +134,8 @@ In the embedded gallery, select a thumbnail and check the variant number. Click 
 Designer presets preserve the original dimensions and arrangement. To change dimensions, use the adjustable mode if available for your model. A ready model may offer placement only.
 
 If a preset is missing after installation from 3ddd, check your internet connection and allow the free update to expand the gallery from 1,200 to 2,512 presets. You can also install the complete package directly from vargov.ru. When a product has no built-in presets, the “3ddd ↗” button opens an external collection. The platform’s download terms apply.
+
+Full Beta 12 includes original layouts for 214 products. The 3ddd starter covers 213 products before the first update.
 
 <a id="edit"></a>
 
@@ -145,9 +152,9 @@ If a preset is missing after installation from 3ddd, check your internet connect
 
 Check that Corona is installed for your Max release. In Render Setup choose Corona, set the camera, light the interior and adjust exposure. Start with a small test render.
 
-The plug-in assigns Corona materials from the original design scenes. If a source material is unavailable, some parts use basic glass, ceramic or metal settings.
+Full Beta 12 includes self-contained Corona materials for new compositions. Built-in 3ds Max maps replace external bitmap textures. Cables, wires and ceiling mounts have standard material presets. Emissive parts use CoronaLightMtl. Existing scenes are not rebuilt automatically.
 
-The ZIP includes a selection of material maps. Finishes, colours and reflections may differ from the original render. To inspect a material, use Pick Material from Object in the 3ds Max Material Editor and click the part. If you see Missing DLL or materials are missing, check that Corona is installed for your version of 3ds Max.
+To adjust a finish or brightness, sample the part in the 3ds Max Material Editor. Procedural patterns and reflections can differ from the original render. If you see Missing DLL, check that Corona is compatible with your version of 3ds Max.
 
 <a id="quote"></a>
 
@@ -161,7 +168,7 @@ The ZIP includes a selection of material maps. Finishes, colours and reflections
 
 ## Troubleshooting picking, editing and toolbar issues
 
-If you see “Finish picking the ceiling point first”, press Esc or right-click, wait for the dialog to return and finish the current action. If this repeats in an older build, save the scene, restart Max and install full Beta 11.
+If you see “Finish picking the ceiling point first”, press Esc or right-click, wait for the dialog to return and finish the current action. If this repeats in an older build, save the scene, restart Max and install full Beta 12.
 
 If the point is unsuitable, the plug-in returns to settings with a hint. Click the pick button again. Use a horizontal ceiling for pendants, a flat vertical wall for wall lights and a level floor for floor lamps. Check object snaps and make sure nothing blocks the surface. Press Esc or right-click to cancel.
 
@@ -175,7 +182,7 @@ Try to reproduce the issue in an empty scene with a Plane. Send support the Max,
 
 ## Update, uninstall and usage terms
 
-If you have 3ddd Edition Beta 8 or an earlier marketplace edition, install Beta 11 manually once. Full Beta 9 and Beta 10 get updates from vargov.ru. Full Beta 8 needs GitHub access. For manual installation, save a copy of the scene, finish picking or editing and close the plug-in window. Extract the ZIP from vargov.ru and drag Vargov-3D-Setup.mzp into a 3ds Max viewport in the same profile. You can keep the previous installation in place.
+If you have 3ddd Edition Beta 8 or an earlier marketplace edition, install Beta 12 manually. Full Beta 9–11 receive updates from vargov.ru. Full Beta 8 needs GitHub access. For a manual update, save a copy of the scene, finish placement or editing, and close the plug-in window. Extract the ZIP from vargov.ru and drag Vargov-3D-Setup.mzp into a 3ds Max viewport in the same profile. You can leave the previous installation in place.
 
 Automatic updates are enabled by default in the Full Beta 11 starter from 3ddd. When you open the plug-in, it checks vargov.ru in the background and tries GitHub if the server is unavailable. It verifies the signature on the update metadata and the ZIP and MZP checksums. Once the download finishes, close and reopen the plug-in window. The first successful update expands the gallery from 1,200 to 2,512 presets at no charge. Your installed presets remain available offline. To disable automatic updates, set the Windows environment variable VARGOV3D_AUTOUPDATE=0 and restart 3ds Max.
 
@@ -183,11 +190,61 @@ To remove the plug-in, open it, press F11, run Vargov3D_Uninstall() in MAXScript
 
 The plug-in is free for personal and commercial visualization. Resale and separate redistribution of models are prohibited. Use the ZIP linked in this guide.
 
+After the first 3ddd starter update, check the version in the title bar. Full Beta 11 will receive Beta 12 on its next update. To skip the intermediate step, install Full Beta 12 manually in the same Max profile.
+
+<a id="tools"></a>
+
+## What’s new in Beta 12 and where to find Tools PRO
+
+Expand “Tools” with the PRO badge in the main window. All tools come with the full Beta 12 installer at no extra cost or download.
+
+Open “Vargov®Design catalogue” to search by product code, name or filters. Choose “By photo” or drop an image into the window to find similar models. Click the star to save a favourite. The Recent tab lists your latest selections.
+
+To try a different product, select an adjustable composition, click “Replace model” and choose another adjustable model. Check the element sizes and extra G4 lamps. “Composition variant” rearranges the elements while preserving the product code, shape and overall dimensions. For an existing composition, click “Edit selected” first and “Apply” after reviewing the result.
+
+The same section lets you place a pendant above an object, open a layout in the configurator, apply a link and save a PDF specification. Viewport controls are always at the bottom of the window.
+
+<a id="placement"></a>
+
+## Place a pendant above a table or kitchen island
+
+1. Finish the current placement with “Apply” or “Cancel”. Choose an adjustable pendant. Select a single object with geometry in the scene, such as a table. Expand Tools PRO and click “Place above object”.
+2. Check the object name, dimensions and angle under the button. Set the composition length and width, bottom clearance above the object and approximate ceiling gap.
+3. Click “Pick horizontal ceiling” and indicate a horizontal surface above the object. The plug-in calculates the height and centres the composition over the object. Check clearance in a side view and click “Apply”.
+
+<a id="links"></a>
+
+## Transfer a layout between the configurator and 3ds Max
+
+Choose “Share configuration” on https://vargov.design/. To place a new composition, paste the link into the Article field and pick a placement point.
+
+To change an existing adjustable composition, select it, expand Tools PRO and open “Link from configurator”. Paste a supported link and click “Apply” below the field. Review the layout and finish editing with “Apply” at the bottom of the window.
+
+To view a compatible layout from Max in a browser, click “Open in configurator”. Use “Share configuration” on the website to copy the link.
+
+<a id="viewport"></a>
+
+## Viewport visibility and the central cube
+
+Select a composition or one of its parts. While editing, the settings affect the current composition. Find “Viewport visibility” above the bottom buttons.
+
+Enable “Bounding boxes” for a simpler display or “Hide cables and wires” to inspect the arrangement. You can enable both at once. These options affect the viewport only and leave the render unchanged.
+
+Select the central cube to select a composition. In the top view, the logo and product code next to it help identify the model in the scene.
+
+<a id="pdf"></a>
+
+## Save a project specification as a PDF
+
+1. Check the Vargov®Design compositions in the scene and finish editing. Select RU or EN. Expand Tools PRO and click “Specification PDF”.
+2. Review the suggested file name with the product code and choose a folder. Each recognised composition has its own page. Check the element counts, dimensions and available links to the layouts.
+3. Use this PDF to discuss the project and request a quote. Agree on a technical brief with the factory before production and installation.
+
 <a id="mcp"></a>
 
 ## Get help in Claude and ChatGPT
 
-In a chat connected to Vargov®Design, ask for the complete 3ds Max plug-in guide or help with a specific step. To check a model, supply the full product code and preset ID. Select 3ddd Edition for the initial gallery. Once you have all 2,512 presets, select the full edition.
+In a chat connected to Vargov®Design, ask for the complete 3ds Max plug-in guide or help with a specific step. Supply the product code, preset ID and version from the title bar. Select 3ddd Edition for the starter gallery. To get the new tools and the layout assignments in Full Beta 12, let the 3ddd starter update twice or install Beta 12 manually.
 
 Try “How do I install the MZP?”, “Why can’t I pick the ceiling in 3ds Max?”, “Does my model support extra G4 lamps in the plug-in?” or “How do I edit the composition after reopening a MAX file?”.
 
@@ -197,15 +254,15 @@ For a separate FBX or IFC4 model, request a configurator export with dimensions.
 
 ## Verify the complete download from vargov.ru
 
-Size in bytes — 395340966
+Size in bytes — 419342865
 
-ZIP SHA-256 `8a0a743091300f64f5d9ca208be886f623ac7a5e78a8d0210dd2b6ca15b38888`
+ZIP SHA-256 `16bc492204d40ab05b4eefa348c868847c058d78f93589da44f1e1626d184e9c`
 
-MZP SHA-256 `7d2e431f9ca739f7a8c6cbfbb3cd46b53fe2ff673b0f76287ecce7472538a485`
+MZP SHA-256 `384cde2503d0095ec4497c458bab06c6803ed10e4e166173e772e0b48ec39324`
 
 ## Starter package from 3ddd and 3dsky · Full Beta 11
 
-After installation the plug-in starts downloading the complete package from vargov.ru in the background (395 MB). Once the download finishes, close the plug-in window and reopen it using the Vargov 3D icon. To disable automatic downloads, set VARGOV3D_AUTOUPDATE=0 before starting 3ds Max.
+The first download installs the full Beta 11 gallery. Close and reopen the plug-in window once the download completes. The next update brings Beta 12. To go straight to Beta 12, install the full download above in the same 3ds Max profile. To disable automatic downloads, set VARGOV3D_AUTOUPDATE=0 before starting 3ds Max.
 
 Vargov-3D-3ddd.zip · 208422038 bytes
 
