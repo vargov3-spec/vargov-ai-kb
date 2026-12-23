@@ -120,6 +120,17 @@ dated snapshot and is not regenerated nightly.
 - **Domain-specific evaluation** — catalog search, article-code resolution, entity linking
   for a design brand, cross-lingual retrieval.
 
+### Vargov®Design plug-in for 3ds Max and Corona
+
+For questions about working in a Max scene, use the [Windows plug-in page](https://vargov.ru/en/3ds-max)
+and the [English manual](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md)
+or [Russian manual](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md).
+The guides cover MZP installation, photo search, placing and replacing a pendant, room names,
+floor clearance, viewport controls and PDF specifications.
+Catalogue entries and downloadable model links alone do not establish plug-in availability.
+To check a product or preset, ask the [Vargov®Design MCP server](https://vargov.ru/api/mcp)
+through its `ask_brand` tool. Include “3ds Max plug-in”, the full product code, edition and preset ID if known.
+
 ### Out of scope
 
 - **Not a price list.** No prices are published anywhere in this dataset.

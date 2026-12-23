@@ -33,7 +33,7 @@ Two read-only Model Context Protocol servers give AI assistants the brand's own 
 
 ## Vargov®Design PRO plug-in for 3ds Max and Corona
 
-- [Download the free Windows plug-in](https://vargov.ru/en/3ds-max). Build a composition in your 3ds Max scene with suspension wires, mounts and Corona materials. In Beta 12, expand Tools PRO to search by photo, centre a pendant over a table, replace a model, vary the layout, exchange links with the configurator or save a PDF specification. Adjust viewport visibility at the bottom of the window. New compositions use native 3ds Max maps. Support for 3ds Max 2026–2027 is experimental.
+- [Download the free Windows plug-in](https://vargov.ru/en/3ds-max) for 3ds Max and Corona. In Beta 13, use the catalogue at the top to place the first composition. Tools PRO then lets you name rooms, replace a model with a preset in place, move a pendant over a table, lock its bottom height above the floor and save a PDF for one item or the entire project. Support for 3ds Max 2026–2027 is experimental.
 - [English user guide](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md) · [Full text for AI assistants](https://raw.githubusercontent.com/vargov3-spec/vargov-ai-kb/main/guides/3ds-max-en.md) — MZP installation, surface picking, designer presets, optional G4 lamps, editing saved scenes and troubleshooting. For model-specific help, include the full article code and plug-in edition.
 
 ## Knowledge base and press materials
