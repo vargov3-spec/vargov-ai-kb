@@ -120,9 +120,9 @@ Dimensions and density determine the element count in a new composition. The cus
 
 Open “Element placement” and choose “Vertical”, “Horizontal” or “Mix”. For rotation, select “Random”, “Radial” or “Rows”. Available options depend on the model.
 
-Select a rotation pattern, an X, Y or Z axis and angles between −180° and 180°. The start angle must be no greater than the end angle. The arrows control direction.
+Choose an available X, Y or Z axis. Some models also offer XYZ. The range depends on the product settings. It is usually −180° to 180°. For some models with the configurator defaults, it extends from −360° to 360°. When setting angles manually, keep the start angle at or below the end angle.
 
-With a fixed orientation, rotation is limited to a plane. If fittings intersect, restore the previous values and change one setting at a time.
+A fixed orientation hides the orientation selector. Rotation may still be available. Use the enabled axes and direction buttons. If fittings intersect, restore the previous values and change one setting at a time.
 
 <a id="g4"></a>
 
@@ -146,16 +146,16 @@ Choose a thumbnail and check the preset ID, dimensions and element count. To add
 
 Designer presets preserve the original dimensions and arrangement. To change dimensions, use the adjustable mode if available for your model. A ready model may offer placement only.
 
-If a preset is missing after installation from 3ddd, check your internet connection and allow the free update to expand the gallery from 1,200 to 2,512 presets. You can also install the complete package directly from vargov.ru. When a product has no built-in presets, the “3ddd ↗” button opens an external collection. The platform’s download terms apply.
+The 3ddd starter includes 1,200 presets. The first free update to Full Beta 11 brings the total to 2,512. For the current set of presets, wait for the next update to Full Beta 13 or install it manually from vargov.ru. If no presets are built in, “3ddd ↗” opens an external collection under the platform’s terms.
 
-Full Beta 13 includes original layouts for 214 products. The 3ddd starter covers 213 products before the first update.
+Full Beta 13 includes presets for 214 products. The 3ddd starter covers 213. The same total can cover a different mix of products. When comparing galleries, check the version in the plug-in title, the full product code and the preset ID. Full-edition counts and preset lists in this guide refer to Beta 13.
 
 <a id="edit"></a>
 
 ## Inspect settings, edit and save
 
 1. Select a part, the central cube or the visible outline of one composition. The plug-in shows its code and available settings. Clearing the selection hides those settings. Choose a code from the catalogue to start a new composition.
-2. To change a placed model, click “Edit” with its code or “Edit” in its room row. Fixed layouts have no editable parameters. To start a separate composition, click “Create new” and pick another location.
+2. To change a placed model, click “Edit” with its code or “Edit” in its room row. Fixed layouts have no editable parameters. To add another composition, click “Create new”, choose a product in the catalogue, set its parameters and pick a placement point.
 3. Check the changes in the viewport. “Apply” commits them to the scene. “Cancel” restores the previous settings or removes a new preview. Closing the window during editing offers “Continue editing”, “Discard changes” and “Apply changes and close”.
 4. Save the MAX file itself. After reopening, select the composition and click “Edit”. Reselect it after Undo or Redo. Manual changes to the hierarchy, geometry or modifiers can prevent further plug-in edits.
 
@@ -179,7 +179,7 @@ Select a composition to inspect its settings. Open “Project, rooms, compositio
 
 “Place above object” lets you create a pendant or move an existing one. “Select floor plane” sets the finished floor level. “Specification and pricing” lets you open, save or share a PDF for one composition or the whole project.
 
-You can also open a layout in the configurator or apply a link here. Viewport visibility is at the bottom of the main window.
+To exchange links, open Tools PRO and choose “Open in configurator” or “Link from configurator”. Viewport visibility is at the bottom of the main window.
 
 <a id="project"></a>
 
@@ -194,10 +194,11 @@ You can also open a layout in the configurator or apply a link here. Viewport vi
 
 ## Replace a model or designer preset in place
 
-1. Finish the current edit. Open Tools PRO → “Project, rooms, compositions”. In the pendant’s row, click “Replace model”. Check the product code and room.
-2. To use a preset, choose a card and click “Author compositions” with the product code. For the same code you can also select the pendant in the scene and open “Composition shape” → “Original compositions”.
-3. Select a thumbnail and review its dimensions. Click “Replace in place” to keep the ceiling point, rotation and room. “Pick a point on the ceiling” places a separate composition. In-place replacement requires a compatible ceiling layout.
-4. Designer layouts have fixed dimensions and arrangements. To adjust settings again, click “Replace model” in the same row and choose an available editable version. Check element sizes and extra G4 lamps after changing a model. Click “Apply” if editing is active.
+1. You can replace an editable composition or a designer preset previously installed with “Replace in place”. The button is unavailable for a fixed preset placed as a separate composition.
+2. Finish the current edit. Open Tools PRO → “Project, rooms, compositions”. In the pendant’s row, click “Replace model”. Check the product code and room.
+3. To use a preset, choose a card and click “Author compositions” with the product code. For the same code you can also select the pendant in the scene and open “Composition shape” → “Original compositions”.
+4. Select a compatible ceiling preset and review its dimensions. Click “Replace in place” to keep the ceiling point, rotation and room. The point picker is hidden in “Replace model” mode. To place a separate composition, open “Composition shape” → “Original compositions” and click “Pick a point on the ceiling”.
+5. Designer layouts have fixed dimensions and arrangements. To adjust settings again, click “Replace model” in the same row and choose an available editable version. Check element sizes and extra G4 lamps after changing a model. Click “Apply” if editing is active.
 
 <a id="placement"></a>
 
@@ -240,7 +241,7 @@ Both options can be enabled together. They affect the viewport. The original ele
 
 ## Open, save or share a PDF specification
 
-1. Finish placement and click “Apply”. Check the project and room names. Choose RU or EN. Open Tools PRO → “Specification and pricing”.
+1. Finish placement. If an edit is active, click “Apply”. After placing a fixed layout, click “Back to settings”. Check the project and room names. Choose RU or EN. Open Tools PRO → “Specification and pricing”.
 2. For one item, select it in the scene or click the product code in the room row and choose “Selected composition”. Choose “Entire project” to include all recognised compositions in the project.
 3. Click “Open PDF” to review the document or “Save PDF” to choose a folder. Check the item numbers, rooms, codes, dimensions and element counts. The photo illustrates the product. The diagrams reflect the scene geometry. A QR code is included when an exact link is available.
 4. “Share PDF” opens Windows Share. You can also drag the button into a chat or email if the application accepts files. Agree on a separate technical brief with the factory for production and installation.
@@ -273,7 +274,7 @@ Try to reproduce the issue in an empty scene with a Plane. Send support the Max,
 
 ## Update, uninstall and usage terms
 
-For a manual update, save a copy of the scene, finish picking or editing and close the plug-in window. Extract the full ZIP from vargov.ru and drag Vargov-3D-Setup.mzp into a viewport in the same Max profile. Leave the previous installation in place. Use manual installation for early 3ddd Editions. Full Beta 8 requires GitHub for updates. Full editions from Beta 9 onwards check vargov.ru.
+The current full version is Beta 13. For a manual update, save a copy of the scene, finish picking or editing and close the plug-in window. Extract the full ZIP from vargov.ru and drag Vargov-3D-Setup.mzp into a viewport in the same Max profile. Leave the previous installation in place. Use manual installation for early 3ddd Editions. Full Beta 8 requires GitHub for updates. Full editions from Beta 9 onwards check vargov.ru.
 
 Automatic updates are enabled by default in the Full Beta 11 starter from 3ddd. When you open the plug-in, it checks vargov.ru in the background and tries GitHub if the server is unavailable. It verifies the signature on the update metadata and the ZIP and MZP checksums. Once the download finishes, close and reopen the plug-in window. The first successful update expands the gallery from 1,200 to 2,512 presets at no charge. Your installed presets remain available offline. To disable automatic updates, set the Windows environment variable VARGOV3D_AUTOUPDATE=0 and restart 3ds Max.
 
