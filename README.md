@@ -10,6 +10,8 @@
 
 ## Плагин Vargov®Design PRO для 3ds Max и Corona
 
+**Текущая полная версия — Beta 13 от 23 декабря 2026 года.** В ней 449 артикулов и 2 512 авторских расстановок. Номер установленной версии виден в заголовке окна плагина.
+
 [Скачать плагин для Windows](https://vargov.ru/3ds-max) · [Руководство на русском](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md)
 
 [Download the Windows plug-in](https://vargov.ru/en/3ds-max) · [English user guide](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md)
@@ -18,11 +20,13 @@
 
 В Beta 13 откройте каталог вверху окна и разместите первую композицию. После этого в «Инструментах PRO» можно подписать помещения, заменить модель на авторскую расстановку на месте, перенести подвес над столом, зафиксировать высоту низа от пола и сохранить PDF выбранной позиции или всего проекта.
 
-In Beta 13, use the catalogue at the top to place the first composition. Tools PRO then lets you name rooms, replace a model with a preset in place, move a pendant over a table, lock its bottom height above the floor and save a PDF for one item or the entire project.
+**Full Beta 13, released on 23 December 2026, is the current Windows version.** Use the catalogue at the top to place the first composition. Tools PRO then lets you name rooms, replace a model with a preset in place, move a pendant over a table, lock its bottom height above the floor and save a PDF for one item or the entire project.
 
-Подключив [Vargov®Design MCP](https://vargov.ru/api/mcp) к Claude или ChatGPT, спросите «Как добавить G4 к уже размещённой композиции в плагине 3ds Max?» Укажите артикул и редакцию. Пользователям стартового пакета Full Beta 11 с 3ddd или 3dsky доступна бесплатная замена стартовой версии на полную Beta 11. Следующее обновление устанавливает Beta 13.
+**Стартовый пакет с 3ddd и 3dsky** называется Full Beta 11 и содержит 1 200 расстановок. Первое обновление устанавливает полную Beta 11 с 2 512 расстановками, второе — Beta 13. Чтобы сразу перейти на Beta 13, установите полный пакет с сайта в том же профиле 3ds Max.
 
 В базе доступны полные инструкции [на русском](guides/3ds-max-ru.md) и [на английском](guides/3ds-max-en.md) с оглавлением, проверкой установки и решением проблем при выборе точки. Если нужен отдельный FBX или IFC4, запросите экспорт в конфигураторе.
+
+В [открытом справочнике по артикулам](https://raw.githubusercontent.com/vargov3-spec/vargov-mcp/main/data/max-plugin-index.json) поле `authors` показывает число расстановок в полной Beta 13, а `compactAuthors` — в стартовом пакете. При `mode: catalog` вставка через плагин недоступна. Если к Claude или ChatGPT подключён [Vargov®Design MCP](https://vargov.ru/api/mcp), можно задать вопрос в чате, указав артикул и версию.
 
 ## Как собрать композицию
 

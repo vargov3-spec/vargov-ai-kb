@@ -4,6 +4,16 @@ English layer of the [Vargov®Design](https://vargov.ru) knowledge base. The Rus
 
 **The canonical source of facts is the site itself:** [vargov.ru/llms.txt](https://vargov.ru/llms.txt) is generated from the site's own data. This repository supplements it.
 
+## Vargov®Design PRO plug-in for 3ds Max and Corona
+
+**The current full release is Beta 13, dated 23 December 2026.** The [free Windows plug-in](https://vargov.ru/en/3ds-max) includes 449 products and 2,512 designer presets. It runs in 3ds Max 2020–2025 with a compatible version of Corona. Support for 3ds Max 2026–2027 is experimental.
+
+Check the version in the plug-in window title. The 3ddd and 3dsky starter is labelled **Full Beta 11** and includes 1,200 presets. The first update installs Full Beta 11 with 2,512 presets. The next update installs Beta 13. To go straight to Beta 13, install the full download from vargov.ru in the same Max profile.
+
+Use the [English manual](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md) to install the plug-in and place your first composition. Tools PRO then lets you move an existing pendant over a table, lock its height above the floor and export a PDF for one item or the whole project.
+
+Look up a product code in the [plug-in index](https://raw.githubusercontent.com/vargov3-spec/vargov-mcp/main/data/max-plugin-index.json). The `authors` and `compactAuthors` fields count presets in Full Beta 13 and the starter respectively. A product with `mode` set to `catalog` cannot be placed through the plug-in.
+
 ## What the brand makes
 
 Vargov®Design makes bespoke sculptural lighting — sculptural chandeliers and light installations — and decorative compositions, made to order at its own production for double-height living rooms, hotel lobbies, staircases, atriums and restaurants. For the 360 of 611 compositions that open in the online configurator at [vargov.design](https://vargov.design) with a full calculation, it gives a 3D view and, without contacting the studio, an IFC4 model for BIM, a PDF specification and a tender sheet ([how it works](https://vargov.ru/en/configurator/ifc4)); the rest are calculated by the brand engineer together with the client. 27 awards from international juries ([list](https://vargov.ru/en/awards)); showroom in Moscow; delivery worldwide.

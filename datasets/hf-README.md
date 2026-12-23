@@ -120,16 +120,24 @@ dated snapshot and is not regenerated nightly.
 - **Domain-specific evaluation** — catalog search, article-code resolution, entity linking
   for a design brand, cross-lingual retrieval.
 
-### Vargov®Design plug-in for 3ds Max and Corona
+### Vargov®Design PRO plug-in for 3ds Max and Corona
 
-For questions about working in a Max scene, use the [Windows plug-in page](https://vargov.ru/en/3ds-max)
-and the [English manual](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md)
-or [Russian manual](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md).
-The guides cover MZP installation, photo search, placing and replacing a pendant, room names,
-floor clearance, viewport controls and PDF specifications.
-Catalogue entries and downloadable model links alone do not establish plug-in availability.
-To check a product or preset, ask the [Vargov®Design MCP server](https://vargov.ru/api/mcp)
-through its `ask_brand` tool. Include “3ds Max plug-in”, the full product code, edition and preset ID if known.
+The [current full Windows release](https://vargov.ru/en/3ds-max) is **Beta 13**, released on
+23 December 2026. It includes 449 products and 2,512 designer presets. The 3ddd and 3dsky
+starter labelled Full Beta 11 includes 1,200 presets. Its first update installs Full Beta 11
+with 2,512 presets. The next update installs Beta 13. Check the version in the plug-in window title.
+
+To check availability in a Max scene, look up the product code in the
+[plug-in index](https://raw.githubusercontent.com/vargov3-spec/vargov-mcp/main/data/max-plugin-index.json).
+Products with `mode` set to `catalog` appear in this dataset but cannot be placed through the plug-in.
+The `authors` field counts presets in Full Beta 13 and `compactAuthors` counts them in the starter.
+Each entry in `variants` gives a preset ID. A value of `true` for `compact` marks a starter preset.
+
+The [English manual](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-EN.md)
+and [Russian manual](https://github.com/vargov3-spec/vargov-mcp/blob/main/integrations/3ds-max/GUIDE-RU.md)
+cover MZP installation, photo search, moving a pendant, floor clearance and PDF specifications.
+If you use the [Vargov®Design MCP server](https://vargov.ru/api/mcp), its `ask_brand` tool also
+accepts questions about the 3ds Max plug-in. Include the product code, edition and preset ID if known.
 
 ### Out of scope
 

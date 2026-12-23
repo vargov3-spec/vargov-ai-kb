@@ -199,12 +199,14 @@ def build():
         '.press-item{border-left:3px solid var(--color-brass);background:#151920;color:#f6f5f2;'
         'padding:15px 18px;max-width:75ch;overflow-wrap:anywhere}'
         '.press-item a{color:var(--color-brass);text-decoration:underline;text-underline-offset:3px}'
+        '.max-release{max-width:75ch}.max-release>span{display:block;margin-bottom:12px}'
         '@media (prefers-color-scheme:light){a{color:var(--ink);text-decoration:underline;'
         'text-decoration-color:var(--color-brass);text-underline-offset:3px}}</style>'
     )
     o = [head(BRAND + " — открытая база знаний",
               "Открытые данные бренда " + BRAND + ": " + str(n_prod) + " композиций, граф schema.org, "
-              "проверенные факты и награды.", BASE, jsonld + hub_style)]
+              "проверенные факты, награды и руководство по плагину Vargov®Design PRO для 3ds Max и Corona.",
+              BASE, jsonld + hub_style)]
     o.append("<h1>" + esc(BRAND) + " — открытая база знаний</h1>")
     o.append('<p class="lede">Российский бренд авторских световых и декоративных композиций. '
              "Основатель и главный дизайнер — Антон Варгов. Собственное производство, "
@@ -250,16 +252,25 @@ def build():
                  '<span class="muted">' + esc(note) + "</span></li>")
     o.append("</ul>")
 
-    o.append("<h2>Плагин Vargov®Design PRO для 3ds Max и Corona</h2>")
-    o.append('<p>В Beta 13 выберите модель в каталоге и разместите первую композицию. '
-             'Откройте «Инструменты PRO», чтобы подписать помещения, заменить модель на месте, '
-             'перенести подвес над столом или зафиксировать высоту низа от пола. '
-             'Спецификацию в PDF можно сохранить для одной позиции или всего проекта. '
-             'Поддержка 3ds Max 2026–2027 экспериментальная.</p>')
+    o.append('<h2 id="3ds-max">Плагин Vargov®Design PRO для 3ds Max и Corona</h2>')
+    o.append('<p class="max-release"><span lang="ru"><strong>Текущая полная версия для Windows — Beta 13 '
+             'от <time datetime="2026-12-23">23 декабря 2026 года</time>.</strong> '
+             'В ней 449 артикулов и 2 512 авторских расстановок. Стартовый пакет Full Beta 11 с 3ddd и 3dsky '
+             'содержит 1 200 расстановок. Первое обновление устанавливает полную Beta 11 с 2 512 расстановками, '
+             'второе — Beta 13. После размещения первой композиции откройте «Инструменты PRO», чтобы перенести '
+             'подвес над столом, зафиксировать высоту низа от пола или сохранить PDF всего проекта. '
+             'Поддержка 3ds Max 2026–2027 экспериментальная.</span>'
+             '<span lang="en"><strong>The current full Windows release of Vargov®Design PRO for 3ds Max and '
+             'Corona is Beta 13, dated <time datetime="2026-12-23">23 December 2026</time>.</strong> '
+             'It includes 449 products and 2,512 designer presets. The Full Beta 11 starter from 3ddd and 3dsky '
+             'includes 1,200 presets. Its first update installs Full Beta 11 with 2,512 presets. The next update '
+             'installs Beta 13. Place your first composition to use Tools PRO. You can then move a pendant over '
+             'a table, lock its height above the floor or save a PDF of the whole project. '
+             'Support for 3ds Max 2026–2027 is experimental.</span></p>')
     links = []
     for lang, locale, download, guide in (
-            ("ru", "", "Скачать плагин", "Руководство на русском"),
-            ("en", "/en", "Download the plug-in", "English user guide")):
+            ("ru", "", "Скачать полную Beta 13", "Руководство на русском"),
+            ("en", "/en", "Download Full Beta 13", "English user guide")):
         links.append(f'<span lang="{lang}"><a href="https://vargov.ru{locale}/3ds-max" hreflang="{lang}">'
                      f'{download}</a> · <a href="{MAX_GUIDE}{lang.upper()}.md" hreflang="{lang}">{guide}</a></span>')
     o.append('<p class="press-item">' + "<br>".join(links) + "</p>")
