@@ -49,6 +49,11 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+if __package__:
+    from .catalog_media import protected_media_drift
+else:
+    from catalog_media import protected_media_drift
+
 KB = Path(__file__).resolve().parent.parent
 FEED_URL = "https://vargov.ru/catalog.jsonld"
 LLMS_URL = "https://vargov.ru/llms.txt"
@@ -232,6 +237,7 @@ def main() -> int:
     ds_path = KB / "datasets" / "products.json"
     recs = load_json(ds_path)
     by_code = {r["code"]: r for r in recs}
+    drift.extend(protected_media_drift(products, by_type(kb_graph, "Product"), recs))
     text_changed = 0
     if rows:
         sys.path.insert(0, str(KB / "scripts"))

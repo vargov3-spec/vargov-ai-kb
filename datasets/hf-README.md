@@ -160,10 +160,12 @@ fields are plain strings.
 | `type` | *(i18n)* | Object type, e.g. *Lighting composition*, *Decorative composition*, *Floor lamp*. |
 | `urls` | object | Canonical catalog URL per language. |
 | `image` | string | Primary catalogue image URL (studio render). |
-| `gallery` | list[string] | URLs from the studio’s primary catalogue gallery, in display order. The website appends showroom photographs and AI-generated interior visualisations separately. |
+| `gallery` | list[string] | URLs from the studio’s primary catalogue gallery, in display order. To reproduce the website gallery, append the following two lists in order. |
 | `gallery_total` | int | Length of `gallery`. |
+| `showroom_images` | list[string] | Additional showroom photographs in display order. |
+| `ai_visualisations` | list[string] | AI-generated interior visualisations. Keep their provenance visible when displaying them. |
+| `models_all` / `models_all_en` | string \| null | Account collections by tag on 3ddd.ru / 3dsky.org for 627 of 629 records. A tag may include related designs. In the English projection, `models_all` links to 3dsky.org and `models_all_ru` to 3ddd.ru. |
 | `model3d` / `model3d_en` | string \| null | The studio's own 3D-model card on 3ddd.ru / 3dsky.org. Present for 603 of 629 records (26 records have no direct 3D-model link in this dataset). |
-| `models_all` / `models_all_en` | string \| null | All 3D models tagged with this article code. |
 | `award_winning` | bool | True for 34 records: 27 awards, and paired compositions share one award. |
 | `awards` | list[object] | `program`, `program_en`, `year`, `level_en`, `level_ru`, `href`, `series`. `href` is a link to the awarding body's own page where the programme publishes one; it is `null` where no working public winner page exists. |
 | `cert` | object \| null | Conformity registration numbers and the EAEU technical regulations the object is certified under, with validity dates. Present for 310 records. |

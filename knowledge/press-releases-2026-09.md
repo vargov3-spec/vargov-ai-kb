@@ -90,7 +90,7 @@
 >
 > "LC0343 inverts the usual logic of a pendant. The bowls open upward, so the light does not pour down onto the table — it lies in the leaves, like water after rain. A title given for the year rather than for one object recognises a way of working, and that is what makes it matter to us," says Anton Vargov.
 >
-> Winner's page: https://nydesignawards.com/winner-info.php?id=1296
+> Winner's page: https://nydesignawards.com/winner-info/light-composition-vargov-design-lc0343
 > The composition: https://vargov.ru/en/catalog/lc0343
 
 ---

@@ -11,9 +11,11 @@ Actions его не видит. Прежний сканер ходил по жи
 посетителей.
 
 Поэтому источник — файлы репозитория сайта, только на чтение:
-  catalog.generated.json          605 композиций: артикул, тип, раздел, снимки
+  catalog.generated.json          артикул, тип, раздел, основная галерея и адрес подборки
+  showroom.generated.json, showroom-sold.json, ai-shots.generated.json — дополнительные изображения
+  gallery-excluded.json           проверка снятых кадров
   product-copy/products.<lang>.json  описания на 8 языках, согласованы владельцем
-  awards.ts                       26 наград на 19.10.2026 (число берётся из awardsCount(), дампится через node --experimental-strip-types)
+  awards.ts                       число наград из awardsCount() через node --experimental-strip-types
   element-specs.generated.json    параметры ЭЛЕМЕНТА у 336 артикулов: габариты, вес, мощность (см. product_node)
   (наличие — НЕ из сайта, а из stock-sizes.json конфигуратора, см. STOCK_SIZES ниже)
 
@@ -35,6 +37,11 @@ import subprocess
 import sys
 from datetime import date
 from pathlib import Path
+
+if __package__:
+    from .catalog_media import catalog_media, image_nodes, listing_node
+else:
+    from catalog_media import catalog_media, image_nodes, listing_node
 
 KB = Path(__file__).resolve().parent.parent
 DEFAULT_SITE = Path("V:/new site Vargov Design/web")
@@ -174,6 +181,7 @@ def load_site(site: Path) -> dict:
     instock = load_stock(STOCK_SIZES)
 
     return {"catalog": catalog, "copy": copy, "instock": instock,
+            "media": catalog_media(data_dir, catalog),
             "awards": dump_awards(site), "models": load_models_3d(),
             "cert": dump_certification(site)}
 
@@ -421,8 +429,7 @@ def build_records(site_data: dict) -> list[dict]:
         ru_label, en_label, _, _ = CATEGORIES[cat]
 
         per_lang = {lang: copy[lang].get(code) for lang in LOCALES}
-        gallery = [f"{SITE_URL}{g}" if g.startswith("/") else g
-                   for g in dict.fromkeys([p["image"], *p.get("gallery", [])])]
+        media = site_data["media"][code]
 
         rec = {
             "code": code,
@@ -431,22 +438,19 @@ def build_records(site_data: dict) -> list[dict]:
             "category_label": {"ru": ru_label, "en": en_label},
             "type": {l: (c or {}).get("type") for l, c in per_lang.items()},
             "urls": urls_for(slug),
-            "image": gallery[0] if gallery else None,
-            "gallery": gallery,
-            "gallery_total": p.get("galleryTotal", len(gallery)),
-            # только своя карточка; групповой ?tag= из данных сайта не берём
+            "image": media["image"],
+            "gallery": media["gallery"],
+            "gallery_total": media["gallery_total"],
+            # В model3d попадает только проверенная карточка аккаунта.
             "model3d": (f"{DDD_RU}{models[code]}"
                         if code in models and code not in NO_REPRESENTATIVE else None),
             "model3d_en": (f"{DDD_EN}{models[code]}"
                            if code in models and code not in NO_REPRESENTATIVE else None),
-            # Полный список моделей артикула: у 85 % артикулов моделей несколько
-            # (перепись агента сайта 06.09.2026: 4152 модели на 605 артикулов,
-            # максимум 51 у LC0023), поэтому одна прямая карточка — представитель,
-            # а не «модель артикула». Аккаунтный список показывает все и только свои.
-            "models_all": (f"https://3ddd.ru/users/vargov/models?tag={code.lower()}"
-                           if code in models and code not in EMPTY_TAGS else None),
-            "models_all_en": (f"https://3dsky.org/users/vargov/models?tag={code.lower()}"
-                              if code in models and code not in EMPTY_TAGS else None),
+            # Подборка по тегу и прямая ссылка на модель проверяются независимо.
+            "models_all": media["models_all"],
+            "models_all_en": media["models_all_en"],
+            "showroom_images": media["showroom_images"],
+            "ai_visualisations": media["ai_visualisations"],
             "award_winning": bool((per_lang["ru"] or {}).get("awardWinning")),
             "cert": cert.get(code),
             "awards": awards_for(code, awards),
@@ -503,6 +507,9 @@ def product_page(rec: dict, lang: str) -> str:
     m3d = rec["model3d"] if ru else rec["model3d_en"]
     if m3d:
         out.append(f"- {L['m3d']}: {m3d}")
+    elif rec.get("models_all"):
+        label = "Подборка 3D-моделей по тегу" if ru else "3D models by tag"
+        out.append(f"- {label} {rec['code']} — {rec['models_all'] if ru else rec['models_all_en']}")
     out.append("")
 
     if rec["description"].get(lang):
@@ -531,6 +538,14 @@ def product_page(rec: dict, lang: str) -> str:
         out += [f"## {L['img']}", ""]
         out += [f"{i}. {u}" for i, u in enumerate(rec["gallery"], 1)]
         out.append("")
+    for key, title in (
+        ("showroom_images", "Фотографии из шоурума" if ru else "Showroom photographs"),
+        ("ai_visualisations", "Интерьерные визуализации, созданные ИИ" if ru else "AI-generated interior visualisations"),
+    ):
+        if rec.get(key):
+            out += [f"## {title}", ""]
+            out += [f"{i}. {u}" for i, u in enumerate(rec[key], 1)]
+            out.append("")
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -724,7 +739,7 @@ def product_node(rec: dict) -> dict:
         "sku": rec["code"],
         "url": rec["urls"]["en"],
         "sameAs": [u for l, u in rec["urls"].items() if l != "en"],
-        "image": rec["gallery"],
+        "image": image_nodes(rec),
         "category": rec["category_label"]["en"],
         "brand": {"@id": ORG_ID},
         "manufacturer": {"@id": ORG_ID},
@@ -784,11 +799,7 @@ def product_node(rec: dict) -> dict:
         # у 36 таких больше половины, у LC0023 — три четверти из 51). Тег
         # означает, что владелец СВЯЗАЛ карточку с артикулом — по составу, серии
         # или общему элементу, — поэтому обещать «полный перечень изделия» нельзя.
-        subject.append({
-            "@type": "CollectionPage", "name": f"3D models tagged {rec['code']}",
-            "description": ("Account listing by tag. May also include models of related items "
-                            "from the same series."),
-            "url": rec["models_all_en"], "sameAs": rec["models_all"]})
+        subject.append(listing_node(rec))
     sk = SKETCHFAB_MAP.get(rec["code"])
     if sk:
         # Вторая площадка: та же вещь, другой канал. Держим и uid — адрес
@@ -948,7 +959,10 @@ def en_view(rec: dict) -> dict:
         "category_label": rec["category_label"]["en"], "type": rec["type"].get("en"),
         "url": rec["urls"]["en"], "urls": rec["urls"], "image": rec["image"],
         "gallery": rec["gallery"], "gallery_total": rec["gallery_total"],
+        "showroom_images": rec.get("showroom_images", []),
+        "ai_visualisations": rec.get("ai_visualisations", []),
         "model3d": rec["model3d_en"], "model3d_ru": rec["model3d"],
+        "models_all": rec.get("models_all_en"), "models_all_ru": rec.get("models_all"),
         "award_winning": rec["award_winning"],
         "awards": [{"program": a["program_en"], "year": a["year"], "level": a["level_en"],
                     "href": a["href"], "series": a["series"]} for a in rec["awards"]],

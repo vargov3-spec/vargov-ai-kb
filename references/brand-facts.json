@@ -80,14 +80,14 @@
   },
   "models3d_graph_nodes": {
    "value": 969,
-   "per_product": {"1": 237, "2": 366, "0": 2},
-   "source": "references/catalog.jsonld — узлов 3DModel в subjectOf всего 969: у 237 артикулов один (3ddd/3dsky), у 366 два (плюс Sketchfab), у 2 ни одного; 237 + 366 × 2 = 969",
-   "checked": "2026-10-26"
+   "per_product": {"1": 237, "2": 366, "0": 26},
+   "source": "references/catalog.jsonld — узлов 3DModel в subjectOf всего 969: у 237 артикулов один (3ddd/3dsky), у 366 два (плюс Sketchfab), у 26 ни одного. 237 + 366 × 2 = 969",
+   "checked": "2026-12-28"
   },
   "collection_pages": {
-   "value": 603,
-   "source": "references/catalog.jsonld — узлов CollectionPage (аккаунтный список по тегу) 603, по одному у каждого артикула с моделями",
-   "checked": "2026-10-26"
+   "value": 627,
+   "source": "references/catalog.jsonld — 627 узлов CollectionPage. Для 24 артикулов опубликована только подборка аккаунта по тегу. Прямые карточки учитываются отдельно.",
+   "checked": "2026-12-28"
   },
   "awards_total": {
    "value": 27,

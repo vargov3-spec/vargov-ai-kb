@@ -48,7 +48,7 @@
 | award received (P166) | International Architecture & Design Awards · ADC 2023 — **Platinum Winner**, Lighting Product Design Built / Professional (LC0303) | https://ad-c.org/winner/light-composition-vargov-design-lc0303/ |
 | award received (P166) | MUSE Design Awards 2023 — **Platinum Winner**, Lighting Design — Designer / Custom Lighting (LC0237) | https://design.museaward.com/winners-info.php?id=13101 |
 | award received (P166) | The London Design Awards 2023 — **Platinum Winner**, Product Design — Lighting (LC0326) | https://thelondondesignawards.com/winner-info.php?id=538 |
-| award received (P166) | NY Product Design Awards 2023 — **Product Designer of the Year**, Lamps & Luminaires — Pendant Luminaires (LC0343) | https://nydesignawards.com/winner-info.php?id=1296 |
+| award received (P166) | NY Product Design Awards 2023 — **Product Designer of the Year**, Lamps & Luminaires — Pendant Luminaires (LC0343) | https://nydesignawards.com/winner-info/light-composition-vargov-design-lc0343 |
 | award received (P166) | MUSE Design Awards 2026 — **Gold Winner**, «Oceanic Illumination» (LC0564) | https://design.museaward.com/winners-info.php?id=40265 |
 | award received (P166) | International Architecture & Design Awards · ADC 2023 — **Gold Winner**, «Drapery» (LC0323) | https://ad-c.org/winner/vargov-design-lc0323-drapery/ |
 | award received (P166) | IDA Design Awards 2022 — Silver, Illumination — Designer Lighting (LC0236) | https://www.idesignawards.com/social/zoom.php?eid=9-46057-22 |

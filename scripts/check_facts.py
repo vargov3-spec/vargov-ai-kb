@@ -249,8 +249,8 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
         (f, "models3d_registry_entries", r"`references/3ddd-models\.json` \((\d+) записи", (reg,)),
         (f, "models3d_linked — арифметика", r"минус два без слага \((LC\d{4}), (LC\d{4})\) — это \*\*(\d+) композиции с узлом `3DModel`\*\*", (no_model[0], no_model[1], linked)),
         (f, "models3d_graph_nodes", r"самих узлов `3DModel` в графе (\d+)", (str(v("models3d_graph_nodes")),)),
-        (f, "models3d_linked + collection_pages — счёт", r"\*\*(\d+) прямые карточки\*\* и (\d+) списка на (\d+) артикулов", (linked, str(v("collection_pages")), total)),
-        (f, "collection_pages — не снят ни у кого", r"узлов `CollectionPage` (\d+), снят ни у кого", (str(v("collection_pages")),)),
+        (f, "models3d_linked + collection_pages — счёт", r"\*\*(\d+) прямые карточки\*\* и (\d+) списк(?:а|ов) на (\d+) артикулов", (linked, str(v("collection_pages")), total)),
+        (f, "collection_pages — по одному на артикул с подборкой", r"узлов `CollectionPage` (\d+), по одному на каждый артикул с подтверждённой подборкой", (str(v("collection_pages")),)),
         (f, "trademark RU", r"Товарный знак \*\*VARGOV\*\*, регистрационный № (\d+)\.", (str(tm["ru_no"]),)),
         (f, "trademark IR", r"Мадридской системе № ([\d ]+)\. Дата регистрации: (\d\d\.\d\d\.\d{4})\. Действует до (\d\d\.\d\d\.\d{4})\.", (str(tm["ir_no"]), iso_ru(TM["ir_registered"]), iso_ru(TM["ir_china_until"]))),
     ]
