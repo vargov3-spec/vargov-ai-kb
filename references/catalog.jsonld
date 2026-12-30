@@ -66904,6 +66904,914 @@
           "sameAs": "https://3ddd.ru/users/vargov/models?tag=lc0612"
         }
       ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0646#product",
+      "name": "Lighting composition LC0646",
+      "sku": "LC0646",
+      "url": "https://vargov.ru/en/catalog/lc0646",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0646",
+        "https://vargov.ru/de/catalog/lc0646",
+        "https://vargov.ru/it/catalog/lc0646",
+        "https://vargov.ru/fr/catalog/lc0646",
+        "https://vargov.ru/es/catalog/lc0646",
+        "https://vargov.ru/vi/catalog/lc0646",
+        "https://vargov.ru/ar/catalog/lc0646"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/cfcc7f0f5e363d7f.jpg",
+        "https://vargov.ru/img/catalog/b4b9de72c2d0195f.jpg",
+        "https://vargov.ru/img/catalog/bc967b6ddf243730.jpg",
+        "https://vargov.ru/img/catalog/5d132dfc6253166f.jpg",
+        "https://vargov.ru/img/catalog/6069a8f8192e30a3.jpg",
+        "https://vargov.ru/img/catalog/4be0dc0f60c9f69c.jpg",
+        "https://vargov.ru/img/catalog/6ed6b7204aa626c6.jpg",
+        "https://vargov.ru/img/catalog/5401750bfc902227.jpg",
+        "https://vargov.ru/img/catalog/07b969142d965779.jpg",
+        "https://vargov.ru/img/catalog/29ee31169c56a755.jpg",
+        "https://vargov.ru/img/catalog/a5a4def58f1e0429.jpg",
+        "https://vargov.ru/img/catalog/f8c4dddcb51aa94d.jpg"
+      ],
+      "description": "In tall grass you can see the wind coming from a long way off. A pale band appears at the far end of the field.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0645#product",
+      "name": "Lighting composition LC0645",
+      "sku": "LC0645",
+      "url": "https://vargov.ru/en/catalog/lc0645",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0645",
+        "https://vargov.ru/de/catalog/lc0645",
+        "https://vargov.ru/it/catalog/lc0645",
+        "https://vargov.ru/fr/catalog/lc0645",
+        "https://vargov.ru/es/catalog/lc0645",
+        "https://vargov.ru/vi/catalog/lc0645",
+        "https://vargov.ru/ar/catalog/lc0645"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/ac25a22dd6fa91ec.jpg",
+        "https://vargov.ru/img/catalog/7b8e114686354ce7.jpg",
+        "https://vargov.ru/img/catalog/8a1be1e3380d9511.jpg",
+        "https://vargov.ru/img/catalog/757c488b16e3d0cb.jpg",
+        "https://vargov.ru/img/catalog/1a97a032b6606840.jpg",
+        "https://vargov.ru/img/catalog/2b263f9a2378a885.jpg",
+        "https://vargov.ru/img/catalog/fae8d8151fb7e8c2.jpg",
+        "https://vargov.ru/img/catalog/878facfd350745f7.jpg",
+        "https://vargov.ru/img/catalog/f8eeb213fb032fc3.jpg",
+        "https://vargov.ru/img/catalog/2c3f7efc436d1698.jpg",
+        "https://vargov.ru/img/catalog/17f2ee798f90a531.jpg",
+        "https://vargov.ru/img/catalog/3950267f350020b8.jpg",
+        "https://vargov.ru/img/catalog/475883e6c8a90fd0.jpg",
+        "https://vargov.ru/img/catalog/bb7fa004abadb4ea.jpg",
+        "https://vargov.ru/img/catalog/c597743622261f18.jpg",
+        "https://vargov.ru/img/catalog/0fcf5f9951ffa935.jpg",
+        "https://vargov.ru/img/catalog/58fc24bf86a43119.jpg",
+        "https://vargov.ru/img/catalog/5dfd94fac478aaa2.jpg",
+        "https://vargov.ru/img/catalog/e0534b1170c23ceb.jpg",
+        "https://vargov.ru/img/catalog/cf4612e46affe3dd.jpg",
+        "https://vargov.ru/img/catalog/fa380682bbf360a4.jpg",
+        "https://vargov.ru/img/catalog/2401f7608d719a24.jpg",
+        "https://vargov.ru/img/catalog/c6134f394680c7f1.jpg",
+        "https://vargov.ru/img/catalog/b783087498a971c0.jpg"
+      ],
+      "description": "At the very top of a large shell you can make out the tiny shell it once was. Its earliest edge is still there, traced on the surface.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0644#product",
+      "name": "Lighting composition LC0644",
+      "sku": "LC0644",
+      "url": "https://vargov.ru/en/catalog/lc0644",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0644",
+        "https://vargov.ru/de/catalog/lc0644",
+        "https://vargov.ru/it/catalog/lc0644",
+        "https://vargov.ru/fr/catalog/lc0644",
+        "https://vargov.ru/es/catalog/lc0644",
+        "https://vargov.ru/vi/catalog/lc0644",
+        "https://vargov.ru/ar/catalog/lc0644"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/9d87dfd923f978de.jpg",
+        "https://vargov.ru/img/catalog/c4b4a5d9c695834b.jpg",
+        "https://vargov.ru/img/catalog/3d90795e5a2571da.jpg",
+        "https://vargov.ru/img/catalog/c1313b0d6f27f2aa.jpg",
+        "https://vargov.ru/img/catalog/128199134b75fe9e.jpg",
+        "https://vargov.ru/img/catalog/4eb787cf499639ee.jpg",
+        "https://vargov.ru/img/catalog/430337e96b692251.jpg",
+        "https://vargov.ru/img/catalog/ae41d29265178007.jpg",
+        "https://vargov.ru/img/catalog/f88ba10bb49119b1.jpg",
+        "https://vargov.ru/img/catalog/90f5e464a45de081.jpg",
+        "https://vargov.ru/img/catalog/ee8dfd6e8e5696dc.jpg",
+        "https://vargov.ru/img/catalog/0917527672cc54b8.jpg",
+        "https://vargov.ru/img/catalog/29103e91cb1b1822.jpg",
+        "https://vargov.ru/img/catalog/f2f3fe6730459516.jpg",
+        "https://vargov.ru/img/catalog/a8eddb4d418f7569.jpg",
+        "https://vargov.ru/img/catalog/05a5f402e81e6878.jpg",
+        "https://vargov.ru/img/catalog/c64a5dda2fe93b43.jpg",
+        "https://vargov.ru/img/catalog/b11dd78d13e040cf.jpg",
+        "https://vargov.ru/img/catalog/95df3818961a2afe.jpg",
+        "https://vargov.ru/img/catalog/41e7b2662150272f.jpg",
+        "https://vargov.ru/img/catalog/c830fc6294e38010.jpg",
+        "https://vargov.ru/img/catalog/51d7b77218617529.jpg",
+        "https://vargov.ru/img/catalog/c6f16ab10ab7d86d.jpg",
+        "https://vargov.ru/img/catalog/eb25e19a7a8fc108.jpg"
+      ],
+      "description": "What does a goldfish wish for when it meets another goldfish? The shoal dives deeper. As it turns, golden backs flash one by one.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0643#product",
+      "name": "Lighting composition LC0643",
+      "sku": "LC0643",
+      "url": "https://vargov.ru/en/catalog/lc0643",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0643",
+        "https://vargov.ru/de/catalog/lc0643",
+        "https://vargov.ru/it/catalog/lc0643",
+        "https://vargov.ru/fr/catalog/lc0643",
+        "https://vargov.ru/es/catalog/lc0643",
+        "https://vargov.ru/vi/catalog/lc0643",
+        "https://vargov.ru/ar/catalog/lc0643"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/573120ce5d5db434.jpg",
+        "https://vargov.ru/img/catalog/6249e88f9fc93e55.jpg",
+        "https://vargov.ru/img/catalog/aa342a3e84433ecd.jpg",
+        "https://vargov.ru/img/catalog/9f54718f24d3a305.jpg",
+        "https://vargov.ru/img/catalog/ec5abd4d94ee9fc1.jpg",
+        "https://vargov.ru/img/catalog/41f5078dfffc00b3.jpg",
+        "https://vargov.ru/img/catalog/9b852a0924d0b223.jpg",
+        "https://vargov.ru/img/catalog/ff4f411a9b9a53df.jpg",
+        "https://vargov.ru/img/catalog/73f42076a4486619.jpg",
+        "https://vargov.ru/img/catalog/c890ee63f4ac4484.jpg",
+        "https://vargov.ru/img/catalog/019e1d317c17073d.jpg",
+        "https://vargov.ru/img/catalog/8da4188629fe8a26.jpg",
+        "https://vargov.ru/img/catalog/dd796ff1f905bc7b.jpg",
+        "https://vargov.ru/img/catalog/1af635d52f108409.jpg",
+        "https://vargov.ru/img/catalog/5298dd825f467326.jpg",
+        "https://vargov.ru/img/catalog/c5bfcd471ae88e33.jpg",
+        "https://vargov.ru/img/catalog/d133e5b9ce61c8d6.jpg",
+        "https://vargov.ru/img/catalog/b7e6368556617122.jpg",
+        "https://vargov.ru/img/catalog/fa4cead3db9e8a3e.jpg",
+        "https://vargov.ru/img/catalog/8e922d7125dc4ce0.jpg",
+        "https://vargov.ru/img/catalog/61d5100b9e7bc7de.jpg",
+        "https://vargov.ru/img/catalog/d022e0f41c2e15c8.jpg",
+        "https://vargov.ru/img/catalog/f6d5571d6e87a7d1.jpg",
+        "https://vargov.ru/img/catalog/9724d37945c6b8e3.jpg"
+      ],
+      "description": "Dive in and turn to face the surface. For a moment you lose all sense of up and down. White jellyfish drift overhead like clouds.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0642#product",
+      "name": "Lighting composition LC0642",
+      "sku": "LC0642",
+      "url": "https://vargov.ru/en/catalog/lc0642",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0642",
+        "https://vargov.ru/de/catalog/lc0642",
+        "https://vargov.ru/it/catalog/lc0642",
+        "https://vargov.ru/fr/catalog/lc0642",
+        "https://vargov.ru/es/catalog/lc0642",
+        "https://vargov.ru/vi/catalog/lc0642",
+        "https://vargov.ru/ar/catalog/lc0642"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/9b3a04ceb230e139.jpg",
+        "https://vargov.ru/img/catalog/3ad8b94bf80786a5.jpg",
+        "https://vargov.ru/img/catalog/db0b2817274ef1e3.jpg",
+        "https://vargov.ru/img/catalog/c0a4e83a5fe747d9.jpg",
+        "https://vargov.ru/img/catalog/4a0a9ea1e95ee7ae.jpg",
+        "https://vargov.ru/img/catalog/df1d44ae77dcf880.jpg",
+        "https://vargov.ru/img/catalog/376e540586f02d60.jpg",
+        "https://vargov.ru/img/catalog/5f9a2fd2d585c114.jpg",
+        "https://vargov.ru/img/catalog/7a541397470d72ed.jpg",
+        "https://vargov.ru/img/catalog/f6e90ce79f5b6f52.jpg"
+      ],
+      "description": "What trace does a falling leaf leave in the air? In the time we spend watching, it writes a long line. We rarely have time to read it.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0641#product",
+      "name": "Decorative composition LC0641",
+      "sku": "LC0641",
+      "url": "https://vargov.ru/en/catalog/lc0641",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0641",
+        "https://vargov.ru/de/catalog/lc0641",
+        "https://vargov.ru/it/catalog/lc0641",
+        "https://vargov.ru/fr/catalog/lc0641",
+        "https://vargov.ru/es/catalog/lc0641",
+        "https://vargov.ru/vi/catalog/lc0641",
+        "https://vargov.ru/ar/catalog/lc0641"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/dc69cc874f18b982.jpg",
+        "https://vargov.ru/img/catalog/e2478a26d0e8ce5a.jpg",
+        "https://vargov.ru/img/catalog/c1675440610324c4.jpg",
+        "https://vargov.ru/img/catalog/81862fd59d4fc91b.jpg",
+        "https://vargov.ru/img/catalog/b1ad7d6651d0abda.jpg",
+        "https://vargov.ru/img/catalog/61d23816e27f61f5.jpg",
+        "https://vargov.ru/img/catalog/253a3c0e42b21967.jpg",
+        "https://vargov.ru/img/catalog/854eecec053658f6.jpg",
+        "https://vargov.ru/img/catalog/e3acc958b3fe4382.jpg",
+        "https://vargov.ru/img/catalog/7a39b35679818eec.jpg",
+        "https://vargov.ru/img/catalog/094685f9c15ac3f3.jpg"
+      ],
+      "description": "In the ocean you can watch a ray fly. One slow beat of its broad fins and the seabed falls away like land beneath a bird’s wing.",
+      "category": "Decorative compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0640#product",
+      "name": "Lighting composition LC0640",
+      "sku": "LC0640",
+      "url": "https://vargov.ru/en/catalog/lc0640",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0640",
+        "https://vargov.ru/de/catalog/lc0640",
+        "https://vargov.ru/it/catalog/lc0640",
+        "https://vargov.ru/fr/catalog/lc0640",
+        "https://vargov.ru/es/catalog/lc0640",
+        "https://vargov.ru/vi/catalog/lc0640",
+        "https://vargov.ru/ar/catalog/lc0640"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/c145f4e0a0ca760f.jpg",
+        "https://vargov.ru/img/catalog/b4d7e01e96220f3f.jpg",
+        "https://vargov.ru/img/catalog/7e3e6dd403d88105.jpg",
+        "https://vargov.ru/img/catalog/982748637a27c2e4.jpg",
+        "https://vargov.ru/img/catalog/7e98fb717957019f.jpg",
+        "https://vargov.ru/img/catalog/42f8435eaac0cb85.jpg",
+        "https://vargov.ru/img/catalog/744b5ca3883b1778.jpg",
+        "https://vargov.ru/img/catalog/2722e4aecbfa2c6b.jpg",
+        "https://vargov.ru/img/catalog/8a1f965549ba5795.jpg",
+        "https://vargov.ru/img/catalog/140eb7c88feaaa8d.jpg",
+        "https://vargov.ru/img/catalog/82509c7b02656ad9.jpg",
+        "https://vargov.ru/img/catalog/16a91a7f44d5d685.jpg"
+      ],
+      "description": "On a river in winter, there are a few minutes when the low sun sets the ice on fire. Tongues of flame run along the clear fractures.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0639#product",
+      "name": "Lighting composition LC0639",
+      "sku": "LC0639",
+      "url": "https://vargov.ru/en/catalog/lc0639",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0639",
+        "https://vargov.ru/de/catalog/lc0639",
+        "https://vargov.ru/it/catalog/lc0639",
+        "https://vargov.ru/fr/catalog/lc0639",
+        "https://vargov.ru/es/catalog/lc0639",
+        "https://vargov.ru/vi/catalog/lc0639",
+        "https://vargov.ru/ar/catalog/lc0639"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/1cee0fd62c232e54.jpg",
+        "https://vargov.ru/img/catalog/a527d7085e431444.jpg",
+        "https://vargov.ru/img/catalog/8c7effce54c078b6.jpg",
+        "https://vargov.ru/img/catalog/81309d18efa20eca.jpg",
+        "https://vargov.ru/img/catalog/4a84811d6f069a9f.jpg",
+        "https://vargov.ru/img/catalog/eea132780ff6e75d.jpg",
+        "https://vargov.ru/img/catalog/38181206996bee64.jpg",
+        "https://vargov.ru/img/catalog/4f44d0b71a8cad2c.jpg",
+        "https://vargov.ru/img/catalog/42d4fa92e8f73696.jpg",
+        "https://vargov.ru/img/catalog/0ff1c2c814222d10.jpg",
+        "https://vargov.ru/img/catalog/33cd9ffd14d40e0d.jpg",
+        "https://vargov.ru/img/catalog/e06cd326b86dc963.jpg",
+        "https://vargov.ru/img/catalog/2079f1aae8b355c7.jpg",
+        "https://vargov.ru/img/catalog/f051d32cbe83a415.jpg"
+      ],
+      "description": "A tiny bird hangs still beside a flower. Its wings are still raised. Its slender beak almost touches the lip of the bloom. A drop of air lies between them.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0638#product",
+      "name": "Lighting composition LC0638",
+      "sku": "LC0638",
+      "url": "https://vargov.ru/en/catalog/lc0638",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0638",
+        "https://vargov.ru/de/catalog/lc0638",
+        "https://vargov.ru/it/catalog/lc0638",
+        "https://vargov.ru/fr/catalog/lc0638",
+        "https://vargov.ru/es/catalog/lc0638",
+        "https://vargov.ru/vi/catalog/lc0638",
+        "https://vargov.ru/ar/catalog/lc0638"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/5bc3d65a8ca108c3.jpg",
+        "https://vargov.ru/img/catalog/03161c96dff70f9b.jpg",
+        "https://vargov.ru/img/catalog/8505815ca4378a06.jpg",
+        "https://vargov.ru/img/catalog/23ba2e83ffc879f8.jpg",
+        "https://vargov.ru/img/catalog/e2a843670673cd69.jpg",
+        "https://vargov.ru/img/catalog/11f6c2e8aac4aab0.jpg",
+        "https://vargov.ru/img/catalog/e250ee0bee46278e.jpg",
+        "https://vargov.ru/img/catalog/e1ccae736d182ef4.jpg",
+        "https://vargov.ru/img/catalog/a1ca554001b953e3.jpg",
+        "https://vargov.ru/img/catalog/8ebf9c2268edfdcf.jpg",
+        "https://vargov.ru/img/catalog/b22c45211e18cace.jpg",
+        "https://vargov.ru/img/catalog/55b84967550b7033.jpg"
+      ],
+      "description": "The rain in the garden stopped a long time ago. One last drop is about to fall from the tip of a white flower.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0637#product",
+      "name": "Lighting composition LC0637",
+      "sku": "LC0637",
+      "url": "https://vargov.ru/en/catalog/lc0637",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0637",
+        "https://vargov.ru/de/catalog/lc0637",
+        "https://vargov.ru/it/catalog/lc0637",
+        "https://vargov.ru/fr/catalog/lc0637",
+        "https://vargov.ru/es/catalog/lc0637",
+        "https://vargov.ru/vi/catalog/lc0637",
+        "https://vargov.ru/ar/catalog/lc0637"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/f1464e3de57ddffe.jpg",
+        "https://vargov.ru/img/catalog/75ac40858793f9de.jpg",
+        "https://vargov.ru/img/catalog/2a263edf831c6f7e.jpg",
+        "https://vargov.ru/img/catalog/cb91833438a3f87f.jpg",
+        "https://vargov.ru/img/catalog/7ced015e9937c7ff.jpg",
+        "https://vargov.ru/img/catalog/35c0639124e37860.jpg",
+        "https://vargov.ru/img/catalog/44ec29259788e82b.jpg",
+        "https://vargov.ru/img/catalog/c773598f547368b3.jpg",
+        "https://vargov.ru/img/catalog/1fd0d8e94fd93143.jpg",
+        "https://vargov.ru/img/catalog/a6bf82b9b2ce2607.jpg",
+        "https://vargov.ru/img/catalog/fdb344188445c773.jpg",
+        "https://vargov.ru/img/catalog/f2496efc612c1305.jpg"
+      ],
+      "description": "A mountain has a secret geography. Veins of gold run deep beneath its slopes. Only where the rock has split does one of them come to light.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0636#product",
+      "name": "Lighting composition LC0636",
+      "sku": "LC0636",
+      "url": "https://vargov.ru/en/catalog/lc0636",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0636",
+        "https://vargov.ru/de/catalog/lc0636",
+        "https://vargov.ru/it/catalog/lc0636",
+        "https://vargov.ru/fr/catalog/lc0636",
+        "https://vargov.ru/es/catalog/lc0636",
+        "https://vargov.ru/vi/catalog/lc0636",
+        "https://vargov.ru/ar/catalog/lc0636"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/5c038e35bac821d4.jpg",
+        "https://vargov.ru/img/catalog/212082f17e450ea5.jpg",
+        "https://vargov.ru/img/catalog/440278bf8df6a1ff.jpg",
+        "https://vargov.ru/img/catalog/eaccb6d68e72f295.jpg",
+        "https://vargov.ru/img/catalog/fbfc3ffbe53b0d9b.jpg",
+        "https://vargov.ru/img/catalog/3d78ef526a5cb710.jpg",
+        "https://vargov.ru/img/catalog/2a81f2a4e0e67390.jpg"
+      ],
+      "description": "There’s a pause in the fan dance. The dancer’s wrist has come to rest, yet a ripple still runs along the rim of the fan. Fine pleats radiate from a tiny light.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0635-1#product",
+      "name": "Sconce LC0635-1",
+      "sku": "LC0635-1",
+      "url": "https://vargov.ru/en/catalog/lc0635-1",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0635-1",
+        "https://vargov.ru/de/catalog/lc0635-1",
+        "https://vargov.ru/it/catalog/lc0635-1",
+        "https://vargov.ru/fr/catalog/lc0635-1",
+        "https://vargov.ru/es/catalog/lc0635-1",
+        "https://vargov.ru/vi/catalog/lc0635-1",
+        "https://vargov.ru/ar/catalog/lc0635-1"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/e603a5596e35121e.jpg",
+        "https://vargov.ru/img/catalog/2678bb056dca4fda.jpg",
+        "https://vargov.ru/img/catalog/ea24997d7cf6c87d.jpg"
+      ],
+      "description": "Sometimes a single branch is enough to grow a garden against a wall. In this wall light from the LC0635 series, slender arcs carry the buds out from a round base.",
+      "category": "Floor lamps, sconces, table art objects",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0635-2#product",
+      "name": "Floor lamp LC0635-2",
+      "sku": "LC0635-2",
+      "url": "https://vargov.ru/en/catalog/lc0635-2",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0635-2",
+        "https://vargov.ru/de/catalog/lc0635-2",
+        "https://vargov.ru/it/catalog/lc0635-2",
+        "https://vargov.ru/fr/catalog/lc0635-2",
+        "https://vargov.ru/es/catalog/lc0635-2",
+        "https://vargov.ru/vi/catalog/lc0635-2",
+        "https://vargov.ru/ar/catalog/lc0635-2"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/de2b7c5e1c0e766d.jpg",
+        "https://vargov.ru/img/catalog/5e8ab02edc93d6d8.jpg",
+        "https://vargov.ru/img/catalog/2881951b44f358ab.jpg"
+      ],
+      "description": "As children we looked for a tree with a low branch to read under. The moment we opened a book, a room appeared beneath that branch. No one else could enter.",
+      "category": "Floor lamps, sconces, table art objects",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0635#product",
+      "name": "Lighting composition LC0635",
+      "sku": "LC0635",
+      "url": "https://vargov.ru/en/catalog/lc0635",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0635",
+        "https://vargov.ru/de/catalog/lc0635",
+        "https://vargov.ru/it/catalog/lc0635",
+        "https://vargov.ru/fr/catalog/lc0635",
+        "https://vargov.ru/es/catalog/lc0635",
+        "https://vargov.ru/vi/catalog/lc0635",
+        "https://vargov.ru/ar/catalog/lc0635"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/575977af58d0062b.jpg",
+        "https://vargov.ru/img/catalog/9da4f876ebf45ec7.jpg",
+        "https://vargov.ru/img/catalog/b94e6386fb5a42b6.jpg",
+        "https://vargov.ru/img/catalog/2db9ed23cdc3e84c.jpg",
+        "https://vargov.ru/img/catalog/f37fb2cd3ef14687.jpg",
+        "https://vargov.ru/img/catalog/7339f7861ded2bd3.jpg",
+        "https://vargov.ru/img/catalog/e1f17280d43a7f17.jpg",
+        "https://vargov.ru/img/catalog/10fe0b6e782019f2.jpg",
+        "https://vargov.ru/img/catalog/5bb87fcc8b70c19e.jpg",
+        "https://vargov.ru/img/catalog/f085ca2991fef7a9.jpg",
+        "https://vargov.ru/img/catalog/5da5c66f4a7c34dd.jpg",
+        "https://vargov.ru/img/catalog/ae44104dfba9b6ca.jpg",
+        "https://vargov.ru/img/catalog/931ba67806ed8d88.jpg",
+        "https://vargov.ru/img/catalog/9af1cd953b046364.jpg",
+        "https://vargov.ru/img/catalog/479eebe4f3d7e322.jpg",
+        "https://vargov.ru/img/catalog/a3bb846a2d2bf669.jpg",
+        "https://vargov.ru/img/catalog/6a491545605ba79f.jpg",
+        "https://vargov.ru/img/catalog/ebba47c06fa3ef90.jpg",
+        "https://vargov.ru/img/catalog/dad8b0434da820a2.jpg",
+        "https://vargov.ru/img/catalog/c0887afa6247335c.jpg",
+        "https://vargov.ru/img/catalog/a00c2861749896b5.jpg",
+        "https://vargov.ru/img/catalog/57059977eacb844d.jpg",
+        "https://vargov.ru/img/catalog/83f75b36da4cb10c.jpg",
+        "https://vargov.ru/img/catalog/58a9c905228ff615.jpg"
+      ],
+      "description": "In this garden each flower keeps its own time. One is fast asleep. The tips of another’s petals have begun to stir.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0634#product",
+      "name": "Lighting composition LC0634",
+      "sku": "LC0634",
+      "url": "https://vargov.ru/en/catalog/lc0634",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0634",
+        "https://vargov.ru/de/catalog/lc0634",
+        "https://vargov.ru/it/catalog/lc0634",
+        "https://vargov.ru/fr/catalog/lc0634",
+        "https://vargov.ru/es/catalog/lc0634",
+        "https://vargov.ru/vi/catalog/lc0634",
+        "https://vargov.ru/ar/catalog/lc0634"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/bf1e6cbab5c89767.jpg",
+        "https://vargov.ru/img/catalog/4de14d6de664c144.jpg",
+        "https://vargov.ru/img/catalog/b73efa6fda913fae.jpg",
+        "https://vargov.ru/img/catalog/341a119dc2103e9b.jpg",
+        "https://vargov.ru/img/catalog/9704967ac2988b3b.jpg",
+        "https://vargov.ru/img/catalog/199bbb48f47f38f6.jpg",
+        "https://vargov.ru/img/catalog/c9d8a35e82ed1127.jpg",
+        "https://vargov.ru/img/catalog/c417854ca7e5a610.jpg",
+        "https://vargov.ru/img/catalog/733655c5f8737056.jpg",
+        "https://vargov.ru/img/catalog/9862801e765cbc90.jpg",
+        "https://vargov.ru/img/catalog/5d32fc427e8f0115.jpg"
+      ],
+      "description": "As children we hold a shell to our ear to hear the sea. At sunset we want to look inside. How much sun has it gathered in a day?",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0633#product",
+      "name": "Lighting composition LC0633",
+      "sku": "LC0633",
+      "url": "https://vargov.ru/en/catalog/lc0633",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0633",
+        "https://vargov.ru/de/catalog/lc0633",
+        "https://vargov.ru/it/catalog/lc0633",
+        "https://vargov.ru/fr/catalog/lc0633",
+        "https://vargov.ru/es/catalog/lc0633",
+        "https://vargov.ru/vi/catalog/lc0633",
+        "https://vargov.ru/ar/catalog/lc0633"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/eb132c96e995449a.jpg",
+        "https://vargov.ru/img/catalog/6ba9f05c4a6d361c.jpg",
+        "https://vargov.ru/img/catalog/98eb06a61d680605.jpg",
+        "https://vargov.ru/img/catalog/89b2e085c8c92560.jpg",
+        "https://vargov.ru/img/catalog/fe6d727766d33d5e.jpg",
+        "https://vargov.ru/img/catalog/570369c4a5a20865.jpg",
+        "https://vargov.ru/img/catalog/7a17a06b5119788e.jpg",
+        "https://vargov.ru/img/catalog/42bce7d1a52248f2.jpg",
+        "https://vargov.ru/img/catalog/5585d5a9c62e130b.jpg",
+        "https://vargov.ru/img/catalog/cbf2c9d62408a64f.jpg",
+        "https://vargov.ru/img/catalog/87f19514d62a7c0b.jpg"
+      ],
+      "description": "Someone in the empty garden is still waving goodbye to summer. Two rounded halves of a transparent leaf spread from a slender stem of light.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0632#product",
+      "name": "Lighting composition LC0632",
+      "sku": "LC0632",
+      "url": "https://vargov.ru/en/catalog/lc0632",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0632",
+        "https://vargov.ru/de/catalog/lc0632",
+        "https://vargov.ru/it/catalog/lc0632",
+        "https://vargov.ru/fr/catalog/lc0632",
+        "https://vargov.ru/es/catalog/lc0632",
+        "https://vargov.ru/vi/catalog/lc0632",
+        "https://vargov.ru/ar/catalog/lc0632"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/48b7e41b6a412292.jpg",
+        "https://vargov.ru/img/catalog/cf8e544cf376f1ac.jpg",
+        "https://vargov.ru/img/catalog/1fa47c1ebdbebc43.jpg",
+        "https://vargov.ru/img/catalog/f334ef3e31c76900.jpg",
+        "https://vargov.ru/img/catalog/e2f484cdb124058a.jpg",
+        "https://vargov.ru/img/catalog/c0e4efb25af2d3b6.jpg",
+        "https://vargov.ru/img/catalog/2f36ee883719ae09.jpg",
+        "https://vargov.ru/img/catalog/894b6aefff01e61f.jpg",
+        "https://vargov.ru/img/catalog/41c541cd88b9fce2.jpg",
+        "https://vargov.ru/img/catalog/f514ac63082b6d55.jpg",
+        "https://vargov.ru/img/catalog/aef4660aa4471169.jpg",
+        "https://vargov.ru/img/catalog/60562e8d9c3a5517.jpg",
+        "https://vargov.ru/img/catalog/e701ced1dfcebebf.jpg",
+        "https://vargov.ru/img/catalog/c4e4d924cd9270db.jpg",
+        "https://vargov.ru/img/catalog/1f34d2fc87b99bd4.jpg",
+        "https://vargov.ru/img/catalog/956730df7b3e2de9.jpg",
+        "https://vargov.ru/img/catalog/8aeda6ce178d6da7.jpg",
+        "https://vargov.ru/img/catalog/12f88a40ccfbd90e.jpg"
+      ],
+      "description": "Fold a long panorama of a city like a concertina and distant streets become neighbours. Houses at opposite ends of an avenue can look in through each other’s…",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0626-2#product",
+      "name": "Decorative screen LC0626-2",
+      "sku": "LC0626-2",
+      "url": "https://vargov.ru/en/catalog/lc0626-2",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0626-2",
+        "https://vargov.ru/de/catalog/lc0626-2",
+        "https://vargov.ru/it/catalog/lc0626-2",
+        "https://vargov.ru/fr/catalog/lc0626-2",
+        "https://vargov.ru/es/catalog/lc0626-2",
+        "https://vargov.ru/vi/catalog/lc0626-2",
+        "https://vargov.ru/ar/catalog/lc0626-2"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/0c67b41dbbcb09cd.jpg",
+        "https://vargov.ru/img/catalog/6df409d43d5f4cfc.jpg",
+        "https://vargov.ru/img/catalog/4bf6d41d604eab65.jpg",
+        "https://vargov.ru/img/catalog/810a1cb13d04bfef.jpg",
+        "https://vargov.ru/img/catalog/05c0fc9ad139268b.jpg",
+        "https://vargov.ru/img/catalog/e5f6be9ff31b0b8d.jpg"
+      ],
+      "description": "Some streets stay with you for their colours. At noon, olive shutters against pale walls. By sunset the houses are scarlet, and deep in the loggias the shadows are…",
+      "category": "Sculptural compositions & décor",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0626-1#product",
+      "name": "Sconce LC0626-1",
+      "sku": "LC0626-1",
+      "url": "https://vargov.ru/en/catalog/lc0626-1",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0626-1",
+        "https://vargov.ru/de/catalog/lc0626-1",
+        "https://vargov.ru/it/catalog/lc0626-1",
+        "https://vargov.ru/fr/catalog/lc0626-1",
+        "https://vargov.ru/es/catalog/lc0626-1",
+        "https://vargov.ru/vi/catalog/lc0626-1",
+        "https://vargov.ru/ar/catalog/lc0626-1"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/9df7d858108de720.jpg",
+        "https://vargov.ru/img/catalog/bb0ae2fcad8ea205.jpg",
+        "https://vargov.ru/img/catalog/2169dfde4c313bfe.jpg",
+        "https://vargov.ru/img/catalog/512d5e0665cb0eaa.jpg",
+        "https://vargov.ru/img/catalog/bff3a3dd59541d59.jpg",
+        "https://vargov.ru/img/catalog/f0bdf2e5cc641511.jpg"
+      ],
+      "description": "Two windows are still lit in the house across the street. One is just above the floor upstairs, the other just below the ceiling downstairs.",
+      "category": "Floor lamps, sconces, table art objects",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0621-2#product",
+      "name": "Decorative screen LC0621-2",
+      "sku": "LC0621-2",
+      "url": "https://vargov.ru/en/catalog/lc0621-2",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0621-2",
+        "https://vargov.ru/de/catalog/lc0621-2",
+        "https://vargov.ru/it/catalog/lc0621-2",
+        "https://vargov.ru/fr/catalog/lc0621-2",
+        "https://vargov.ru/es/catalog/lc0621-2",
+        "https://vargov.ru/vi/catalog/lc0621-2",
+        "https://vargov.ru/ar/catalog/lc0621-2"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/1134373c4182a903.jpg",
+        "https://vargov.ru/img/catalog/d57b90a1eb85750f.jpg",
+        "https://vargov.ru/img/catalog/078139aebbc86863.jpg",
+        "https://vargov.ru/img/catalog/0510d81b0270166f.jpg",
+        "https://vargov.ru/img/catalog/bf9a95048f3b8e78.jpg",
+        "https://vargov.ru/img/catalog/8c351b080e36cd69.jpg"
+      ],
+      "description": "The little lantern in LC0621 has left its rounded frame behind in the screen. Through one opening you see the edge of a table.",
+      "category": "Sculptural compositions & décor",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0621-1#product",
+      "name": "Sconce LC0621-1",
+      "sku": "LC0621-1",
+      "url": "https://vargov.ru/en/catalog/lc0621-1",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0621-1",
+        "https://vargov.ru/de/catalog/lc0621-1",
+        "https://vargov.ru/it/catalog/lc0621-1",
+        "https://vargov.ru/fr/catalog/lc0621-1",
+        "https://vargov.ru/es/catalog/lc0621-1",
+        "https://vargov.ru/vi/catalog/lc0621-1",
+        "https://vargov.ru/ar/catalog/lc0621-1"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/d6537a2396074cd2.jpg",
+        "https://vargov.ru/img/catalog/070d348cc1f16b49.jpg",
+        "https://vargov.ru/img/catalog/73589adb8c1e6ed7.jpg"
+      ],
+      "description": "Coming home late, you know your own window from a long way off. Someone has left a light on. In the wall light from the LC0621 series, a single warm stroke is all…",
+      "category": "Floor lamps, sconces, table art objects",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0557#product",
+      "name": "Lighting composition LC0557",
+      "sku": "LC0557",
+      "url": "https://vargov.ru/en/catalog/lc0557",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0557",
+        "https://vargov.ru/de/catalog/lc0557",
+        "https://vargov.ru/it/catalog/lc0557",
+        "https://vargov.ru/fr/catalog/lc0557",
+        "https://vargov.ru/es/catalog/lc0557",
+        "https://vargov.ru/vi/catalog/lc0557",
+        "https://vargov.ru/ar/catalog/lc0557"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/d8a79900381c0e7d.jpg",
+        "https://vargov.ru/img/catalog/97d46f85ea13c56f.jpg"
+      ],
+      "description": "At noon the sun’s rays plunge almost straight down into the turquoise depths above the coral reef. Suddenly one of them darts sideways. It’s a fish.",
+      "category": "Lighting compositions",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0554-1#product",
+      "name": "Sconce LC0554-1",
+      "sku": "LC0554-1",
+      "url": "https://vargov.ru/en/catalog/lc0554-1",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0554-1",
+        "https://vargov.ru/de/catalog/lc0554-1",
+        "https://vargov.ru/it/catalog/lc0554-1",
+        "https://vargov.ru/fr/catalog/lc0554-1",
+        "https://vargov.ru/es/catalog/lc0554-1",
+        "https://vargov.ru/vi/catalog/lc0554-1",
+        "https://vargov.ru/ar/catalog/lc0554-1"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/31cbd1753f82bdea.jpg"
+      ],
+      "description": "The flock of gulls in LC0554 has already vanished round the bend. One last beat of a wing is still visible on the wall.",
+      "category": "Floor lamps, sconces, table art objects",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://vargov.ru/catalog/lc0542-1#product",
+      "name": "Sconce LC0542-1",
+      "sku": "LC0542-1",
+      "url": "https://vargov.ru/en/catalog/lc0542-1",
+      "sameAs": [
+        "https://vargov.ru/catalog/lc0542-1",
+        "https://vargov.ru/de/catalog/lc0542-1",
+        "https://vargov.ru/it/catalog/lc0542-1",
+        "https://vargov.ru/fr/catalog/lc0542-1",
+        "https://vargov.ru/es/catalog/lc0542-1",
+        "https://vargov.ru/vi/catalog/lc0542-1",
+        "https://vargov.ru/ar/catalog/lc0542-1"
+      ],
+      "image": [
+        "https://vargov.ru/img/catalog/33928da81d64ad98.jpg",
+        "https://vargov.ru/img/catalog/7dce9fba3d6492e3.jpg",
+        "https://vargov.ru/img/catalog/9871d94a3ab43332.jpg",
+        "https://vargov.ru/img/catalog/205c48f5b78c457d.jpg"
+      ],
+      "description": "At depths the sun can’t reach, living creatures make their own light. A string of bubbles rose towards the surface among the glowing cocoons of LC0542.",
+      "category": "Floor lamps, sconces, table art objects",
+      "brand": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "manufacturer": {
+        "@id": "https://vargov.ru#organization"
+      },
+      "inLanguage": "en"
     }
   ]
 }
