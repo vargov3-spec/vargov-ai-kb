@@ -17108,6 +17108,13 @@
         "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
       ],
       "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 20,
+        "found": true,
+        "photo": "10004",
+        "scene": "10004",
+        "url": "https://vargov.design/?v=1&sku=LC0487&w=1020&l=1008&h=802&form=cube&col=white-matte%2Cral5014t75&orient=vertical&scene=10004&density=custom&count=182&top=500&lay=rows&metalRev=2&surfaceRev=1&sku2=none&sh=100%2C300&hwc=JN-9007&mp=w14%3A28%2Cc8%3A210&lang=de&step=3d"
+      },
       "handoff": {
         "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
         "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
@@ -17157,11 +17164,11 @@
       ],
       "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
       "authorExample": {
-        "variants": 30,
+        "variants": 10,
         "found": true,
-        "photo": "6",
-        "scene": "6",
-        "url": "https://vargov.design/?v=1&sku=LC0488&w=2054&l=209&h=698&form=cube&col=white&orient=vertical&scene=6&density=custom&count=215&top=500&lay=rows&metalRev=2&sh=87&hwc=JN-9007&mp=c8%3A215&lang=de&step=3d"
+        "photo": "10a",
+        "scene": "10a",
+        "url": "https://vargov.design/?v=1&sku=LC0488&w=1006&l=1022&h=688&form=cube&col=white&orient=vertical&scene=10a&density=custom&count=164&top=500&lay=rows&metalRev=2&sh=100&hwc=JN-9007&mp=c8%3A164&lang=de&step=3d"
       },
       "handoff": {
         "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
@@ -19573,6 +19580,30 @@
         "pro": "https://pro.vargov.ru/"
       }
     },
+    "LC0542-1": {
+      "code": "LC0542-1",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0542-1&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Kontur mit der freien Wandfläche. Prüfen Sie von der Seite, wie weit die Elemente in den Durchgang ragen."
+      ],
+      "authorExample": {
+        "variants": 4,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0542-1&w=165&l=152&h=701&form=cube&col=white&orient=vertical&scene=10000&density=custom&count=6&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F33928da81d64ad98.jpg&sh=300&hwc=JN-9007&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
     "LC0543": {
       "code": "LC0543",
       "lang": "de",
@@ -20325,6 +20356,30 @@
         "pro": "https://pro.vargov.ru/"
       }
     },
+    "LC0554-1": {
+      "code": "LC0554-1",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0554-1&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Kontur mit der freien Wandfläche. Prüfen Sie von der Seite, wie weit die Elemente in den Durchgang ragen."
+      ],
+      "authorExample": {
+        "variants": 1,
+        "found": true,
+        "photo": "1",
+        "scene": "1",
+        "url": "https://vargov.design/?v=1&sku=LC0554-1&w=202&l=122&h=676&form=cube&col=clear&orient=vertical&scene=1&density=custom&count=3&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F31cbd1753f82bdea.jpg&sh=450&hwc=JN-9007&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
     "LC0555": {
       "code": "LC0555",
       "lang": "de",
@@ -20400,6 +20455,60 @@
         "photo": "10000",
         "scene": "10000",
         "url": "https://vargov.design/?v=1&sku=LC0556&w=1799&l=1146&h=894&form=wave&col=ral5024t75&orient=random&scene=10000&density=custom&count=28&top=500&metalRev=2&hwc=JN-9007&mp=w14%3A45%2Cc8%3A28&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0557": {
+      "code": "LC0557",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0557&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — Ø300, L150.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "Ø300",
+          "L150"
+        ],
+        "suggested": [
+          "Ø300",
+          "L150"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 1,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0557&w=961&l=926&h=695&form=cube&col=ral6027t75%2Cclear%2Cgold&orient=vertical&scene=10000&density=custom&count=84&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Fd8a79900381c0e7d.jpg&sh=150%2C300&hwc=JN-9007&mp=w14%3A10%2Cc8%3A148&lang=de&step=3d"
       },
       "handoff": {
         "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
@@ -22868,6 +22977,54 @@
         "pro": "https://pro.vargov.ru/"
       }
     },
+    "LC0621-1": {
+      "code": "LC0621-1",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0621-1&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Kontur mit der freien Wandfläche. Prüfen Sie von der Seite, wie weit die Elemente in den Durchgang ragen."
+      ],
+      "authorExample": {
+        "variants": 6,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0621-1&w=126&l=143&h=779&form=cube&col=white&orient=vertical&scene=10000&density=custom&count=3&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Fd6537a2396074cd2.jpg&sh=200&hwc=JN-9007&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0621-2": {
+      "code": "LC0621-2",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0621-2&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Maße des Objekts mit dem Platz am Standort und den Möbeln daneben. Betrachten Sie die Silhouette im Sitzen und im Stehen."
+      ],
+      "authorExample": {
+        "variants": 2,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0621-2&w=1388&l=122&h=2800&form=cube&col=white&orient=vertical&scene=10000&density=custom&count=95&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F1134373c4182a903.jpg&sh=200&hwc=JN-9022&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
     "LC0622": {
       "code": "LC0622",
       "lang": "de",
@@ -23128,6 +23285,54 @@
         "photo": "10006",
         "scene": "10006",
         "url": "https://vargov.design/?v=1&sku=LC0626&w=1304&l=1255&h=1337&form=cube&col=white&orient=vertical&scene=10006&density=custom&count=27&top=500&lay=rows&metalRev=2&sh=400&hwc=JN-9007&mp=w14%3A27%2Cc8%3A12&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0626-1": {
+      "code": "LC0626-1",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0626-1&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Kontur mit der freien Wandfläche. Prüfen Sie von der Seite, wie weit die Elemente in den Durchgang ragen."
+      ],
+      "authorExample": {
+        "variants": 6,
+        "found": true,
+        "photo": "1a0000",
+        "scene": "1a0000",
+        "url": "https://vargov.design/?v=1&sku=LC0626-1&w=141&l=107&h=786&form=cube&col=white&orient=vertical&scene=1a0000&density=custom&count=2&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F9df7d858108de720.jpg&sh=350&hwc=JN-9007&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0626-2": {
+      "code": "LC0626-2",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0626-2&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Maße des Objekts mit dem Platz am Standort und den Möbeln daneben. Betrachten Sie die Silhouette im Sitzen und im Stehen."
+      ],
+      "authorExample": {
+        "variants": 2,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0626-2&w=1504&l=118&h=3236&form=cube&col=ral6020%2Cral6011%2Cral6003%2Cral6022&orient=vertical&scene=10000&density=custom&count=80&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F0c67b41dbbcb09cd.jpg&sh=350&hwc=JN-9007&lang=de&step=3d"
       },
       "handoff": {
         "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
@@ -23403,6 +23608,890 @@
         "photo": "10003",
         "scene": "10003",
         "url": "https://vargov.design/?v=1&sku=LC0631&w=1864&l=1900&h=608&form=cube&col=ral5014-matte%2Cwhite-matte%2Cral7001-matte&orient=vertical&scene=10003&density=custom&count=44&top=500&lay=rows&metalRev=2&surfaceRev=1&sh=200%2C300&hw=brass&mp=w14%3A40%2Cc8%3A44&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0632": {
+      "code": "LC0632",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0632&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H300, H350, H400, H450.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H300",
+          "H350",
+          "H400",
+          "H450"
+        ],
+        "suggested": [
+          "H300",
+          "H350",
+          "H400",
+          "H450"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 18,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0632&w=2717&l=819&h=857&form=cube&col=ice&orient=vertical&scene=10000&density=custom&count=54&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F48b7e41b6a412292.jpg&sh=300&hwc=JN-9007&mp=w14%3A54&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0633": {
+      "code": "LC0633",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0633&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H300, H350, H400.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H300",
+          "H350",
+          "H400"
+        ],
+        "suggested": [
+          "H300",
+          "H350",
+          "H400"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 11,
+        "found": true,
+        "photo": "10001",
+        "scene": "10001",
+        "url": "https://vargov.design/?v=1&sku=LC0633&w=2737&l=744&h=987&form=cube&col=smoke&orient=vertical&scene=10001&density=custom&count=60&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Feb132c96e995449a.jpg&sh=300&hwc=JN-9007&mp=w14%3A60&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0634": {
+      "code": "LC0634",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0634&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H200, H250, H300.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H200",
+          "H250",
+          "H300"
+        ],
+        "suggested": [
+          "H200",
+          "H250",
+          "H300"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 11,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0634&w=2646&l=756&h=840&form=cube&col=white%2Cgold&orient=vertical&scene=10000&density=custom&count=137&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Fbf1e6cbab5c89767.jpg&sh=200&hwc=JN-9007&mp=w14%3A137&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0635": {
+      "code": "LC0635",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0635&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H250.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H250"
+        ],
+        "suggested": [
+          "H250"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 24,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0635&w=2647&l=747&h=774&form=cube&col=ral6025%2Cral6010%2Cral6002%2Cwhite&orient=vertical&scene=10000&density=custom&count=101&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F575977af58d0062b.jpg&sh=250&hw=chrome&mp=w14%3A47%2Cc8%3A54&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0635-1": {
+      "code": "LC0635-1",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0635-1&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Kontur mit der freien Wandfläche. Prüfen Sie von der Seite, wie weit die Elemente in den Durchgang ragen."
+      ],
+      "authorExample": {
+        "variants": 3,
+        "found": true,
+        "photo": "1b0000",
+        "scene": "1b0000",
+        "url": "https://vargov.design/?v=1&sku=LC0635-1&w=334&l=185&h=587&form=cube&col=white&orient=vertical&scene=1b0000&density=custom&count=5&top=500&lay=rows&metalRev=3&surfaceRev=1&galleryPhoto=%2Fimg%2Fcatalog%2Fe603a5596e35121e.jpg&sh=250&hwc=JN-9007&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0635-2": {
+      "code": "LC0635-2",
+      "lang": "de",
+      "mode": "archive",
+      "url": "https://vargov.design/?sku=LC0635-2&lang=de",
+      "steps": [
+        "Gehen Sie von einer fertigen Anordnung des Designers aus. Vergleichen Sie Maße, Elementzahl und Silhouette der Varianten aus demselben Blickwinkel.",
+        "Vergleichen Sie die Maße des Objekts mit dem Platz am Standort und den Möbeln daneben. Betrachten Sie die Silhouette im Sitzen und im Stehen."
+      ],
+      "authorExample": {
+        "variants": 3,
+        "found": true,
+        "photo": "1b0001",
+        "scene": "1b0001",
+        "url": "https://vargov.design/?v=1&sku=LC0635-2&w=334&l=334&h=1499&form=cube&col=white&orient=vertical&scene=1b0001&density=custom&count=9&top=500&lay=rows&metalRev=3&surfaceRev=1&galleryPhoto=%2Fimg%2Fcatalog%2Fde2b7c5e1c0e766d.jpg&sh=250&hwc=JN-9007&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0636": {
+      "code": "LC0636",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0636&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — L150, L250.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "L150",
+          "L250"
+        ],
+        "suggested": [
+          "L150",
+          "L250"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 7,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0636&w=2863&l=781&h=698&form=cube&col=white%2Cral5014%2Cral6034&orient=vertical&scene=10000&density=custom&count=47&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F5c038e35bac821d4.jpg&sh=150%2C250&hwc=JN-9007&mp=w14%3A47&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0637": {
+      "code": "LC0637",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0637&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H300, H350, H400, H450.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H300",
+          "H350",
+          "H400",
+          "H450"
+        ],
+        "suggested": [
+          "H300",
+          "H350",
+          "H400",
+          "H450"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 12,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0637&w=2658&l=720&h=1029&form=cube&col=ral6007%2Cral6002%2Cral6003%2Cral8001%2Cwhite&orient=vertical&scene=10000&density=custom&count=152&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Ff1464e3de57ddffe.jpg&sh=400&hwc=JN-9007&mp=w14%3A152&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0638": {
+      "code": "LC0638",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0638&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H150, H200, H250, H300.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H150",
+          "H200",
+          "H250",
+          "H300"
+        ],
+        "suggested": [
+          "H150",
+          "H200",
+          "H250",
+          "H300"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 12,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0638&w=2615&l=752&h=722&form=cube&col=ral6021t75%2Cwhite&orient=vertical&scene=10000&density=custom&count=136&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F5bc3d65a8ca108c3.jpg&sh=150&hwc=JN-9007&mp=w14%3A136&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0639": {
+      "code": "LC0639",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0639&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H200, H150.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H200",
+          "H150"
+        ],
+        "suggested": [
+          "H200",
+          "H150"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 14,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0639&w=2052&l=2035&h=733&form=cube&col=white%2Cral1015%2Cral3015%2Cclear&orient=vertical&scene=10000&density=custom&count=124&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F1cee0fd62c232e54.jpg&sh=150%2C200&hwc=JN-9007&mp=w14%3A62%2Cc8%3A62&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0640": {
+      "code": "LC0640",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0640&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H250.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H250"
+        ],
+        "suggested": [
+          "H250"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 12,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0640&w=2669&l=730&h=976&form=cube&col=clear%2Cgold&orient=vertical&scene=10000&density=custom&count=140&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Fc145f4e0a0ca760f.jpg&sh=250&hwc=JN-9007&mp=w14%3A70%2Cc8%3A70&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0641": {
+      "code": "LC0641",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0641&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — L150, L200, L250, L300.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Für die Beleuchtung fügen Sie separate G4-LEDs hinzu und geben die Anzahl ein.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "L150",
+          "L200",
+          "L250",
+          "L300"
+        ],
+        "suggested": [
+          "L150",
+          "L200",
+          "L250",
+          "L300"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 11,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0641&w=3462&l=874&h=864&form=cube&col=clear&orient=vertical&scene=10000&density=custom&count=44&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Fdc69cc874f18b982.jpg&sh=250&hw=brass&mp=c8%3A132&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0642": {
+      "code": "LC0642",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0642&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H400, H450, H500, H550.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal.",
+        "Für die Beleuchtung fügen Sie separate G4-LEDs hinzu und geben die Anzahl ein."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H400",
+          "H450",
+          "H500",
+          "H550"
+        ],
+        "suggested": [
+          "H400",
+          "H450",
+          "H500",
+          "H550"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 10,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0642&w=2682&l=783&h=1245&form=cube&col=clear%2Camber&orient=vertical&scene=10000&density=custom&count=136&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F9b3a04ceb230e139.jpg&sh=100%2C300&hwc=JN-9007&mp=w14%3A33%2Cc8%3A103&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0643": {
+      "code": "LC0643",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0643&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H100, L150, L50.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H100",
+          "L150",
+          "L50"
+        ],
+        "suggested": [
+          "H100",
+          "L150",
+          "L50"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 24,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0643&w=2766&l=706&h=777&form=cube&col=white&orient=vertical&scene=10000&density=custom&count=80&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F573120ce5d5db434.jpg&sh=100%2C150&hwc=JN-9007&mp=w14%3A27%2Cc8%3A53&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0644": {
+      "code": "LC0644",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0644&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — L250, L300, L350.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Horizontal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "L250",
+          "L300",
+          "L350"
+        ],
+        "suggested": [
+          "L250",
+          "L300",
+          "L350"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 24,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0644&w=2836&l=854&h=891&form=cube&col=dark-amber%2Cclear&orient=vertical&scene=10000&density=custom&count=44&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2F9d87dfd923f978de.jpg&sh=250&hwc=JN-9007&mp=w14%3A44%2Cc8%3A44&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0645": {
+      "code": "LC0645",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0645&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H250.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H250"
+        ],
+        "suggested": [
+          "H250"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 24,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0645&w=2732&l=807&h=975&form=cube&col=white%2Cral5000&orient=vertical&scene=10000&density=custom&count=111&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Fac25a22dd6fa91ec.jpg&sh=250&hwc=JN-9007&mp=w14%3A111&lang=de&step=3d"
+      },
+      "handoff": {
+        "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",
+        "pasteInstead": "„Konfiguration teilen“ → im englischen Formular „Paste a link or text from the configurator“. Falls die Daten nicht automatisch übernommen werden, fügen Sie den Link ein und wählen Sie „Transfer to the brief“, sofern angezeigt.",
+        "brief": "https://vargov.ru/en/specifications",
+        "forDesigners": "Nur Designer und Architekten benötigen den Projektschutz in PRO.",
+        "pro": "https://pro.vargov.ru/"
+      }
+    },
+    "LC0646": {
+      "code": "LC0646",
+      "lang": "de",
+      "mode": "free",
+      "url": "https://vargov.design/?sku=LC0646&lang=de",
+      "steps": [
+        "Beginnen Sie mit diesen Elementgrößen — H250, H300, H350.",
+        "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
+        "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
+        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+      ],
+      "tips": [
+        "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
+        "Öffnen Sie den Link zur Komposition und gleichen Sie Maße und Stückliste mit Spezifikation und Planung ab. Klären Sie die Befestigung mit dem Montagebetrieb."
+      ],
+      "alternatives": {
+        "longTable": "Probieren Sie über einem langen Tisch die Form „Welle“ aus. Richten Sie sie längs zur Tischplatte aus, damit die Höhenunterschiede die Länge betonen.",
+        "roundZone": "Wählen Sie für einen runden Bereich „Ring“ und stellen Sie Länge und Breite gleich ein. So bleibt die Kontur kreisförmig und die Mitte frei.",
+        "staircase": "Im Treppenraum greift die Form „Kaskade“ den Anstieg der Stufen auf. Prüfen Sie die Kopffreiheit über dem gesamten Treppenlauf.",
+        "lighter": "Probieren Sie für eine leichte Anordnung die Dichte „Luftig“ aus. Prüfen Sie vom Eingang aus, ob Zwischenräume und Gesamtkontur erkennbar bleiben.",
+        "fuller": "Probieren Sie für eine markante Silhouette die Einstellung „Dicht“ aus. Verringern Sie die Dichte, wenn die Details vom Hauptblickpunkt aus verschmelzen.",
+        "lighting": "Klären Sie, ob ein dekorativer Akzent oder Arbeitslicht gewünscht ist. Für Arbeitslicht ist eine separate Berechnung der Beleuchtungsstärke sinnvoll."
+      },
+      "sizes": {
+        "available": [
+          "H250",
+          "H300",
+          "H350"
+        ],
+        "suggested": [
+          "H250",
+          "H300",
+          "H350"
+        ]
+      },
+      "minPlanMm": 300,
+      "measurements": [
+        "Geben Sie die Kompositionshöhe ein — wie viel Platz sie vertikal von oben bis unten einnimmt.",
+        "Geben Sie an, wie weit die Oberkante der Komposition unter der Decke liegt; wenn Sie es nicht wissen, lassen Sie den Wert so."
+      ],
+      "askIfMissing": "Welche Form und Maße hat der Bereich, wie hoch ist die Decke und wie weit über dem Boden soll der tiefste Punkt liegen?",
+      "authorExample": {
+        "variants": 12,
+        "found": true,
+        "photo": "10000",
+        "scene": "10000",
+        "url": "https://vargov.design/?v=1&sku=LC0646&w=2614&l=705&h=1199&form=cube&col=white%2Cclear&orient=vertical&scene=10000&density=custom&count=191&top=500&lay=rows&metalRev=2&galleryPhoto=%2Fimg%2Fcatalog%2Fcfcc7f0f5e363d7f.jpg&sh=350&hwc=JN-9007&mp=w14%3A191&lang=de&step=3d"
       },
       "handoff": {
         "next": "Lastenheft ausfüllen → Öffnen Sie das Lastenheft auf der Website — die Parameter der Komposition werden automatisch eingetragen.",

@@ -54,8 +54,16 @@ def check_scene(example, code, lang, base):
     require(url.startswith(base + "?") and "#" not in url and not re.search(r"\s", url),
             "unexpected author scene URL")
     params = unique(parse_qsl(urlsplit(url).query, strict_parsing=True, keep_blank_values=True))
-    require(params.keys() <= SCENE_KEYS and all(re.fullmatch(r"[a-zA-Z0-9:#,.-]+", v)
-                                                for v in params.values()), "unexpected scene parameter")
+    # LC0487 keeps the legacy no-secondary-model flag for the moved layout.
+    if "sku2" in params:
+        require(code == "LC0487" and example["scene"] == "10004" and params["sku2"] == "none",
+                "unexpected second model")
+    if "galleryPhoto" in params:
+        require(re.fullmatch(r"/img/catalog/[a-f0-9]{16}\.jpg", params["galleryPhoto"]),
+                "unexpected gallery path")
+    ordinary = {k: v for k, v in params.items() if k not in {"sku2", "galleryPhoto"}}
+    require(ordinary.keys() <= SCENE_KEYS and all(re.fullmatch(r"[a-zA-Z0-9:#,.-]+", v)
+                                                  for v in ordinary.values()), "unexpected scene parameter")
     require(params.get("sku") == code and params.get("lang") == lang
             and params.get("scene") == example["scene"] and params.get("step") == "3d",
             "example must open this model, language and 3D scene")
@@ -148,6 +156,7 @@ def main():
         parser.error("--write requires --source")
     products = read(DATA / "products.json")
     codes = {p["code"] for p in products}
+    photos = {p["code"]: set(p["gallery"]) for p in products}
     require(codes and len(codes) == len(products)
             and all(re.fullmatch(r"LC[0-9]{4}(?:-[0-9]+)?", code) for code in codes),
             "invalid, empty or duplicate catalogue codes")
@@ -163,6 +172,11 @@ def main():
         else:
             data = read(path)
         settings = validate(data, codes, lang)
+        for code, values in settings.items():
+            scene = values[4]
+            if scene and "galleryPhoto" in scene:
+                require("https://vargov.ru" + scene["galleryPhoto"] in photos[code],
+                        f"{lang} {code}: gallery photo belongs to another product")
         if reference is None:
             reference = settings
         require(settings == reference, f"{lang}: settings differ between languages")

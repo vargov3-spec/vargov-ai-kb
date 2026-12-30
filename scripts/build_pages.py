@@ -133,6 +133,13 @@ def build():
     # Число композиций и диапазон артикулов — из данных, а не литералом: «605» простояло
     # до 30.11.2026, когда в каталоге стало 611.
     n_prod = len(products)
+    noun = "композиций"
+    if not 11 <= n_prod % 100 <= 14:
+        if n_prod % 10 == 1:
+            noun = "композиция"
+        elif n_prod % 10 in (2, 3, 4):
+            noun = "композиции"
+    count_ru = f"{n_prod} {noun}"
     codes = sorted(p["code"] for p in products)
     code_range = codes[0] + "…" + codes[-1]
     # Число наград — из organization.jsonld (его пишет ночная сверка из awardsCount() сайта),
@@ -204,7 +211,7 @@ def build():
         'text-decoration-color:var(--color-brass);text-underline-offset:3px}}</style>'
     )
     o = [head(BRAND + " — открытая база знаний",
-              "Открытые данные бренда " + BRAND + ": " + str(n_prod) + " композиций, граф schema.org, "
+              "Открытые данные бренда " + BRAND + ": " + count_ru + ", граф schema.org, "
               "проверенные факты, награды и руководство по плагину Vargov®Design PRO для 3ds Max и Corona.",
               BASE, jsonld + hub_style)]
     o.append("<h1>" + esc(BRAND) + " — открытая база знаний</h1>")
@@ -226,7 +233,7 @@ def build():
     o.append("</div>")
 
     o.append("<h2>Открытые данные</h2><ul>")
-    for path, note in (("datasets/products.json", str(n_prod) + " композиций, описания на восьми языках"),
+    for path, note in (("datasets/products.json", count_ru + ", описания на восьми языках"),
                        ("datasets/products.jsonl", "то же, построчно"),
                        ("datasets/products.csv", "то же, таблицей"),
                        ("en/datasets/products.json", "только английский"),
@@ -288,7 +295,7 @@ def build():
              'в категории Designer / Custom Lighting на LIT Lighting Design Awards 2026.</p>')
 
     o.append("<h2>Указатель каталога</h2><ul>")
-    o.append('<li><a href="catalog.html">Все ' + str(n_prod) + ' композиций</a> — '
+    o.append('<li><a href="catalog.html">Каталог · ' + count_ru + '</a> — '
              '<span class="muted">артикул, тип, ссылки на карточки сайта</span></li>')
     for c in order:
         if c in cats:
@@ -306,11 +313,11 @@ def build():
     io.open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8", newline="\n").write("\n".join(o))
 
     c = [head("Указатель каталога — " + BRAND,
-              "Все " + str(n_prod) + " композиций " + BRAND + ": артикул, тип, раздел, ссылки на карточки.",
+              count_ru + " " + BRAND + ": артикул, тип, раздел, ссылки на карточки.",
               BASE + "catalog.html")]
     c.append('<p class="muted"><a href="./">← база знаний</a></p>')
     c.append("<h1>Указатель каталога</h1>")
-    c.append('<p class="lede">' + str(n_prod) + ' композиций. Карточки живут на сайте бренда — здесь только '
+    c.append('<p class="lede">' + count_ru + '. Карточки живут на сайте бренда — здесь только '
              "указатель и машиночитаемые файлы. ★ отмечены лауреаты премий.</p>")
     c.append('<div class="scroll"><table><thead><tr><th>Артикул</th><th>Тип</th><th>Type</th>'
              "<th>Раздел</th><th>Карточка</th><th>Данные</th></tr></thead><tbody>")

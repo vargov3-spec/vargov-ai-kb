@@ -1,13 +1,13 @@
 # Vargov Design — каталог
 
-Всего композиций: 629
+Всего композиций: 653
 
 | Раздел | Позиций |
 |---|---|
-| Световые композиции | 375 |
-| Декоративные композиции | 115 |
-| Скульптурные композиции | 82 |
-| Торшеры и арт-объекты | 57 |
+| Световые композиции | 390 |
+| Декоративные композиции | 116 |
+| Скульптурные композиции | 84 |
+| Торшеры и арт-объекты | 63 |
 
 ## Полный список
 
@@ -556,6 +556,7 @@
 | LC0540 | Световая композиция | https://vargov.ru/catalog/lc0540 |  |
 | LC0541 | Световая композиция | https://vargov.ru/catalog/lc0541 |  |
 | LC0542 | Световая композиция | https://vargov.ru/catalog/lc0542 |  |
+| LC0542-1 | Бра | https://vargov.ru/catalog/lc0542-1 |  |
 | LC0543 | Настенный арт-объект | https://vargov.ru/catalog/lc0543 |  |
 | LC0543-1 | Бра | https://vargov.ru/catalog/lc0543-1 |  |
 | LC0543-2 | Световая композиция | https://vargov.ru/catalog/lc0543-2 | 1 |
@@ -571,8 +572,10 @@
 | LC0552 | Декоративная композиция | https://vargov.ru/catalog/lc0552 |  |
 | LC0553 | Световая композиция | https://vargov.ru/catalog/lc0553 |  |
 | LC0554 | Световая композиция | https://vargov.ru/catalog/lc0554 |  |
+| LC0554-1 | Бра | https://vargov.ru/catalog/lc0554-1 |  |
 | LC0555 | Световая композиция | https://vargov.ru/catalog/lc0555 |  |
 | LC0556 | Авторская тематическая композиция | https://vargov.ru/catalog/lc0556 |  |
+| LC0557 | Световая композиция | https://vargov.ru/catalog/lc0557 |  |
 | LC0558 | Торшер — вертикальная световая скульптура | https://vargov.ru/catalog/lc0558 |  |
 | LC0559 | Торшер — вертикальная световая скульптура | https://vargov.ru/catalog/lc0559 |  |
 | LC0560 | Торшер — вертикальная световая скульптура | https://vargov.ru/catalog/lc0560 |  |
@@ -632,13 +635,34 @@
 | LC0619 | Световая композиция | https://vargov.ru/catalog/lc0619 |  |
 | LC0620 | Световая композиция | https://vargov.ru/catalog/lc0620 |  |
 | LC0621 | Световая композиция | https://vargov.ru/catalog/lc0621 |  |
+| LC0621-1 | Бра | https://vargov.ru/catalog/lc0621-1 |  |
+| LC0621-2 | Декоративная перегородка | https://vargov.ru/catalog/lc0621-2 |  |
 | LC0622 | Световая композиция | https://vargov.ru/catalog/lc0622 |  |
 | LC0623 | Световая композиция | https://vargov.ru/catalog/lc0623 |  |
 | LC0624 | Декоративная композиция | https://vargov.ru/catalog/lc0624 |  |
 | LC0625 | Световая композиция | https://vargov.ru/catalog/lc0625 |  |
 | LC0626 | Световая композиция | https://vargov.ru/catalog/lc0626 |  |
+| LC0626-1 | Бра | https://vargov.ru/catalog/lc0626-1 |  |
+| LC0626-2 | Декоративная перегородка | https://vargov.ru/catalog/lc0626-2 |  |
 | LC0627 | Световая композиция | https://vargov.ru/catalog/lc0627 |  |
 | LC0628 | Световая композиция | https://vargov.ru/catalog/lc0628 |  |
 | LC0629 | Световая композиция | https://vargov.ru/catalog/lc0629 |  |
 | LC0630 | Световая композиция | https://vargov.ru/catalog/lc0630 |  |
 | LC0631 | Световая композиция | https://vargov.ru/catalog/lc0631 |  |
+| LC0632 | Световая композиция | https://vargov.ru/catalog/lc0632 |  |
+| LC0633 | Световая композиция | https://vargov.ru/catalog/lc0633 |  |
+| LC0634 | Световая композиция | https://vargov.ru/catalog/lc0634 |  |
+| LC0635 | Световая композиция | https://vargov.ru/catalog/lc0635 |  |
+| LC0635-1 | Бра | https://vargov.ru/catalog/lc0635-1 |  |
+| LC0635-2 | Торшер | https://vargov.ru/catalog/lc0635-2 |  |
+| LC0636 | Световая композиция | https://vargov.ru/catalog/lc0636 |  |
+| LC0637 | Световая композиция | https://vargov.ru/catalog/lc0637 |  |
+| LC0638 | Световая композиция | https://vargov.ru/catalog/lc0638 |  |
+| LC0639 | Световая композиция | https://vargov.ru/catalog/lc0639 |  |
+| LC0640 | Световая композиция | https://vargov.ru/catalog/lc0640 |  |
+| LC0641 | Декоративная композиция | https://vargov.ru/catalog/lc0641 |  |
+| LC0642 | Световая композиция | https://vargov.ru/catalog/lc0642 |  |
+| LC0643 | Световая композиция | https://vargov.ru/catalog/lc0643 |  |
+| LC0644 | Световая композиция | https://vargov.ru/catalog/lc0644 |  |
+| LC0645 | Световая композиция | https://vargov.ru/catalog/lc0645 |  |
+| LC0646 | Световая композиция | https://vargov.ru/catalog/lc0646 |  |

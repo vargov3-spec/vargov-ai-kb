@@ -1,13 +1,13 @@
 # Vargov Design — catalogue
 
-Compositions: 629
+Compositions: 653
 
 | Section | Items |
 |---|---|
-| Lighting compositions | 375 |
-| Decorative compositions | 115 |
-| Sculptural compositions & décor | 82 |
-| Floor lamps, sconces, table art objects | 57 |
+| Lighting compositions | 390 |
+| Decorative compositions | 116 |
+| Sculptural compositions & décor | 84 |
+| Floor lamps, sconces, table art objects | 63 |
 
 ## Full list
 
@@ -556,6 +556,7 @@ Compositions: 629
 | LC0540 | Lighting composition | https://vargov.ru/en/catalog/lc0540 |  |
 | LC0541 | Lighting composition | https://vargov.ru/en/catalog/lc0541 |  |
 | LC0542 | Lighting composition | https://vargov.ru/en/catalog/lc0542 |  |
+| LC0542-1 | Sconce | https://vargov.ru/en/catalog/lc0542-1 |  |
 | LC0543 | Wall art object | https://vargov.ru/en/catalog/lc0543 |  |
 | LC0543-1 | Wall light | https://vargov.ru/en/catalog/lc0543-1 |  |
 | LC0543-2 | Lighting composition | https://vargov.ru/en/catalog/lc0543-2 | 1 |
@@ -571,8 +572,10 @@ Compositions: 629
 | LC0552 | Decorative composition | https://vargov.ru/en/catalog/lc0552 |  |
 | LC0553 | Lighting composition | https://vargov.ru/en/catalog/lc0553 |  |
 | LC0554 | Lighting composition | https://vargov.ru/en/catalog/lc0554 |  |
+| LC0554-1 | Sconce | https://vargov.ru/en/catalog/lc0554-1 |  |
 | LC0555 | Lighting composition | https://vargov.ru/en/catalog/lc0555 |  |
 | LC0556 | Lighting composition | https://vargov.ru/en/catalog/lc0556 |  |
+| LC0557 | Lighting composition | https://vargov.ru/en/catalog/lc0557 |  |
 | LC0558 | Floor lamp — vertical light sculpture | https://vargov.ru/en/catalog/lc0558 |  |
 | LC0559 | Floor lamp — vertical light sculpture | https://vargov.ru/en/catalog/lc0559 |  |
 | LC0560 | Floor lamp — vertical light sculpture | https://vargov.ru/en/catalog/lc0560 |  |
@@ -632,13 +635,34 @@ Compositions: 629
 | LC0619 | Lighting composition | https://vargov.ru/en/catalog/lc0619 |  |
 | LC0620 | Lighting composition | https://vargov.ru/en/catalog/lc0620 |  |
 | LC0621 | Lighting composition | https://vargov.ru/en/catalog/lc0621 |  |
+| LC0621-1 | Sconce | https://vargov.ru/en/catalog/lc0621-1 |  |
+| LC0621-2 | Decorative screen | https://vargov.ru/en/catalog/lc0621-2 |  |
 | LC0622 | Lighting composition | https://vargov.ru/en/catalog/lc0622 |  |
 | LC0623 | Lighting composition | https://vargov.ru/en/catalog/lc0623 |  |
 | LC0624 | Decorative composition | https://vargov.ru/en/catalog/lc0624 |  |
 | LC0625 | Lighting composition | https://vargov.ru/en/catalog/lc0625 |  |
 | LC0626 | Lighting composition | https://vargov.ru/en/catalog/lc0626 |  |
+| LC0626-1 | Sconce | https://vargov.ru/en/catalog/lc0626-1 |  |
+| LC0626-2 | Decorative screen | https://vargov.ru/en/catalog/lc0626-2 |  |
 | LC0627 | Lighting composition | https://vargov.ru/en/catalog/lc0627 |  |
 | LC0628 | Lighting composition | https://vargov.ru/en/catalog/lc0628 |  |
 | LC0629 | Lighting composition | https://vargov.ru/en/catalog/lc0629 |  |
 | LC0630 | Lighting composition | https://vargov.ru/en/catalog/lc0630 |  |
 | LC0631 | Lighting composition | https://vargov.ru/en/catalog/lc0631 |  |
+| LC0632 | Lighting composition | https://vargov.ru/en/catalog/lc0632 |  |
+| LC0633 | Lighting composition | https://vargov.ru/en/catalog/lc0633 |  |
+| LC0634 | Lighting composition | https://vargov.ru/en/catalog/lc0634 |  |
+| LC0635 | Lighting composition | https://vargov.ru/en/catalog/lc0635 |  |
+| LC0635-1 | Sconce | https://vargov.ru/en/catalog/lc0635-1 |  |
+| LC0635-2 | Floor lamp | https://vargov.ru/en/catalog/lc0635-2 |  |
+| LC0636 | Lighting composition | https://vargov.ru/en/catalog/lc0636 |  |
+| LC0637 | Lighting composition | https://vargov.ru/en/catalog/lc0637 |  |
+| LC0638 | Lighting composition | https://vargov.ru/en/catalog/lc0638 |  |
+| LC0639 | Lighting composition | https://vargov.ru/en/catalog/lc0639 |  |
+| LC0640 | Lighting composition | https://vargov.ru/en/catalog/lc0640 |  |
+| LC0641 | Decorative composition | https://vargov.ru/en/catalog/lc0641 |  |
+| LC0642 | Lighting composition | https://vargov.ru/en/catalog/lc0642 |  |
+| LC0643 | Lighting composition | https://vargov.ru/en/catalog/lc0643 |  |
+| LC0644 | Lighting composition | https://vargov.ru/en/catalog/lc0644 |  |
+| LC0645 | Lighting composition | https://vargov.ru/en/catalog/lc0645 |  |
+| LC0646 | Lighting composition | https://vargov.ru/en/catalog/lc0646 |  |

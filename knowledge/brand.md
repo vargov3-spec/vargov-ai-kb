@@ -28,20 +28,20 @@
   - Классы МКТУ и перечень товаров и услуг в публичных текстах не называем: владелец снял их с карточки знака на сайте 13.10.2026 (коммит сайта 8d04ad8). Перечень из свидетельства — в приватной папке владельца.
   - Даты — по свидетельству Роспатента; кабинет патентного поверенного показывает каждую на день раньше — это сдвиг отображения, брать даты свидетельства. Источник — свидетельство (PDF) и кабинет поверенного; внесено 12.10.2026.
 
-## Каталог: 629 композиций, 4 категории
-`catalog.generated.json` — 629 позиций, артикулы LC0001…LC0631; у каждой обложка, галерея, тип и категория. Карточка: `https://vargov.ru/catalog/<slug>` (slug = артикул строчными, напр. `lc0602`), EN — `https://vargov.ru/en/catalog/<slug>`, другие языки — `https://vargov.ru/<lang>/catalog/<slug>`. Обложки — `https://vargov.ru/img/catalog/…`.
+## Каталог: 653 композиции, 4 категории
+`catalog.generated.json` — 653 позиции, артикулы LC0001…LC0646; у каждой обложка, галерея, тип и категория. Карточка: `https://vargov.ru/catalog/<slug>` (slug = артикул строчными, напр. `lc0602`), EN — `https://vargov.ru/en/catalog/<slug>`, другие языки — `https://vargov.ru/<lang>/catalog/<slug>`. Обложки — `https://vargov.ru/img/catalog/…`.
 
 | Категория (ключ) | RU (навигация) | EN | Позиций | RU | EN |
 |---|---|---|---|---|---|
-| `lighting` | Световые композиции | Lighting compositions | 375 | https://vargov.ru/lighting | https://vargov.ru/en/lighting |
-| `decorative` | Декоративные композиции | Decorative compositions | 115 | https://vargov.ru/decorative | https://vargov.ru/en/decorative |
-| `floor-table-lamps` | Торшеры и арт-объекты | Floor lamps, sconces, table art objects | 57 | https://vargov.ru/floor-table-lamps | https://vargov.ru/en/floor-table-lamps |
-| `sculptural-decor` | Скульптурные композиции | Sculptural compositions & décor | 82 | https://vargov.ru/sculptural-decor | https://vargov.ru/en/sculptural-decor |
+| `lighting` | Световые композиции | Lighting compositions | 390 | https://vargov.ru/lighting | https://vargov.ru/en/lighting |
+| `decorative` | Декоративные композиции | Decorative compositions | 116 | https://vargov.ru/decorative | https://vargov.ru/en/decorative |
+| `floor-table-lamps` | Торшеры и арт-объекты | Floor lamps, sconces, table art objects | 63 | https://vargov.ru/floor-table-lamps | https://vargov.ru/en/floor-table-lamps |
+| `sculptural-decor` | Скульптурные композиции | Sculptural compositions & décor | 84 | https://vargov.ru/sculptural-decor | https://vargov.ru/en/sculptural-decor |
 
 - Общий каталог: https://vargov.ru/catalog (EN https://vargov.ru/en/catalog) — поиск по артикулу, фильтр по типу, поиск по фотографии. PDF-каталог: https://vargov.ru/pdf/vargov-catalog-ru.pdf, https://vargov.ru/pdf/vargov-catalog-en.pdf.
-- Подборки «по пространству» (`/for/<key>`, EN `/en/for/<key>`): hotel-lobby, double-height, stairwell, atrium, restaurant, banquet, dining, bedroom, retail, spa (десять, как в /for-map.json сайта).
+- Подборки «по пространству» (`/for/<key>`, EN `/en/for/<key>`): hotel-lobby, double-height, stairwell, atrium, restaurant, banquet, dining, bedroom, retail, spa, living, kitchen (двенадцать подборок).
 - 3D-модели: у карточек есть ссылки на модели аккаунта vargov на 3ddd.ru (поле `model3d`).
-- **Описания**: `product-copy/products.{ru,en,de,fr,it,es,vi,ar}.json` — 629 артикулов на восьми языках, согласованы владельцем (`type`, `paragraphs`, `whereItWorks`, `style`, `madeToOrder`, флаг `awardWinning`). Это единственный источник названий (тип + артикул) и описаний для любых материалов.
+- **Описания**: `product-copy/products.{ru,en,de,fr,it,es,vi,ar}.json` — 653 артикула на восьми языках, согласованы владельцем (`type`, `paragraphs`, `whereItWorks`, `style`, `madeToOrder`, флаг `awardWinning`). Это единственный источник названий (тип + артикул) и описаний для любых материалов.
 
 ## Элементы в наличии
 - Страница https://vargov.ru/in-stock (EN `/en/in-stock`), обновляется четыре раза в день (llms.txt). Данные — `instock.generated.json`: 24 записи на 2026-09-04 (артикул, размер, материал, цвет, количество) — это **элементы**, а не готовые изделия.
@@ -280,7 +280,7 @@
 
 Важное для проверок: **`b6.3ddd.ru` с машины владельца ОТКРЫВАЕТСЯ**, хотя сам `3ddd.ru` недоступен. Превью карточек качаются прямо здесь, адрес — `https://b6.3ddd.ru/media/cache/tuk_model_custom_filter_ru/<web_path>`, где `web_path` берётся из спискового API (`images[0].web_path`).
 
-На 28.12.2026 в графе **603 прямые карточки** и 627 списков на 629 артикулов. У 24 артикулов есть только подборка по тегу. У LC0255 и LC0257 нет подтверждённых ссылок.
+На 30.12.2026 в графе **603 прямые карточки** и 627 списков на 653 артикулов. У 24 артикулов есть только подборка по тегу. У 24 новых артикулов ссылки на площадки пока не подтверждены в этом выпуске. У LC0255 и LC0257 нет подтверждённых ссылок.
 
 **Поиск по тегу и прямые ссылки проверяют отдельно.** Тег может объединять несколько изделий серии. У десяти ленточных композиций сайт предлагает поиск по словам в аккаунте, а база сохраняет проверенные теги каждого артикула. На 28.12.2026 в `references/catalog.jsonld` узлов `CollectionPage` 627, по одному на каждый артикул с подтверждённой подборкой. Прямую ссылку на карточку публикуют только после проверки её соответствия артикулу.
 
@@ -317,4 +317,4 @@
 - Каналы: Telegram, YouTube, RuTube, Pinterest (аккаунт Vargov_Design), 3ddd.ru (аккаунт vargov, 3D-модели).
 
 ## Что важно знать контент-команде
-Описания берутся из языковых файлов сайта: для всех 629 композиций есть описания на восьми языках (`product-copy/*.json`) — брать оттуда, не переписывать. Оставшийся пробел — **технические характеристики по каждому изделию** (материалы, размеры, мощность), которые владелец **сознательно не выносит на карточки** (исключения — параметры элементов с 06.09.2026 и габарит изделия у 75 карточек с 11.09.2026, см. «Параметры элементов»): размер — «любой, рассчитывается под пространство», цены не публикуются, материалы в текстах об изделии не называются, в JSON-LD нет `material`/`size`/`price`. Собранные характеристики (анкеты премий, [[specs-intake-README]]) — только для внутренних датасетов и заявок на премии.
+Описания берутся из языковых файлов сайта: для всех 653 композиций есть описания на восьми языках (`product-copy/*.json`) — брать оттуда, не переписывать. Оставшийся пробел — **технические характеристики по каждому изделию** (материалы, размеры, мощность), которые владелец **сознательно не выносит на карточки** (исключения — параметры элементов с 06.09.2026 и габарит изделия у 75 карточек с 11.09.2026, см. «Параметры элементов»): размер — «любой, рассчитывается под пространство», цены не публикуются, материалы в текстах об изделии не называются, в JSON-LD нет `material`/`size`/`price`. Собранные характеристики (анкеты премий, [[specs-intake-README]]) — только для внутренних датасетов и заявок на премии.

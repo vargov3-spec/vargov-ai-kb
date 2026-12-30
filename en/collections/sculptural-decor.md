@@ -2,7 +2,7 @@
 
 Section: https://vargov.ru/en/sculptural-decor
 
-Items: 82
+Items: 84
 
 ## Contents
 
@@ -88,3 +88,5 @@ Items: 82
 - [LC0582](../products/sculptural-decor/LC0582.md) — Room divider — https://vargov.ru/en/catalog/lc0582
 - [LC0594](../products/sculptural-decor/LC0594.md) — Wall light compositions — https://vargov.ru/en/catalog/lc0594
 - [LC0600](../products/sculptural-decor/LC0600.md) — Wall and ceiling decorative composition — https://vargov.ru/en/catalog/lc0600
+- [LC0621-2](../products/sculptural-decor/LC0621-2.md) — Decorative screen — https://vargov.ru/en/catalog/lc0621-2
+- [LC0626-2](../products/sculptural-decor/LC0626-2.md) — Decorative screen — https://vargov.ru/en/catalog/lc0626-2

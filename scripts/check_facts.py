@@ -112,7 +112,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
     f = "llms.txt"
     A += [
         (f, "awards_total — строка 5 по правилу pr-kit", r"(\d+) достижений на международных премиях", (n_aw,)),
-        (f, "catalogue_total + коды", r"Каталог — (\d+) композиций с артикулами (LC\d{4})…(LC\d{4})", (total, codes["first"], codes["last"])),
+        (f, "catalogue_total + коды", r"Каталог — (\d+) композиц(?:ия|ии|ий) с артикулами (LC\d{4})…(LC\d{4})", (total, codes["first"], codes["last"])),
         (f, "awards_total + awards_programmes", r"Награды — (\d+), в (\d+) программах", (n_aw, n_pr)),
         (f, "awards_total — ссылка на awards-verified", r"awards-verified\.md\) — (\d+) наград со ссылками", (n_aw,)),
         (f, "families.lighting", r"Световые композиции\]\([^)]+\) — (\d+) позици", (str(fam["lighting"]),)),
@@ -235,7 +235,7 @@ def anchors(F: dict) -> list[tuple[str, str, str, tuple]]:
         (f, "awards_total — правила текстов", r"дословно из `awards\.ts`: (\d+) наград", (n_aw,)),
         (f, "commendations — слово «четыре/три»", r"(\S+) поздравления жюри в счёт не идут", (comm["word_ru"],)),
         (f, "commendations — файлов писем", r"\(записей четыре, файлов-писем (\S+)\)", ({3: "три", 4: "четыре"}.get(comm["files"], str(comm["files"])),)),
-        (f, "catalogue_total — datasets", r"\| `datasets/`, `en/datasets/` \| (\d+) композиций", (total,)),
+        (f, "catalogue_total — datasets", r"\| `datasets/`, `en/datasets/` \| (\d+) композиц(?:ия|ии|ий)", (total,)),
         (f, "Store в описании графа", r"Person \(основатель\), (Store) \(шоурум\)", ("Store",)),
         (f, "brand-facts.json назван источником", r"Источник фактов — `references/(brand-facts\.json)`", ("brand-facts.json",)),
     ]

@@ -2,7 +2,7 @@
 
 Section: https://vargov.ru/en/floor-table-lamps
 
-Items: 57
+Items: 63
 
 ## Contents
 
@@ -45,7 +45,9 @@ Items: 57
 - [LC0420](../products/floor-table-lamps/LC0420.md) — Floor lamp — light sculpture — https://vargov.ru/en/catalog/lc0420
 - [LC0437](../products/floor-table-lamps/LC0437.md) — Wall light — sculptural art object — https://vargov.ru/en/catalog/lc0437
 - [LC0484](../products/floor-table-lamps/LC0484.md) — Floor lamp — light sculpture — https://vargov.ru/en/catalog/lc0484
+- [LC0542-1](../products/floor-table-lamps/LC0542-1.md) — Sconce — https://vargov.ru/en/catalog/lc0542-1
 - [LC0543-1](../products/floor-table-lamps/LC0543-1.md) — Wall light — https://vargov.ru/en/catalog/lc0543-1
+- [LC0554-1](../products/floor-table-lamps/LC0554-1.md) — Sconce — https://vargov.ru/en/catalog/lc0554-1
 - [LC0558](../products/floor-table-lamps/LC0558.md) — Floor lamp — vertical light sculpture — https://vargov.ru/en/catalog/lc0558
 - [LC0559](../products/floor-table-lamps/LC0559.md) — Floor lamp — vertical light sculpture — https://vargov.ru/en/catalog/lc0559
 - [LC0560](../products/floor-table-lamps/LC0560.md) — Floor lamp — vertical light sculpture — https://vargov.ru/en/catalog/lc0560
@@ -63,3 +65,7 @@ Items: 57
 - [LC0595](../products/floor-table-lamps/LC0595.md) — Table art object — https://vargov.ru/en/catalog/lc0595
 - [LC0602](../products/floor-table-lamps/LC0602.md) — Floor lamp — https://vargov.ru/en/catalog/lc0602
 - [LC0606](../products/floor-table-lamps/LC0606.md) — Floor lamp — https://vargov.ru/en/catalog/lc0606
+- [LC0621-1](../products/floor-table-lamps/LC0621-1.md) — Sconce — https://vargov.ru/en/catalog/lc0621-1
+- [LC0626-1](../products/floor-table-lamps/LC0626-1.md) — Sconce — https://vargov.ru/en/catalog/lc0626-1
+- [LC0635-1](../products/floor-table-lamps/LC0635-1.md) — Sconce — https://vargov.ru/en/catalog/lc0635-1
+- [LC0635-2](../products/floor-table-lamps/LC0635-2.md) — Floor lamp — https://vargov.ru/en/catalog/lc0635-2

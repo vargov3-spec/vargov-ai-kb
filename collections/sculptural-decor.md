@@ -2,7 +2,7 @@
 
 Раздел на сайте: https://vargov.ru/sculptural-decor
 
-Позиций: 82
+Позиций: 84
 
 ## Состав
 
@@ -88,3 +88,5 @@
 - [LC0582](../products/sculptural-decor/LC0582.md) — Межкомнатная перегородка — https://vargov.ru/catalog/lc0582
 - [LC0594](../products/sculptural-decor/LC0594.md) — Настенные световые композиции — https://vargov.ru/catalog/lc0594
 - [LC0600](../products/sculptural-decor/LC0600.md) — Настенно-потолочная декоративная композиция — https://vargov.ru/catalog/lc0600
+- [LC0621-2](../products/sculptural-decor/LC0621-2.md) — Декоративная перегородка — https://vargov.ru/catalog/lc0621-2
+- [LC0626-2](../products/sculptural-decor/LC0626-2.md) — Декоративная перегородка — https://vargov.ru/catalog/lc0626-2

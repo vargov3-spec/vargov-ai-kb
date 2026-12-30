@@ -2,7 +2,7 @@
 
 Section: https://vargov.ru/en/lighting
 
-Items: 375
+Items: 390
 
 ## Contents
 
@@ -337,6 +337,7 @@ Items: 375
 - [LC0554](../products/lighting/LC0554.md) — Lighting composition — https://vargov.ru/en/catalog/lc0554
 - [LC0555](../products/lighting/LC0555.md) — Lighting composition — https://vargov.ru/en/catalog/lc0555
 - [LC0556](../products/lighting/LC0556.md) — Lighting composition — https://vargov.ru/en/catalog/lc0556
+- [LC0557](../products/lighting/LC0557.md) — Lighting composition — https://vargov.ru/en/catalog/lc0557
 - [LC0566](../products/lighting/LC0566.md) — Lighting composition — https://vargov.ru/en/catalog/lc0566
 - [LC0568](../products/lighting/LC0568.md) — Lighting composition — https://vargov.ru/en/catalog/lc0568
 - [LC0570](../products/lighting/LC0570.md) — Lighting composition — https://vargov.ru/en/catalog/lc0570
@@ -381,3 +382,17 @@ Items: 375
 - [LC0629](../products/lighting/LC0629.md) — Lighting composition — https://vargov.ru/en/catalog/lc0629
 - [LC0630](../products/lighting/LC0630.md) — Lighting composition — https://vargov.ru/en/catalog/lc0630
 - [LC0631](../products/lighting/LC0631.md) — Lighting composition — https://vargov.ru/en/catalog/lc0631
+- [LC0632](../products/lighting/LC0632.md) — Lighting composition — https://vargov.ru/en/catalog/lc0632
+- [LC0633](../products/lighting/LC0633.md) — Lighting composition — https://vargov.ru/en/catalog/lc0633
+- [LC0634](../products/lighting/LC0634.md) — Lighting composition — https://vargov.ru/en/catalog/lc0634
+- [LC0635](../products/lighting/LC0635.md) — Lighting composition — https://vargov.ru/en/catalog/lc0635
+- [LC0636](../products/lighting/LC0636.md) — Lighting composition — https://vargov.ru/en/catalog/lc0636
+- [LC0637](../products/lighting/LC0637.md) — Lighting composition — https://vargov.ru/en/catalog/lc0637
+- [LC0638](../products/lighting/LC0638.md) — Lighting composition — https://vargov.ru/en/catalog/lc0638
+- [LC0639](../products/lighting/LC0639.md) — Lighting composition — https://vargov.ru/en/catalog/lc0639
+- [LC0640](../products/lighting/LC0640.md) — Lighting composition — https://vargov.ru/en/catalog/lc0640
+- [LC0642](../products/lighting/LC0642.md) — Lighting composition — https://vargov.ru/en/catalog/lc0642
+- [LC0643](../products/lighting/LC0643.md) — Lighting composition — https://vargov.ru/en/catalog/lc0643
+- [LC0644](../products/lighting/LC0644.md) — Lighting composition — https://vargov.ru/en/catalog/lc0644
+- [LC0645](../products/lighting/LC0645.md) — Lighting composition — https://vargov.ru/en/catalog/lc0645
+- [LC0646](../products/lighting/LC0646.md) — Lighting composition — https://vargov.ru/en/catalog/lc0646

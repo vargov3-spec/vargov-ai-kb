@@ -2,7 +2,7 @@
 
 Раздел на сайте: https://vargov.ru/lighting
 
-Позиций: 375
+Позиций: 390
 
 ## Состав
 
@@ -337,6 +337,7 @@
 - [LC0554](../products/lighting/LC0554.md) — Световая композиция — https://vargov.ru/catalog/lc0554
 - [LC0555](../products/lighting/LC0555.md) — Световая композиция — https://vargov.ru/catalog/lc0555
 - [LC0556](../products/lighting/LC0556.md) — Авторская тематическая композиция — https://vargov.ru/catalog/lc0556
+- [LC0557](../products/lighting/LC0557.md) — Световая композиция — https://vargov.ru/catalog/lc0557
 - [LC0566](../products/lighting/LC0566.md) — Световая композиция — https://vargov.ru/catalog/lc0566
 - [LC0568](../products/lighting/LC0568.md) — Световая композиция — https://vargov.ru/catalog/lc0568
 - [LC0570](../products/lighting/LC0570.md) — Световая композиция — https://vargov.ru/catalog/lc0570
@@ -381,3 +382,17 @@
 - [LC0629](../products/lighting/LC0629.md) — Световая композиция — https://vargov.ru/catalog/lc0629
 - [LC0630](../products/lighting/LC0630.md) — Световая композиция — https://vargov.ru/catalog/lc0630
 - [LC0631](../products/lighting/LC0631.md) — Световая композиция — https://vargov.ru/catalog/lc0631
+- [LC0632](../products/lighting/LC0632.md) — Световая композиция — https://vargov.ru/catalog/lc0632
+- [LC0633](../products/lighting/LC0633.md) — Световая композиция — https://vargov.ru/catalog/lc0633
+- [LC0634](../products/lighting/LC0634.md) — Световая композиция — https://vargov.ru/catalog/lc0634
+- [LC0635](../products/lighting/LC0635.md) — Световая композиция — https://vargov.ru/catalog/lc0635
+- [LC0636](../products/lighting/LC0636.md) — Световая композиция — https://vargov.ru/catalog/lc0636
+- [LC0637](../products/lighting/LC0637.md) — Световая композиция — https://vargov.ru/catalog/lc0637
+- [LC0638](../products/lighting/LC0638.md) — Световая композиция — https://vargov.ru/catalog/lc0638
+- [LC0639](../products/lighting/LC0639.md) — Световая композиция — https://vargov.ru/catalog/lc0639
+- [LC0640](../products/lighting/LC0640.md) — Световая композиция — https://vargov.ru/catalog/lc0640
+- [LC0642](../products/lighting/LC0642.md) — Световая композиция — https://vargov.ru/catalog/lc0642
+- [LC0643](../products/lighting/LC0643.md) — Световая композиция — https://vargov.ru/catalog/lc0643
+- [LC0644](../products/lighting/LC0644.md) — Световая композиция — https://vargov.ru/catalog/lc0644
+- [LC0645](../products/lighting/LC0645.md) — Световая композиция — https://vargov.ru/catalog/lc0645
+- [LC0646](../products/lighting/LC0646.md) — Световая композиция — https://vargov.ru/catalog/lc0646

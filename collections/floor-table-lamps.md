@@ -2,7 +2,7 @@
 
 Раздел на сайте: https://vargov.ru/floor-table-lamps
 
-Позиций: 57
+Позиций: 63
 
 ## Состав
 
@@ -45,7 +45,9 @@
 - [LC0420](../products/floor-table-lamps/LC0420.md) — Торшер — световая скульптура — https://vargov.ru/catalog/lc0420
 - [LC0437](../products/floor-table-lamps/LC0437.md) — Бра — скульптурный арт-объект — https://vargov.ru/catalog/lc0437
 - [LC0484](../products/floor-table-lamps/LC0484.md) — Торшер — световая скульптура — https://vargov.ru/catalog/lc0484
+- [LC0542-1](../products/floor-table-lamps/LC0542-1.md) — Бра — https://vargov.ru/catalog/lc0542-1
 - [LC0543-1](../products/floor-table-lamps/LC0543-1.md) — Бра — https://vargov.ru/catalog/lc0543-1
+- [LC0554-1](../products/floor-table-lamps/LC0554-1.md) — Бра — https://vargov.ru/catalog/lc0554-1
 - [LC0558](../products/floor-table-lamps/LC0558.md) — Торшер — вертикальная световая скульптура — https://vargov.ru/catalog/lc0558
 - [LC0559](../products/floor-table-lamps/LC0559.md) — Торшер — вертикальная световая скульптура — https://vargov.ru/catalog/lc0559
 - [LC0560](../products/floor-table-lamps/LC0560.md) — Торшер — вертикальная световая скульптура — https://vargov.ru/catalog/lc0560
@@ -63,3 +65,7 @@
 - [LC0595](../products/floor-table-lamps/LC0595.md) — Настольный арт-объект — https://vargov.ru/catalog/lc0595
 - [LC0602](../products/floor-table-lamps/LC0602.md) — Торшер — https://vargov.ru/catalog/lc0602
 - [LC0606](../products/floor-table-lamps/LC0606.md) — Торшер — https://vargov.ru/catalog/lc0606
+- [LC0621-1](../products/floor-table-lamps/LC0621-1.md) — Бра — https://vargov.ru/catalog/lc0621-1
+- [LC0626-1](../products/floor-table-lamps/LC0626-1.md) — Бра — https://vargov.ru/catalog/lc0626-1
+- [LC0635-1](../products/floor-table-lamps/LC0635-1.md) — Бра — https://vargov.ru/catalog/lc0635-1
+- [LC0635-2](../products/floor-table-lamps/LC0635-2.md) — Торшер — https://vargov.ru/catalog/lc0635-2

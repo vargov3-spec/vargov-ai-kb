@@ -2,13 +2,15 @@
 
 [English](#configuration-guides) · [RU](ru.json) · [EN](en.json) · [DE](de.json) · [FR](fr.json) · [ES](es.json) · [IT](it.json) · [VI](vi.json) · [AR](ar.json)
 
-На 20 декабря 2026 года в [каталоге](../products.json) 629 артикулов. Для 543 из них есть вход через конфигуратор. В остальных 86 случаях начните с карточки, затем приложите эскиз и размеры к техническому заданию.
+На 30 декабря 2026 года в [каталоге](../products.json) 653 артикула. Для 567 из них есть вход через конфигуратор. В остальных 86 случаях начните с карточки, затем приложите эскиз и размеры к техническому заданию.
 
 **«Как собрать LC0631 для лестницы?»** Откройте [LC0631](https://configurator.vargov.ru/?sku=LC0631&lang=ru), выберите элементы L200 и L300. Укажите размеры зоны над лестницей и высоту композиции. Попробуйте «Каскад» и среднюю плотность. Проверьте просвет по всей длине марша и посмотрите на композицию со стороны входа. Если элементы перекрывают друг друга, сравните с плотностью «Воздушная». Уточните, требуется ли отдельный свет.
 
 **«Можно так же собрать LC0564?»** У [LC0564](https://configurator.vargov.ru/?sku=LC0564&lang=ru) доступны авторские варианты. Сравните их габариты с местом установки. Для [LC0066](https://configurator.vargov.ru/?sku=LC0066&lang=ru) нужен индивидуальный подбор. Подготовьте план с размерами и высоту потолка.
 
 **Что дальше.** Под выбранной 3D-композицией нажмите «Заполнить ТЗ» и проверьте перенесённые параметры. [Открыть пустое ТЗ](https://vargov.ru/specifications) можно и без готовой сцены. Дизайнеры и архитекторы могут зарегистрировать объект в [PRO](https://pro.vargov.ru/). Заказчику достаточно заполнить ТЗ. Контакты и адрес введите на сайте. Сохраните личную ссылку у себя.
+
+**Артикул LC0643.** H100, L150 и L50 служат кодами выбора в конфигураторе. Для авторской расстановки номинальные размеры подвеса G4, медузы и рыбки составляют H120, Ø150 и Ø60 мм соответственно. В стандартных формах размеры зависят от выбранного диаметра медузы.
 
 ## Configuration guides
 
@@ -18,16 +20,18 @@
 
 Select “Fill in the spec” below the 3D view and check the transferred settings. You can also [start a blank brief](https://vargov.ru/en/specifications). Designers and architects can register their project in [PRO](https://pro.vargov.ru/). Clients can skip this step. Enter personal details on the website and keep the saved link private.
 
+**LC0643.** H100, L150 and L50 are configurator selection codes. In the designer presets the G4 pendant is 120 mm high, the jellyfish measures 150 mm in diameter and the fish measures 60 mm in diameter. Standard layouts scale these parts with the selected jellyfish diameter.
+
 ## Using the data
 
-The 20 December 2026 snapshot covers 629 catalogue codes per language. Preserve suffixes such as the one in `LC0406-1`. Read `models[code].mode` before suggesting controls. Use `url` as the starting point and `authorExample.url`, when present, to open one published design. Use the live configurator to calculate quantities and loads.
+The 30 December 2026 snapshot covers 653 catalogue codes per language. Preserve suffixes such as the one in `LC0406-1`. Read `models[code].mode` before suggesting controls. Use `url` as the starting point and `authorExample.url`, when present, to open one published design. Use the live configurator to calculate quantities and loads.
 
 | Mode | What to offer | Codes |
 | --- | --- | ---: |
-| `free` | Use `sizes.suggested` and compare `alternatives` for the space | 363 |
+| `free` | Use `sizes.suggested` and compare `alternatives` for the space | 379 |
 | `frame`, `chain`, `ribbon`, `jelly` | Follow the specific model’s `steps` | 18 |
 | `fixed` | Check the existing dimensions in `productMm` | 3 |
-| `archive` | Open an author layout | 65 |
+| `archive` | Open an author layout | 73 |
 | `individual` | Prepare measurements for a consultation | 94 |
 | `catalog` | Open the product page and use the brief | 86 |
 
