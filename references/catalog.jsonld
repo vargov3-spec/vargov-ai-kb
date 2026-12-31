@@ -572,13 +572,24 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Element size Ø200",
+          "value": "Ø200 × H120 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø200",
+          "value": 0.627,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Element size Ø250",
-          "value": "Ø250 × H110 mm"
+          "value": "Ø250 × H120 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø250",
-          "value": 0.93,
+          "value": 0.95,
           "unitCode": "KGM"
         },
         {
@@ -589,7 +600,18 @@
         {
           "@type": "PropertyValue",
           "name": "Element weight Ø300",
-          "value": 1.35,
+          "value": 1.346,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø350",
+          "value": "Ø350 × H140 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø350",
+          "value": 1.813,
           "unitCode": "KGM"
         },
         {
@@ -65463,13 +65485,35 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Element size H200",
+          "value": "L76 × W52 × H200 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200",
+          "value": 0.212,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L95 × W66 × H250 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 0.323,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Element size H300",
           "value": "L113 × W78 × H299 mm"
         },
         {
           "@type": "PropertyValue",
           "name": "Element weight H300",
-          "value": 0.46,
+          "value": 0.455,
           "unitCode": "KGM"
         },
         {
@@ -65653,13 +65697,35 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
-          "name": "Element size H300",
+          "name": "Element size D250",
+          "value": "L185 × W106 × H250 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight D250",
+          "value": 0.343,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size D300",
           "value": "L221 × W127 × H299 mm"
         },
         {
           "@type": "PropertyValue",
-          "name": "Element weight H300",
-          "value": 0.49,
+          "name": "Element weight D300",
+          "value": 0.491,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size D350",
+          "value": "L259 × W148 × H350 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight D350",
+          "value": 0.672,
           "unitCode": "KGM"
         },
         {
@@ -66634,6 +66700,17 @@
       "additionalProperty": [
         {
           "@type": "PropertyValue",
+          "name": "Element size H150",
+          "value": "L67 × W58 × H150 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H150",
+          "value": 0.401,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
           "name": "Element size H200",
           "value": "L90 × W77 × H201 mm"
         },
@@ -66641,6 +66718,17 @@
           "@type": "PropertyValue",
           "name": "Element weight H200",
           "value": 0.95,
+          "unitCode": "KGM"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250",
+          "value": "L112 × W96 × H251 mm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250",
+          "value": 1.85,
           "unitCode": "KGM"
         }
       ],
@@ -66918,7 +67006,9 @@
         "https://vargov.ru/fr/catalog/lc0646",
         "https://vargov.ru/es/catalog/lc0646",
         "https://vargov.ru/vi/catalog/lc0646",
-        "https://vargov.ru/ar/catalog/lc0646"
+        "https://vargov.ru/ar/catalog/lc0646",
+        "https://configurator.vargov.ru/sku/lc0646/",
+        "https://vargov.design/en/sku/lc0646/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/cfcc7f0f5e363d7f.jpg",
@@ -66942,7 +67032,69 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (body)",
+          "value": "L55 × W30 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (body)",
+          "value": 0.264,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H250 (body)",
+          "value": 1,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300 (body)",
+          "value": "L65 × W35 × H300 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (body)",
+          "value": 0.419,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H300 (body)",
+          "value": 1,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350 (body)",
+          "value": "L80 × W40 × H350 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350 (body)",
+          "value": 0.615,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H350 (body)",
+          "value": 1,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -66957,7 +67109,9 @@
         "https://vargov.ru/fr/catalog/lc0645",
         "https://vargov.ru/es/catalog/lc0645",
         "https://vargov.ru/vi/catalog/lc0645",
-        "https://vargov.ru/ar/catalog/lc0645"
+        "https://vargov.ru/ar/catalog/lc0645",
+        "https://configurator.vargov.ru/sku/lc0645/",
+        "https://vargov.design/en/sku/lc0645/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/ac25a22dd6fa91ec.jpg",
@@ -66993,7 +67147,29 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (assembled unit)",
+          "value": "L130 × W120 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (assembled unit)",
+          "value": 0.993,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H250 (assembled unit)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67008,7 +67184,9 @@
         "https://vargov.ru/fr/catalog/lc0644",
         "https://vargov.ru/es/catalog/lc0644",
         "https://vargov.ru/vi/catalog/lc0644",
-        "https://vargov.ru/ar/catalog/lc0644"
+        "https://vargov.ru/ar/catalog/lc0644",
+        "https://configurator.vargov.ru/sku/lc0644/",
+        "https://vargov.design/en/sku/lc0644/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/9d87dfd923f978de.jpg",
@@ -67044,7 +67222,69 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L250 (body)",
+          "value": "L250 × W55 × H190 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L250 (body)",
+          "value": 1.191,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source L250 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L300 (body)",
+          "value": "L300 × W70 × H220 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L300 (body)",
+          "value": 1.823,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source L300 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L350 (body)",
+          "value": "L350 × W80 × H260 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L350 (body)",
+          "value": 2.616,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source L350 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67059,7 +67299,9 @@
         "https://vargov.ru/fr/catalog/lc0643",
         "https://vargov.ru/es/catalog/lc0643",
         "https://vargov.ru/vi/catalog/lc0643",
-        "https://vargov.ru/ar/catalog/lc0643"
+        "https://vargov.ru/ar/catalog/lc0643",
+        "https://configurator.vargov.ru/sku/lc0643/",
+        "https://vargov.design/en/sku/lc0643/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/573120ce5d5db434.jpg",
@@ -67095,7 +67337,193 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø150 (jellyfish)",
+          "value": "Ø150 × H140 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø150 (jellyfish)",
+          "value": 0.562,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø200 (jellyfish)",
+          "value": "Ø200 × H180 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø200 (jellyfish)",
+          "value": 1.027,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø250 (jellyfish)",
+          "value": "Ø250 × H230 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø250 (jellyfish)",
+          "value": 1.631,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø300 (jellyfish)",
+          "value": "Ø300 × H270 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø300 (jellyfish)",
+          "value": 2.374,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø60 (fish, decorative variant)",
+          "value": "Ø60 × H75 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø60 (fish, decorative variant)",
+          "value": 0.023,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø70 (fish, decorative variant)",
+          "value": "Ø70 × H100 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø70 (fish, decorative variant)",
+          "value": 0.055,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø90 (fish, decorative variant)",
+          "value": "Ø90 × H130 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø90 (fish, decorative variant)",
+          "value": 0.107,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø110 (fish, decorative variant)",
+          "value": "Ø110 × H150 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø110 (fish, decorative variant)",
+          "value": 0.186,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H120 (G4, lighting variant)",
+          "value": "L25 × W25 × H120 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H120 (G4, lighting variant)",
+          "value": 0.118,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H120 (G4, lighting variant)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H150 (G4, lighting variant)",
+          "value": "L35 × W35 × H150 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H150 (G4, lighting variant)",
+          "value": 0.21,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H150 (G4, lighting variant)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H190 (G4, lighting variant)",
+          "value": "L40 × W40 × H190 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H190 (G4, lighting variant)",
+          "value": 0.328,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H190 (G4, lighting variant)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H230 (G4, lighting variant)",
+          "value": "L50 × W50 × H230 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H230 (G4, lighting variant)",
+          "value": 0.472,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H230 (G4, lighting variant)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67110,7 +67538,9 @@
         "https://vargov.ru/fr/catalog/lc0642",
         "https://vargov.ru/es/catalog/lc0642",
         "https://vargov.ru/vi/catalog/lc0642",
-        "https://vargov.ru/ar/catalog/lc0642"
+        "https://vargov.ru/ar/catalog/lc0642",
+        "https://configurator.vargov.ru/sku/lc0642/",
+        "https://vargov.design/en/sku/lc0642/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/9b3a04ceb230e139.jpg",
@@ -67132,7 +67562,133 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400 (leaf type 1)",
+          "value": "L150 × W45 × H400 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400 (leaf type 1)",
+          "value": 0.249,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H450 (leaf type 1)",
+          "value": "L170 × W50 × H450 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H450 (leaf type 1)",
+          "value": 0.355,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H500 (leaf type 1)",
+          "value": "L190 × W55 × H500 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H500 (leaf type 1)",
+          "value": 0.479,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H550 (leaf type 1)",
+          "value": "L210 × W60 × H550 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H550 (leaf type 1)",
+          "value": 0.626,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400 (leaf type 2)",
+          "value": "L75 × W60 × H400 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400 (leaf type 2)",
+          "value": 0.184,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H450 (leaf type 2)",
+          "value": "L85 × W65 × H450 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H450 (leaf type 2)",
+          "value": 0.262,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H500 (leaf type 2)",
+          "value": "L95 × W75 × H500 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H500 (leaf type 2)",
+          "value": 0.36,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H550 (leaf type 2)",
+          "value": "L100 × W80 × H550 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H550 (leaf type 2)",
+          "value": 0.479,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size G4 (light module)",
+          "value": "Ø25 × H95 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight G4 (light module)",
+          "value": 0.015,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source G4 (light module)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67147,7 +67703,9 @@
         "https://vargov.ru/fr/catalog/lc0641",
         "https://vargov.ru/es/catalog/lc0641",
         "https://vargov.ru/vi/catalog/lc0641",
-        "https://vargov.ru/ar/catalog/lc0641"
+        "https://vargov.ru/ar/catalog/lc0641",
+        "https://configurator.vargov.ru/sku/lc0641/",
+        "https://vargov.design/en/sku/lc0641/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/dc69cc874f18b982.jpg",
@@ -67170,7 +67728,61 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L150 (decorative element)",
+          "value": "L150 × W110 × H70 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L150 (decorative element)",
+          "value": 0.168,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L200 (decorative element)",
+          "value": "L200 × W140 × H95 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L200 (decorative element)",
+          "value": 0.398,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L250 (decorative element)",
+          "value": "L250 × W180 × H120 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L250 (decorative element)",
+          "value": 0.776,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L300 (decorative element)",
+          "value": "L300 × W210 × H140 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L300 (decorative element)",
+          "value": 1.342,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67185,7 +67797,9 @@
         "https://vargov.ru/fr/catalog/lc0640",
         "https://vargov.ru/es/catalog/lc0640",
         "https://vargov.ru/vi/catalog/lc0640",
-        "https://vargov.ru/ar/catalog/lc0640"
+        "https://vargov.ru/ar/catalog/lc0640",
+        "https://configurator.vargov.ru/sku/lc0640/",
+        "https://vargov.design/en/sku/lc0640/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/c145f4e0a0ca760f.jpg",
@@ -67209,7 +67823,42 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (decorative element)",
+          "value": "L100 × W65 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (decorative element)",
+          "value": 0.332,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (G4)",
+          "value": "L100 × W65 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (G4)",
+          "value": 0.347,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H250 (G4)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67224,7 +67873,9 @@
         "https://vargov.ru/fr/catalog/lc0639",
         "https://vargov.ru/es/catalog/lc0639",
         "https://vargov.ru/vi/catalog/lc0639",
-        "https://vargov.ru/ar/catalog/lc0639"
+        "https://vargov.ru/ar/catalog/lc0639",
+        "https://configurator.vargov.ru/sku/lc0639/",
+        "https://vargov.design/en/sku/lc0639/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/1cee0fd62c232e54.jpg",
@@ -67250,7 +67901,108 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H200 (flower)",
+          "value": "L120 × W90 × H200 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200 (flower)",
+          "value": 0.835,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H200 (flower)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (flower)",
+          "value": "L150 × W110 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (flower)",
+          "value": 1.57,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H250 (flower)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300 (flower)",
+          "value": "L170 × W130 × H300 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (flower)",
+          "value": 2.626,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H300 (flower)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø200 (hummingbird)",
+          "value": "Ø200 × H150 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø200 (hummingbird)",
+          "value": 0.217,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø250 (hummingbird)",
+          "value": "Ø250 × H190 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø250 (hummingbird)",
+          "value": 0.423,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø300 (hummingbird)",
+          "value": "Ø300 × H220 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø300 (hummingbird)",
+          "value": 0.731,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67265,7 +68017,9 @@
         "https://vargov.ru/fr/catalog/lc0638",
         "https://vargov.ru/es/catalog/lc0638",
         "https://vargov.ru/vi/catalog/lc0638",
-        "https://vargov.ru/ar/catalog/lc0638"
+        "https://vargov.ru/ar/catalog/lc0638",
+        "https://configurator.vargov.ru/sku/lc0638/",
+        "https://vargov.design/en/sku/lc0638/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/5bc3d65a8ca108c3.jpg",
@@ -67289,7 +68043,89 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H150 (body)",
+          "value": "L95 × W75 × H150 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H150 (body)",
+          "value": 0.502,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H150 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H200 (body)",
+          "value": "L130 × W100 × H200 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200 (body)",
+          "value": 1.16,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H200 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (body)",
+          "value": "L160 × W130 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (body)",
+          "value": 2.163,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H250 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300 (body)",
+          "value": "L190 × W150 × H300 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (body)",
+          "value": 3.623,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H300 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67304,7 +68140,9 @@
         "https://vargov.ru/fr/catalog/lc0637",
         "https://vargov.ru/es/catalog/lc0637",
         "https://vargov.ru/vi/catalog/lc0637",
-        "https://vargov.ru/ar/catalog/lc0637"
+        "https://vargov.ru/ar/catalog/lc0637",
+        "https://configurator.vargov.ru/sku/lc0637/",
+        "https://vargov.design/en/sku/lc0637/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/f1464e3de57ddffe.jpg",
@@ -67328,7 +68166,89 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300 (including tube)",
+          "value": "L65 × W55 × H300 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (including tube)",
+          "value": 0.271,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H300 (including tube)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350 (including tube)",
+          "value": "L80 × W65 × H350 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350 (including tube)",
+          "value": 0.386,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H350 (including tube)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400 (including tube)",
+          "value": "L90 × W75 × H400 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400 (including tube)",
+          "value": 0.531,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H400 (including tube)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H450 (including tube)",
+          "value": "L100 × W80 × H450 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H450 (including tube)",
+          "value": 0.707,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H450 (including tube)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67343,7 +68263,9 @@
         "https://vargov.ru/fr/catalog/lc0636",
         "https://vargov.ru/es/catalog/lc0636",
         "https://vargov.ru/vi/catalog/lc0636",
-        "https://vargov.ru/ar/catalog/lc0636"
+        "https://vargov.ru/ar/catalog/lc0636",
+        "https://configurator.vargov.ru/sku/lc0636/",
+        "https://vargov.design/en/sku/lc0636/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/5c038e35bac821d4.jpg",
@@ -67362,7 +68284,49 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø180 (body)",
+          "value": "Ø180 × H180 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø180 (body)",
+          "value": 0.828,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source Ø180 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø260 (body)",
+          "value": "Ø260 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø260 (body)",
+          "value": 1.895,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source Ø260 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67377,7 +68341,9 @@
         "https://vargov.ru/fr/catalog/lc0635-1",
         "https://vargov.ru/es/catalog/lc0635-1",
         "https://vargov.ru/vi/catalog/lc0635-1",
-        "https://vargov.ru/ar/catalog/lc0635-1"
+        "https://vargov.ru/ar/catalog/lc0635-1",
+        "https://configurator.vargov.ru/sku/lc0635-1/",
+        "https://vargov.design/en/sku/lc0635-1/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/e603a5596e35121e.jpg",
@@ -67392,7 +68358,29 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H587",
+          "value": "L334 × W185 × H587 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H587",
+          "value": 7.566,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H587",
+          "value": 10,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67407,7 +68395,9 @@
         "https://vargov.ru/fr/catalog/lc0635-2",
         "https://vargov.ru/es/catalog/lc0635-2",
         "https://vargov.ru/vi/catalog/lc0635-2",
-        "https://vargov.ru/ar/catalog/lc0635-2"
+        "https://vargov.ru/ar/catalog/lc0635-2",
+        "https://configurator.vargov.ru/sku/lc0635-2/",
+        "https://vargov.design/en/sku/lc0635-2/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/de2b7c5e1c0e766d.jpg",
@@ -67422,7 +68412,29 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H1499",
+          "value": "L334 × W334 × H1499 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H1499",
+          "value": 18.81,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H1499",
+          "value": 18,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67437,7 +68449,9 @@
         "https://vargov.ru/fr/catalog/lc0635",
         "https://vargov.ru/es/catalog/lc0635",
         "https://vargov.ru/vi/catalog/lc0635",
-        "https://vargov.ru/ar/catalog/lc0635"
+        "https://vargov.ru/ar/catalog/lc0635",
+        "https://configurator.vargov.ru/sku/lc0635/",
+        "https://vargov.design/en/sku/lc0635/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/575977af58d0062b.jpg",
@@ -67473,7 +68487,42 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (decorative element)",
+          "value": "L95 × W90 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (decorative element)",
+          "value": 1.06,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (G4)",
+          "value": "L95 × W90 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (G4)",
+          "value": 1.075,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H250 (G4)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67488,7 +68537,9 @@
         "https://vargov.ru/fr/catalog/lc0634",
         "https://vargov.ru/es/catalog/lc0634",
         "https://vargov.ru/vi/catalog/lc0634",
-        "https://vargov.ru/ar/catalog/lc0634"
+        "https://vargov.ru/ar/catalog/lc0634",
+        "https://configurator.vargov.ru/sku/lc0634/",
+        "https://vargov.design/en/sku/lc0634/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/bf1e6cbab5c89767.jpg",
@@ -67511,7 +68562,69 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H200 (body)",
+          "value": "L110 × W80 × H200 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H200 (body)",
+          "value": 0.46,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H200 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H250 (body)",
+          "value": "L130 × W95 × H250 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H250 (body)",
+          "value": 0.742,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H250 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300 (body)",
+          "value": "L160 × W120 × H300 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (body)",
+          "value": 1.093,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H300 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67526,7 +68639,9 @@
         "https://vargov.ru/fr/catalog/lc0633",
         "https://vargov.ru/es/catalog/lc0633",
         "https://vargov.ru/vi/catalog/lc0633",
-        "https://vargov.ru/ar/catalog/lc0633"
+        "https://vargov.ru/ar/catalog/lc0633",
+        "https://configurator.vargov.ru/sku/lc0633/",
+        "https://vargov.design/en/sku/lc0633/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/eb132c96e995449a.jpg",
@@ -67549,7 +68664,69 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300 (body)",
+          "value": "L260 × W55 × H300 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (body)",
+          "value": 1.006,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H300 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350 (body)",
+          "value": "L300 × W65 × H350 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350 (body)",
+          "value": 1.559,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H350 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400 (body)",
+          "value": "L350 × W70 × H400 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400 (body)",
+          "value": 2.284,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H400 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67564,7 +68741,9 @@
         "https://vargov.ru/fr/catalog/lc0632",
         "https://vargov.ru/es/catalog/lc0632",
         "https://vargov.ru/vi/catalog/lc0632",
-        "https://vargov.ru/ar/catalog/lc0632"
+        "https://vargov.ru/ar/catalog/lc0632",
+        "https://configurator.vargov.ru/sku/lc0632/",
+        "https://vargov.design/en/sku/lc0632/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/48b7e41b6a412292.jpg",
@@ -67594,7 +68773,117 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H300 (body)",
+          "value": "L180 × W170 × H300 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (body) — Ice finish",
+          "value": 1.247,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H300 (body) — opaque finish",
+          "value": 1.18,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H300 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H350 (body)",
+          "value": "L210 × W200 × H350 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350 (body) — Ice finish",
+          "value": 1.724,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H350 (body) — opaque finish",
+          "value": 1.642,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H350 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H400 (body)",
+          "value": "L230 × W220 × H400 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400 (body) — Ice finish",
+          "value": 2.276,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H400 (body) — opaque finish",
+          "value": 2.181,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H400 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size H450 (body)",
+          "value": "L260 × W250 × H450 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H450 (body) — Ice finish",
+          "value": 2.906,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight H450 (body) — opaque finish",
+          "value": 2.797,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source H450 (body)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67609,7 +68898,9 @@
         "https://vargov.ru/fr/catalog/lc0626-2",
         "https://vargov.ru/es/catalog/lc0626-2",
         "https://vargov.ru/vi/catalog/lc0626-2",
-        "https://vargov.ru/ar/catalog/lc0626-2"
+        "https://vargov.ru/ar/catalog/lc0626-2",
+        "https://configurator.vargov.ru/sku/lc0626-2/",
+        "https://vargov.design/en/sku/lc0626-2/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/0c67b41dbbcb09cd.jpg",
@@ -67627,7 +68918,22 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H3236",
+          "value": "L1504 × W118 × H3236 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H3236",
+          "value": 249.98,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67642,7 +68948,9 @@
         "https://vargov.ru/fr/catalog/lc0626-1",
         "https://vargov.ru/es/catalog/lc0626-1",
         "https://vargov.ru/vi/catalog/lc0626-1",
-        "https://vargov.ru/ar/catalog/lc0626-1"
+        "https://vargov.ru/ar/catalog/lc0626-1",
+        "https://configurator.vargov.ru/sku/lc0626-1/",
+        "https://vargov.design/en/sku/lc0626-1/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/9df7d858108de720.jpg",
@@ -67660,7 +68968,49 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H786",
+          "value": "L141 × W107 × H786 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H786",
+          "value": 5.026,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H786",
+          "value": 4,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H1572",
+          "value": "L430 × W107 × H1572 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H1572",
+          "value": 30.55,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H1572",
+          "value": 24,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67675,7 +69025,9 @@
         "https://vargov.ru/fr/catalog/lc0621-2",
         "https://vargov.ru/es/catalog/lc0621-2",
         "https://vargov.ru/vi/catalog/lc0621-2",
-        "https://vargov.ru/ar/catalog/lc0621-2"
+        "https://vargov.ru/ar/catalog/lc0621-2",
+        "https://configurator.vargov.ru/sku/lc0621-2/",
+        "https://vargov.design/en/sku/lc0621-2/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/1134373c4182a903.jpg",
@@ -67693,7 +69045,22 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H2800",
+          "value": "L1388 × W122 × H2800 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H2800",
+          "value": 179.043,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67708,7 +69075,9 @@
         "https://vargov.ru/fr/catalog/lc0621-1",
         "https://vargov.ru/es/catalog/lc0621-1",
         "https://vargov.ru/vi/catalog/lc0621-1",
-        "https://vargov.ru/ar/catalog/lc0621-1"
+        "https://vargov.ru/ar/catalog/lc0621-1",
+        "https://configurator.vargov.ru/sku/lc0621-1/",
+        "https://vargov.design/en/sku/lc0621-1/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/d6537a2396074cd2.jpg",
@@ -67723,7 +69092,69 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H314",
+          "value": "L126 × W143 × H314 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H314",
+          "value": 2.076,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H314",
+          "value": 5,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H538",
+          "value": "L126 × W143 × H538 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H538",
+          "value": 3.756,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H538",
+          "value": 10,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H779",
+          "value": "L126 × W143 × H779 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H779",
+          "value": 5.833,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H779",
+          "value": 15,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67738,7 +69169,9 @@
         "https://vargov.ru/fr/catalog/lc0557",
         "https://vargov.ru/es/catalog/lc0557",
         "https://vargov.ru/vi/catalog/lc0557",
-        "https://vargov.ru/ar/catalog/lc0557"
+        "https://vargov.ru/ar/catalog/lc0557",
+        "https://configurator.vargov.ru/sku/lc0557/",
+        "https://vargov.design/en/sku/lc0557/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/d8a79900381c0e7d.jpg",
@@ -67752,7 +69185,42 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Element size Ø300 (lighting element)",
+          "value": "Ø300 × W30 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight Ø300 (lighting element)",
+          "value": 1.79,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Power per light source Ø300 (lighting element)",
+          "value": 2,
+          "unitCode": "WTT",
+          "description": "Design power per light source."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element size L150 (decorative element)",
+          "value": "L150 × W40 × H25 mm",
+          "description": "Nominal dimensions of one element."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Element weight L150 (decorative element)",
+          "value": 0.022,
+          "unitCode": "KGM",
+          "description": "Calculated weight of one element."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67767,7 +69235,9 @@
         "https://vargov.ru/fr/catalog/lc0554-1",
         "https://vargov.ru/es/catalog/lc0554-1",
         "https://vargov.ru/vi/catalog/lc0554-1",
-        "https://vargov.ru/ar/catalog/lc0554-1"
+        "https://vargov.ru/ar/catalog/lc0554-1",
+        "https://configurator.vargov.ru/sku/lc0554-1/",
+        "https://vargov.design/en/sku/lc0554-1/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/31cbd1753f82bdea.jpg"
@@ -67780,7 +69250,29 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H676",
+          "value": "L202 × W122 × H676 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H676",
+          "value": 3.162,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H676",
+          "value": 12,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        }
+      ]
     },
     {
       "@type": "Product",
@@ -67795,7 +69287,9 @@
         "https://vargov.ru/fr/catalog/lc0542-1",
         "https://vargov.ru/es/catalog/lc0542-1",
         "https://vargov.ru/vi/catalog/lc0542-1",
-        "https://vargov.ru/ar/catalog/lc0542-1"
+        "https://vargov.ru/ar/catalog/lc0542-1",
+        "https://configurator.vargov.ru/sku/lc0542-1/",
+        "https://vargov.design/en/sku/lc0542-1/"
       ],
       "image": [
         "https://vargov.ru/img/catalog/33928da81d64ad98.jpg",
@@ -67811,7 +69305,29 @@
       "manufacturer": {
         "@id": "https://vargov.ru#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture size H701",
+          "value": "L165 × W152 × H701 mm",
+          "description": "Nominal dimensions of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture weight H701",
+          "value": 6.025,
+          "unitCode": "KGM",
+          "description": "Calculated weight of this fixture variant."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Fixture power H701",
+          "value": 12,
+          "unitCode": "WTT",
+          "description": "Design power of this fixture variant."
+        }
+      ]
     }
   ]
 }
