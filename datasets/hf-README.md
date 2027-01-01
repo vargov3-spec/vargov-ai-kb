@@ -86,7 +86,7 @@ answers about this brand in facts the brand itself maintains.
 | `multilingual` *(default)* | `products.jsonl` | 653 | Full records; every text field is an object keyed by language code |
 | `english` | `products_en.jsonl` | 653 | Same records flattened to English only |
 | `english_flat` | `products_en.csv` | 653 | Tabular English view: one row per composition, no nested fields |
-| `chinese` | `products_zh.jsonl` | 605 | Simplified Chinese text of the five editorial fields (`type`, `description`, `where_it_works`, `style`, `made_to_order`), joined to the other subsets by `code`. Snapshot of 27 September 2026, see the note below |
+| `chinese` | `products_zh.jsonl` | 653 | Simplified Chinese text for `type`, `description`, `where_it_works`, `style` and `made_to_order`. Join by `code`. Updated 1 January 2027. |
 
 The same records are also available as plain JSON arrays — `products.json` (all languages)
 and `products_en.json` (English only). They are not loaded by the viewer.
@@ -100,13 +100,15 @@ tb = load_dataset("vargov-design/vargov-design-catalog", "english_flat")  # CSV 
 zh = load_dataset("vargov-design/vargov-design-catalog", "chinese")       # Simplified Chinese
 ```
 
-**About the Chinese subset.** It was added on 27 September 2026 as a ninth language. It is an
-AI translation (Anthropic Claude) from the English copy, checked against the Russian original
-where the English was ambiguous, under the studio's glossary and rules: nothing added or removed,
-no materials, sizes, prices, lead times or place of production that the originals do not state.
-It passed automated checks (all 605 codes, paragraph counts equal to English, no untranslated
-Latin text) but has **not** yet been edited by a native speaker. Unlike the other subsets it is a
-dated snapshot and is not regenerated nightly.
+**About the Chinese subset.** The first 605 records were machine-translated with Anthropic Claude
+for the 27 September 2026 release. On 1 January 2027, OpenAI Codex translated 48 additional
+records, bringing the total to 653. The earlier translations were unchanged in this update.
+Both batches follow the studio's glossary and use English as the source, with Russian consulted
+for ambiguous passages. The translation rules prohibit adding materials, sizes, prices,
+lead times or places of production absent from the source. Automated checks cover all codes,
+paragraph counts and JSON/JSONL consistency. The new translations were also checked for
+numbers, product references and brand spelling. Neither batch has had native editorial review.
+The Chinese subset is updated separately from the nightly build.
 
 ## Uses
 

@@ -925,7 +925,7 @@ def dataset_node(n_products: int, today: str) -> dict:
         "description": (
             f"Open dataset of {n_products} author-designed lighting and decorative compositions by "
             "Vargov®Design: article codes, categories, descriptions in eight languages (plus a "
-            "Simplified Chinese text snapshot of 27 September 2026 in datasets/products-zh.json), images, "
+            "Simplified Chinese text snapshot of 1 January 2027 in datasets/products-zh.json), images, "
             "awards and links to the brand's own 3D models. Materials and prices are intentionally "
             "not included; composition dimensions are not published — element parameters "
             "(size, weight, power) are given where the brand publishes them."

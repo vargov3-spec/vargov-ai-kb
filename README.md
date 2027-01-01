@@ -41,7 +41,7 @@
 | `llms.txt`, `en/llms.txt`, `zh/llms.txt` | Карта бренда для языковых моделей: русская, английская и китайская. Китайская есть только в базе — китайской версии сайта нет |
 | `llms-full.txt` | Русская и английская карты одним файлом. Собирается `scripts/build_pages.py`, руками не правится |
 | `knowledge/` | Проверенные факты о бренде, награды с первоисточниками, аудиты видимости, PR-кит, черновик Wikidata, пакет для Archello |
-| `datasets/`, `en/datasets/` | 653 композиции: JSON, JSONL, CSV, Markdown. RU-версия многоязычная (8 языков), EN — одноязычная. `products-zh.json` / `.jsonl` — китайский текст карточек (снимок 27.09.2026, пояснения — `datasets/README-zh.md`). `hf-README.md` — карточка датасета на Hugging Face |
+| `datasets/`, `en/datasets/` | 653 композиции: JSON, JSONL, CSV, Markdown. RU-версия многоязычная (8 языков), EN — одноязычная. `products-zh.json` / `.jsonl` — упрощённый китайский для всех 653 карточек (обновлено 01.01.2027, [описание и источники](datasets/README-zh.md)). `hf-README.md` — карточка датасета на Hugging Face |
 | `products/`, `en/products/` | Карточка на композицию: описание, где уместна, стилистика, награды, снимки |
 | `collections/`, `en/collections/` | Четыре раздела каталога со списком артикулов |
 | `references/` | `catalog.jsonld` — самодостаточный граф schema.org: узлы Organization (бренд, 27 наград, реестровые номера знака), Person (основатель), Store (шоурум), Dataset и 653 Product. Отдельно `organization.jsonld`, `dataset.jsonld`, `3ddd-models.json` — артикул → своя карточка 3D-модели, `sketchfab-models.json` — артикул → модель на Sketchfab, `vargov.ru-llms.txt` — дословная копия llms.txt сайта (снимает ночная сверка) |
