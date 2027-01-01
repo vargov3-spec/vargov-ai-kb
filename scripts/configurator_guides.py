@@ -189,6 +189,16 @@ def main():
                       if settings[0] not in {"catalog", "individual", "archive"}}
         require(len(calculated) == registry["count"] == len(registry["skus"])
                 and calculated == set(registry["skus"]), "calculation modes differ from open-skus.json")
+        for code, (mode, sizes, *_) in reference.items():
+            if mode != "free":
+                continue
+            # Public labels can differ from the configurator's internal sh keys.
+            # Each label must select exactly one value by position.
+            series = registry["series"][code]
+            keys = series.get("sh") or series.get("sd") or []
+            labels = sizes["available"]
+            require(keys and len(keys) == len(set(keys)) == len(labels) == len(set(labels)),
+                    f"{code}: size choices do not map to the current configurator")
     if args.write:
         GUIDES.mkdir(exist_ok=True)
         for path, data in snapshots.items():

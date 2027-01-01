@@ -22494,7 +22494,7 @@
         "Beginnen Sie mit diesen Elementgrößen — D300.",
         "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
         "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
-        "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal."
+        "Einstellungen → Dichte — Mittel."
       ],
       "tips": [
         "Betrachten Sie die 3D-Ansicht von oben und vom Hauptblickpunkt aus. Prüfen Sie den Rhythmus der Abstände und achten Sie auf Überlagerungen.",
@@ -22510,8 +22510,10 @@
       },
       "sizes": {
         "available": [
+          "D200",
           "D250",
-          "D300"
+          "D300",
+          "D350"
         ],
         "suggested": [
           "D300"
@@ -22874,7 +22876,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0620&lang=de",
       "steps": [
-        "Beginnen Sie mit diesen Elementgrößen — H300.",
+        "Beginnen Sie mit diesen Elementgrößen — D300.",
         "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
         "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
         "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Vertikal.",
@@ -22894,10 +22896,12 @@
       },
       "sizes": {
         "available": [
-          "H300"
+          "D250",
+          "D300",
+          "D350"
         ],
         "suggested": [
-          "H300"
+          "D300"
         ]
       },
       "minPlanMm": 300,
@@ -23105,6 +23109,8 @@
       },
       "sizes": {
         "available": [
+          "H200",
+          "H250",
           "H300"
         ],
         "suggested": [
@@ -23193,7 +23199,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0625&lang=de",
       "steps": [
-        "Beginnen Sie mit diesen Elementgrößen — H100.",
+        "Beginnen Sie mit diesen Elementgrößen — H200.",
         "Legen Sie die Zone fest, in der die Komposition hängen wird: Länge und Breite im Grundriss sowie die Höhe. Keine Maße zur Hand? Klicken Sie auf die Beispiel-Schaltfläche unter den Feldern.",
         "Vergleichen Sie zwei Formen bei gleichen Außenmaßen. „Würfel / Quader“ betont gerade Raumlinien, „Halbkugel“ verleiht der Gruppe eine weichere Kontur.",
         "Einstellungen → Dichte — Mittel. Ausrichtung der Elemente — Mix.",
@@ -23213,10 +23219,12 @@
       },
       "sizes": {
         "available": [
-          "H100"
+          "H150",
+          "H200",
+          "H250"
         ],
         "suggested": [
-          "H100"
+          "H200"
         ]
       },
       "minPlanMm": 300,

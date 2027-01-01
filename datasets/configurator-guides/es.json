@@ -22494,7 +22494,7 @@
         "Empieza con estos tamaños de elementos — D300.",
         "Defina la zona donde colgará la composición: largo y ancho en planta, y altura. ¿No tiene medidas? Haga clic en el botón de ejemplo bajo los campos.",
         "Compara dos formas con las mismas dimensiones. «Cubo / paralelepípedo» resalta las líneas rectas del espacio y «Semiesfera» suaviza el contorno del conjunto.",
-        "Ajustes → Densidad — Media. Orientación de los elementos — Vertical."
+        "Ajustes → Densidad — Media."
       ],
       "tips": [
         "En 3D, observa la composición desde arriba y desde el punto de vista principal. Revisa el ritmo de las separaciones y localiza los solapamientos.",
@@ -22510,8 +22510,10 @@
       },
       "sizes": {
         "available": [
+          "D200",
           "D250",
-          "D300"
+          "D300",
+          "D350"
         ],
         "suggested": [
           "D300"
@@ -22874,7 +22876,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0620&lang=es",
       "steps": [
-        "Empieza con estos tamaños de elementos — H300.",
+        "Empieza con estos tamaños de elementos — D300.",
         "Defina la zona donde colgará la composición: largo y ancho en planta, y altura. ¿No tiene medidas? Haga clic en el botón de ejemplo bajo los campos.",
         "Compara dos formas con las mismas dimensiones. «Cubo / paralelepípedo» resalta las líneas rectas del espacio y «Semiesfera» suaviza el contorno del conjunto.",
         "Ajustes → Densidad — Media. Orientación de los elementos — Vertical.",
@@ -22894,10 +22896,12 @@
       },
       "sizes": {
         "available": [
-          "H300"
+          "D250",
+          "D300",
+          "D350"
         ],
         "suggested": [
-          "H300"
+          "D300"
         ]
       },
       "minPlanMm": 300,
@@ -23105,6 +23109,8 @@
       },
       "sizes": {
         "available": [
+          "H200",
+          "H250",
           "H300"
         ],
         "suggested": [
@@ -23193,7 +23199,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0625&lang=es",
       "steps": [
-        "Empieza con estos tamaños de elementos — H100.",
+        "Empieza con estos tamaños de elementos — H200.",
         "Defina la zona donde colgará la composición: largo y ancho en planta, y altura. ¿No tiene medidas? Haga clic en el botón de ejemplo bajo los campos.",
         "Compara dos formas con las mismas dimensiones. «Cubo / paralelepípedo» resalta las líneas rectas del espacio y «Semiesfera» suaviza el contorno del conjunto.",
         "Ajustes → Densidad — Media. Orientación de los elementos — Mixto.",
@@ -23213,10 +23219,12 @@
       },
       "sizes": {
         "available": [
-          "H100"
+          "H150",
+          "H200",
+          "H250"
         ],
         "suggested": [
-          "H100"
+          "H200"
         ]
       },
       "minPlanMm": 300,

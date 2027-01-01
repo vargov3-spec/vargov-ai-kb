@@ -22494,7 +22494,7 @@
         "Commencez par ces dimensions d’éléments — D300.",
         "Définissez la zone où sera suspendue la composition : longueur et largeur en plan, et hauteur. Pas de dimensions ? Cliquez sur le bouton d’exemple sous les champs.",
         "À dimensions égales, comparez deux formes. « Cube / pavé droit » souligne les lignes droites de la pièce, tandis que « Demi-sphère » adoucit le contour du groupe.",
-        "Paramètres → Densité — Moyenne. Orientation des éléments — Verticale."
+        "Paramètres → Densité — Moyenne."
       ],
       "tips": [
         "En 3D, examinez l’ensemble de dessus puis depuis le point de vue principal. Vérifiez le rythme des espacements et repérez les superpositions.",
@@ -22510,8 +22510,10 @@
       },
       "sizes": {
         "available": [
+          "D200",
           "D250",
-          "D300"
+          "D300",
+          "D350"
         ],
         "suggested": [
           "D300"
@@ -22874,7 +22876,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0620&lang=fr",
       "steps": [
-        "Commencez par ces dimensions d’éléments — H300.",
+        "Commencez par ces dimensions d’éléments — D300.",
         "Définissez la zone où sera suspendue la composition : longueur et largeur en plan, et hauteur. Pas de dimensions ? Cliquez sur le bouton d’exemple sous les champs.",
         "À dimensions égales, comparez deux formes. « Cube / pavé droit » souligne les lignes droites de la pièce, tandis que « Demi-sphère » adoucit le contour du groupe.",
         "Paramètres → Densité — Moyenne. Orientation des éléments — Verticale.",
@@ -22894,10 +22896,12 @@
       },
       "sizes": {
         "available": [
-          "H300"
+          "D250",
+          "D300",
+          "D350"
         ],
         "suggested": [
-          "H300"
+          "D300"
         ]
       },
       "minPlanMm": 300,
@@ -23105,6 +23109,8 @@
       },
       "sizes": {
         "available": [
+          "H200",
+          "H250",
           "H300"
         ],
         "suggested": [
@@ -23193,7 +23199,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0625&lang=fr",
       "steps": [
-        "Commencez par ces dimensions d’éléments — H100.",
+        "Commencez par ces dimensions d’éléments — H200.",
         "Définissez la zone où sera suspendue la composition : longueur et largeur en plan, et hauteur. Pas de dimensions ? Cliquez sur le bouton d’exemple sous les champs.",
         "À dimensions égales, comparez deux formes. « Cube / pavé droit » souligne les lignes droites de la pièce, tandis que « Demi-sphère » adoucit le contour du groupe.",
         "Paramètres → Densité — Moyenne. Orientation des éléments — Mixte.",
@@ -23213,10 +23219,12 @@
       },
       "sizes": {
         "available": [
-          "H100"
+          "H150",
+          "H200",
+          "H250"
         ],
         "suggested": [
-          "H100"
+          "H200"
         ]
       },
       "minPlanMm": 300,

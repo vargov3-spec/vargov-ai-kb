@@ -22494,7 +22494,7 @@
         "Inizia con queste dimensioni degli elementi — D300.",
         "Imposta la zona in cui sarà appesa la composizione: lunghezza e larghezza in pianta e altezza. Non hai le misure? Clicca il pulsante con l’esempio sotto i campi.",
         "Confronta due forme a parità di ingombro. «Cubo / parallelepipedo» sottolinea le linee rette dell’ambiente, mentre «Semisfera» addolcisce il profilo del gruppo.",
-        "Impostazioni → Densità — Media. Orientamento degli elementi — Verticale."
+        "Impostazioni → Densità — Media."
       ],
       "tips": [
         "In 3D, osserva la composizione dall’alto e dal punto di vista principale. Controlla il ritmo delle distanze e individua eventuali sovrapposizioni.",
@@ -22510,8 +22510,10 @@
       },
       "sizes": {
         "available": [
+          "D200",
           "D250",
-          "D300"
+          "D300",
+          "D350"
         ],
         "suggested": [
           "D300"
@@ -22874,7 +22876,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0620&lang=it",
       "steps": [
-        "Inizia con queste dimensioni degli elementi — H300.",
+        "Inizia con queste dimensioni degli elementi — D300.",
         "Imposta la zona in cui sarà appesa la composizione: lunghezza e larghezza in pianta e altezza. Non hai le misure? Clicca il pulsante con l’esempio sotto i campi.",
         "Confronta due forme a parità di ingombro. «Cubo / parallelepipedo» sottolinea le linee rette dell’ambiente, mentre «Semisfera» addolcisce il profilo del gruppo.",
         "Impostazioni → Densità — Media. Orientamento degli elementi — Verticale.",
@@ -22894,10 +22896,12 @@
       },
       "sizes": {
         "available": [
-          "H300"
+          "D250",
+          "D300",
+          "D350"
         ],
         "suggested": [
-          "H300"
+          "D300"
         ]
       },
       "minPlanMm": 300,
@@ -23105,6 +23109,8 @@
       },
       "sizes": {
         "available": [
+          "H200",
+          "H250",
           "H300"
         ],
         "suggested": [
@@ -23193,7 +23199,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0625&lang=it",
       "steps": [
-        "Inizia con queste dimensioni degli elementi — H100.",
+        "Inizia con queste dimensioni degli elementi — H200.",
         "Imposta la zona in cui sarà appesa la composizione: lunghezza e larghezza in pianta e altezza. Non hai le misure? Clicca il pulsante con l’esempio sotto i campi.",
         "Confronta due forme a parità di ingombro. «Cubo / parallelepipedo» sottolinea le linee rette dell’ambiente, mentre «Semisfera» addolcisce il profilo del gruppo.",
         "Impostazioni → Densità — Media. Orientamento degli elementi — Mix.",
@@ -23213,10 +23219,12 @@
       },
       "sizes": {
         "available": [
-          "H100"
+          "H150",
+          "H200",
+          "H250"
         ],
         "suggested": [
-          "H100"
+          "H200"
         ]
       },
       "minPlanMm": 300,

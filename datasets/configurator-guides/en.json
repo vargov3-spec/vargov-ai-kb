@@ -22494,7 +22494,7 @@
         "Start with these element sizes — D300.",
         "Set the zone where the composition will hang: length and width in plan, and height. No dimensions yet? Click the example button below the fields.",
         "Compare two shapes at the same dimensions. “Cube / box” echoes straight architectural lines, while “Dome” softens the outline of the group.",
-        "Settings → Density — Medium. Element orientation — Vertical."
+        "Settings → Density — Medium."
       ],
       "tips": [
         "In 3D, look from above and from the main viewpoint. Check the rhythm of the spacing and note where elements overlap.",
@@ -22510,8 +22510,10 @@
       },
       "sizes": {
         "available": [
+          "D200",
           "D250",
-          "D300"
+          "D300",
+          "D350"
         ],
         "suggested": [
           "D300"
@@ -22874,7 +22876,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0620&lang=en",
       "steps": [
-        "Start with these element sizes — H300.",
+        "Start with these element sizes — D300.",
         "Set the zone where the composition will hang: length and width in plan, and height. No dimensions yet? Click the example button below the fields.",
         "Compare two shapes at the same dimensions. “Cube / box” echoes straight architectural lines, while “Dome” softens the outline of the group.",
         "Settings → Density — Medium. Element orientation — Vertical.",
@@ -22894,10 +22896,12 @@
       },
       "sizes": {
         "available": [
-          "H300"
+          "D250",
+          "D300",
+          "D350"
         ],
         "suggested": [
-          "H300"
+          "D300"
         ]
       },
       "minPlanMm": 300,
@@ -23105,6 +23109,8 @@
       },
       "sizes": {
         "available": [
+          "H200",
+          "H250",
           "H300"
         ],
         "suggested": [
@@ -23193,7 +23199,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0625&lang=en",
       "steps": [
-        "Start with these element sizes — H100.",
+        "Start with these element sizes — H200.",
         "Set the zone where the composition will hang: length and width in plan, and height. No dimensions yet? Click the example button below the fields.",
         "Compare two shapes at the same dimensions. “Cube / box” echoes straight architectural lines, while “Dome” softens the outline of the group.",
         "Settings → Density — Medium. Element orientation — Mix.",
@@ -23213,10 +23219,12 @@
       },
       "sizes": {
         "available": [
-          "H100"
+          "H150",
+          "H200",
+          "H250"
         ],
         "suggested": [
-          "H100"
+          "H200"
         ]
       },
       "minPlanMm": 300,

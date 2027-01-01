@@ -22494,7 +22494,7 @@
         "Bắt đầu với các kích thước phần tử này — D300.",
         "Xác định vùng treo tổ hợp: chiều dài và chiều rộng trên mặt bằng, và chiều cao. Chưa có kích thước? Bấm nút ví dụ dưới các ô.",
         "So sánh hai kiểu với cùng kích thước tổng thể. «Khối lập phương / hình hộp» làm nổi bật các đường thẳng trong phòng, còn «Bán cầu» tạo đường nét mềm mại hơn.",
-        "Cài đặt → Mật độ — Vừa. Hướng phần tử — Dọc."
+        "Cài đặt → Mật độ — Vừa."
       ],
       "tips": [
         "Trong chế độ 3D, hãy nhìn từ trên xuống và từ góc nhìn chính. Kiểm tra nhịp điệu của các khoảng cách và những chỗ các chi tiết che nhau.",
@@ -22510,8 +22510,10 @@
       },
       "sizes": {
         "available": [
+          "D200",
           "D250",
-          "D300"
+          "D300",
+          "D350"
         ],
         "suggested": [
           "D300"
@@ -22874,7 +22876,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0620&lang=vi",
       "steps": [
-        "Bắt đầu với các kích thước phần tử này — H300.",
+        "Bắt đầu với các kích thước phần tử này — D300.",
         "Xác định vùng treo tổ hợp: chiều dài và chiều rộng trên mặt bằng, và chiều cao. Chưa có kích thước? Bấm nút ví dụ dưới các ô.",
         "So sánh hai kiểu với cùng kích thước tổng thể. «Khối lập phương / hình hộp» làm nổi bật các đường thẳng trong phòng, còn «Bán cầu» tạo đường nét mềm mại hơn.",
         "Cài đặt → Mật độ — Vừa. Hướng phần tử — Dọc.",
@@ -22894,10 +22896,12 @@
       },
       "sizes": {
         "available": [
-          "H300"
+          "D250",
+          "D300",
+          "D350"
         ],
         "suggested": [
-          "H300"
+          "D300"
         ]
       },
       "minPlanMm": 300,
@@ -23105,6 +23109,8 @@
       },
       "sizes": {
         "available": [
+          "H200",
+          "H250",
           "H300"
         ],
         "suggested": [
@@ -23193,7 +23199,7 @@
       "mode": "free",
       "url": "https://vargov.design/?sku=LC0625&lang=vi",
       "steps": [
-        "Bắt đầu với các kích thước phần tử này — H100.",
+        "Bắt đầu với các kích thước phần tử này — H200.",
         "Xác định vùng treo tổ hợp: chiều dài và chiều rộng trên mặt bằng, và chiều cao. Chưa có kích thước? Bấm nút ví dụ dưới các ô.",
         "So sánh hai kiểu với cùng kích thước tổng thể. «Khối lập phương / hình hộp» làm nổi bật các đường thẳng trong phòng, còn «Bán cầu» tạo đường nét mềm mại hơn.",
         "Cài đặt → Mật độ — Vừa. Hướng phần tử — Hỗn hợp.",
@@ -23213,10 +23219,12 @@
       },
       "sizes": {
         "available": [
-          "H100"
+          "H150",
+          "H200",
+          "H250"
         ],
         "suggested": [
-          "H100"
+          "H200"
         ]
       },
       "minPlanMm": 300,
