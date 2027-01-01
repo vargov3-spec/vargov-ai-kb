@@ -85,9 +85,9 @@
    "checked": "2026-12-30"
   },
   "collection_pages": {
-   "value": 627,
-   "source": "references/catalog.jsonld — 627 узлов CollectionPage. Для 24 артикулов опубликована только подборка аккаунта по тегу. Прямые карточки учитываются отдельно.",
-   "checked": "2026-12-30"
+   "value": 641,
+   "source": "references/catalog.jsonld — 641 узел CollectionPage. У 38 артикулов есть подборка по тегу без прямой карточки в реестре. Прямые карточки учитываются отдельно.",
+   "checked": "2027-01-01"
   },
   "awards_total": {
    "value": 27,

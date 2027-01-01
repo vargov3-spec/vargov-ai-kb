@@ -18,7 +18,7 @@ language_creators:
 - expert-generated
 source_datasets:
 - original
-pretty_name: Vargov Design Catalog (629 lighting and decorative compositions, 8 languages)
+pretty_name: Vargov Design Catalog (653 lighting and decorative compositions, 8 languages)
 size_categories:
 - n<1K
 task_categories:
@@ -55,7 +55,7 @@ configs:
     path: products_zh.jsonl
 ---
 
-# Vargov®Design Catalog — 629 lighting and decorative compositions in 8 languages
+# Vargov®Design Catalog — 653 lighting and decorative compositions in 8 languages
 
 A machine-readable catalog of the full body of work of **Vargov®Design**, an author-driven
 studio of bespoke sculptural lighting — sculptural chandeliers and light installations — and
@@ -73,7 +73,7 @@ answers about this brand in facts the brand itself maintains.
 - **Curated by:** Vargov®Design (Anton Vargov, founder and lead designer)
 - **Language(s):** ru, en, de, it, fr, es, vi, ar; Simplified Chinese (zh) as the separate `chinese` subset
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Records:** 629 compositions, article codes `LC0001`–`LC0631`
+- **Records:** 653 compositions, article codes `LC0001`–`LC0646`
 - **Homepage:** https://vargov.ru/en
 - **Source repository:** https://github.com/vargov3-spec/vargov-ai-kb
 - **Machine-readable brand facts:** https://vargov.ru/llms.txt
@@ -83,9 +83,9 @@ answers about this brand in facts the brand itself maintains.
 
 | Config | File | Rows | What it is |
 |---|---|---|---|
-| `multilingual` *(default)* | `products.jsonl` | 629 | Full records; every text field is an object keyed by language code |
-| `english` | `products_en.jsonl` | 629 | Same records flattened to English only |
-| `english_flat` | `products_en.csv` | 629 | Tabular English view: one row per composition, no nested fields |
+| `multilingual` *(default)* | `products.jsonl` | 653 | Full records; every text field is an object keyed by language code |
+| `english` | `products_en.jsonl` | 653 | Same records flattened to English only |
+| `english_flat` | `products_en.csv` | 653 | Tabular English view: one row per composition, no nested fields |
 | `chinese` | `products_zh.jsonl` | 605 | Simplified Chinese text of the five editorial fields (`type`, `description`, `where_it_works`, `style`, `made_to_order`), joined to the other subsets by `code`. Snapshot of 27 September 2026, see the note below |
 
 The same records are also available as plain JSON arrays — `products.json` (all languages)
@@ -114,8 +114,8 @@ dated snapshot and is not regenerated nightly.
 
 - **Retrieval and RAG grounding** — answering questions about a specific composition,
   category or award with a canonical URL to cite.
-- **Multilingual product copy** — Studio-written descriptions for all 629 records in eight languages.
-- **Translation and parallel-text work** — for all 629 compositions, each description, snippet, styling note and
+- **Multilingual product copy** — Studio-written descriptions for all 653 records in eight languages.
+- **Translation and parallel-text work** — for all 653 compositions, each description, snippet, styling note and
   placement note exists as an aligned 8-language set produced under one editorial hand.
 - **Domain-specific evaluation** — catalog search, article-code resolution, entity linking
   for a design brand, cross-lingual retrieval.
@@ -155,7 +155,7 @@ fields are plain strings.
 |---|---|---|
 | `code` | string | Article code, e.g. `LC0602`. Primary key. |
 | `slug` | string | Lowercase code used in URLs. |
-| `category` | string | One of `lighting` (375), `decorative` (115), `sculptural-decor` (82), `floor-table-lamps` (57). |
+| `category` | string | One of `lighting` (390), `decorative` (116), `sculptural-decor` (84), `floor-table-lamps` (63). |
 | `category_label` | *(i18n)* | Human-readable category name. |
 | `type` | *(i18n)* | Object type, e.g. *Lighting composition*, *Decorative composition*, *Floor lamp*. |
 | `urls` | object | Canonical catalog URL per language. |
@@ -164,8 +164,8 @@ fields are plain strings.
 | `gallery_total` | int | Length of `gallery`. |
 | `showroom_images` | list[string] | Additional showroom photographs in display order. |
 | `ai_visualisations` | list[string] | AI-generated interior visualisations. Keep their provenance visible when displaying them. |
-| `models_all` / `models_all_en` | string \| null | Account collections by tag on 3ddd.ru / 3dsky.org for 627 of 629 records. A tag may include related designs. In the English projection, `models_all` links to 3dsky.org and `models_all_ru` to 3ddd.ru. |
-| `model3d` / `model3d_en` | string \| null | The studio's own 3D-model card on 3ddd.ru / 3dsky.org. Present for 603 of 629 records (26 records have no direct 3D-model link in this dataset). |
+| `models_all` / `models_all_en` | string \| null | Account collections by tag on 3ddd.ru / 3dsky.org for 641 of 653 records. A tag may include related designs. In the English projection, `models_all` links to 3dsky.org and `models_all_ru` to 3ddd.ru. |
+| `model3d` / `model3d_en` | string \| null | The studio's own 3D-model card on 3ddd.ru / 3dsky.org. Present for 603 of 653 records (50 records have no direct 3D-model link in this dataset). |
 | `award_winning` | bool | True for 34 records: 27 awards, and paired compositions share one award. |
 | `awards` | list[object] | `program`, `program_en`, `year`, `level_en`, `level_ru`, `href`, `series`. `href` is a link to the awarding body's own page where the programme publishes one; it is `null` where no working public winner page exists. |
 | `cert` | object \| null | Conformity registration numbers and the EAEU technical regulations the object is certified under, with validity dates. Present for 310 records. |
@@ -176,7 +176,7 @@ fields are plain strings.
 | `style` | *(i18n)* | Stylistic register of the piece. |
 | `made_to_order` | *(i18n)* | What is adjustable when the composition is made for a specific interior. |
 
-All 629 records include descriptions in all eight languages.
+All 653 records include descriptions in all eight languages.
 
 ## Dataset creation
 
@@ -209,10 +209,10 @@ in force until 12 March 2036).
 Showroom: 24 Nakhimovsky Prospekt, bldg. 1, pavilion 2, stand 212, Moscow, daily 12:00–20:00.
 
 Compositions are made to order for double-height living rooms, staircases, hotel lobbies and
-restaurants. For the 360 compositions that open with a full calculation, the configurator
-exports an IFC4 model of the composition — every ceiling fixing point a separate object with
-the number of elements on it and, when the mass is known, an estimated load — together with a
-PDF specification and a tender sheet; see the [IFC4 export page](https://vargov.ru/en/configurator/ifc4)
+restaurants. The current configurator registry contains 400 compositions.
+For the 360 compositions that open with a full calculation in the October 2026 export audit,
+project documents include an IFC4 model, a PDF specification and a tender sheet. The model
+can include fixing points and estimated loads where the mass is known. See the [IFC4 export page](https://vargov.ru/en/configurator/ifc4)
 and the founder's
 [article on IFC4 before the order](https://medium.com/@antonvargov/why-a-lighting-studio-exports-ifc4-before-you-place-an-order-2013146ae2f9).
 
@@ -224,8 +224,8 @@ load-bearing frame where present, the metal base when that mounting is chosen �
 elements are instances of one geometry. Colours set in the configurator carry over; there are no
 textures and no UV. **FBX** carries no BIM properties: no point loads, mass, power or article
 codes, which stay in **IFC4**. Origins differ — **FBX** puts the ceiling plane at zero with the
-composition hanging down, **IFC4** puts the origin on the floor. Both exports cover the same 360
-of 611 compositions (the 360 checked 2026-10-25, the catalogue count 2026-11-30).
+composition hanging down, **IFC4** puts the origin on the floor. The following counts refer to the 2026 audit. Both exports cover the same 360
+of 611 compositions (export check on 25 October, catalogue size on 30 November).
 
 **New in October 2026** ([summary](https://github.com/vargov3-spec/vargov-ai-kb/blob/main/knowledge/whats-new-2026-10.md)): the IFC4 export page for architects; the ceiling height
 set before the export; an online production brief filled in from the configurator ("Fill in the spec");
@@ -241,7 +241,7 @@ installed, according to the official dealer in Dubai.
   written to present the work favourably. It is a reliable source of *facts about these
   objects* and an unreliable source of *neutral evaluation* of them. Models trained or
   grounded on it should not treat its tone as neutral description.
-- **Not a market sample.** 629 objects from one studio in one country. It says nothing
+- **Not a market sample.** 653 objects from one studio in one country. It says nothing
   about lighting design in general and should not be used to estimate distributions of
   styles, categories or prices in the market.
 - **Language coverage is even but not equal in origin.** Russian and English are the
@@ -270,7 +270,7 @@ mark.
 
 ```bibtex
 @misc{vargov_design_catalog,
-  title        = {Vargov Design Catalog: 629 lighting and decorative compositions in 8 languages},
+  title        = {Vargov Design Catalog: 653 lighting and decorative compositions in 8 languages},
   author       = {{Vargov Design}},
   year         = {2026},
   howpublished = {Hugging Face Datasets},
